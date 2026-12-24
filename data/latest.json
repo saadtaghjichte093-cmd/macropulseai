@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-24T20:41:13.110Z",
+ "updated": "2026-12-24T21:37:57.564Z",
  "quotes": {
   "AAPL": {
-   "px": 345.71,
-   "ch": 0.96,
+   "px": 345.67,
+   "ch": 0.95,
    "pc": 342.43
   },
   "TSLA": {
-   "px": 393.56,
-   "ch": -0.12,
+   "px": 393.52,
+   "ch": -0.13,
    "pc": 394.02
   },
   "NVDA": {
-   "px": 141.86,
-   "ch": 0.75,
+   "px": 141.83,
+   "ch": 0.72,
    "pc": 140.81
   },
   "TSM": {
-   "px": 348.15,
-   "ch": -0.49,
+   "px": 348.11,
+   "ch": -0.5,
    "pc": 349.85
   }
  },
@@ -66,7 +66,7 @@
    ],
    "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26296/notice-of-ofac-sanctions-actions",
    "src": "Federal Register",
-   "ts": 1798144891
+   "ts": 1798148293
   },
   {
    "h": "Trump says he will sign sweeping chip export controls. US stocks move lower",
@@ -195,6 +195,24 @@
    "ts": 1798057257
   },
   {
+   "h": "US-Iran war triggers profound shift in energy markets, IEA chief tells FT - Reuters",
+   "hr": "US-Iran war triggers profound shift in energy markets, IEA chief tells FT - Reuters",
+   "s": 3,
+   "c": "US",
+   "i": {
+    "tech": -2,
+    "semi": -3,
+    "auto": -2,
+    "lux": -2
+   },
+   "tg": [
+    "Géopolitique"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQLUxfckhMUmFiMDFVNmNaN05OWXdiWmlCSGdLQW0zT19kQjJwckNuNFo3YjFocTMwc3JwTFRpaEgwZm9heU9QUm41b0pzY3VUNUVlUTlISU5MTXN4YkNheDVfQTFIWjk4QlVRMHpGWWRsSVQyYk1HS3ZpMEY2VGxOQ1d3eURScW50YS1pMWNBekFob05qUVVFZDlnaWk2ZHJGVGdqN0d1QjlLcjFsREdPSHdNLUhfbXVVeGdEQTFB?oc=5",
+   "src": "Reuters",
+   "ts": 1798055420
+  },
+  {
    "h": "Dollar gains as inflation, growth data back Fed hike bets - Reuters",
    "hr": "Dollar gains as inflation, growth data back Fed hike bets - Reuters",
    "s": 2,
@@ -287,24 +305,6 @@
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdjh3cGhkd3IxaTB0Xzh6UXJaVGdJMDdLenRMY1cxUGxvc2QycTFNRFVkTGNiUm5FTlBNM2FqWVkyWUJPYXVPS2lmNy10dHJZWTkwaWhJS3M2SmJ5czVPY2hrMUdoc19URm5ydTQzLW9iVkd6bzh1eDczTjQxdVF0MU5TaWdOVUJYeHQwNXdSSFBKeEpEUFphbEplWkF4SEFIWXVLRWR5RWZKRG1oRXk2RDZ1M2pwZw?oc=5",
    "src": "Reuters",
    "ts": 1798033265
-  },
-  {
-   "h": "US-Iran war triggers profound shift in energy markets, IEA chief tells FT - Reuters",
-   "hr": "US-Iran war triggers profound shift in energy markets, IEA chief tells FT - Reuters",
-   "s": 3,
-   "c": "US",
-   "i": {
-    "tech": -2,
-    "semi": -3,
-    "auto": -2,
-    "lux": -2
-   },
-   "tg": [
-    "Géopolitique"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQLUxfckhMUmFiMDFVNmNaN05OWXdiWmlCSGdLQW0zT19kQjJwckNuNFo3YjFocTMwc3JwTFRpaEgwZm9heU9QUm41b0pzY3VUNUVlUTlISU5MTXN4YkNheDVfQTFIWjk4QlVRMHpGWWRsSVQyYk1HS3ZpMEY2VGxOQ1d3eURScW50YS1pMWNBekFob05qUVVFZDlnaWk2ZHJGVGdqN0d1QjlLcjFsREdPSHdNLUhfbXVVeGdEQTFB?oc=5",
-   "src": "Reuters",
-   "ts": 1798032592
   }
  ],
  "log": [
