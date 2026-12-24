@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MacroPulse AI</title>
+<link rel="stylesheet" href="style.css"></head><body>
+<nav id="nav"><a href="#home" class="logo">Macro<b style="color:var(--up)">Pulse</b> AI</a><div class="links"><a href="#home">Accueil</a><a href="#dashboard">Dashboard</a><a href="#markets">Marchés</a><a href="#news">Actualités</a><a href="#how">Méthode</a></div></nav>
+<canvas id="c3"></canvas>
+<section class="view" id="v-home"><section class="hero3d" id="hero">
+<div class="h3t"><div class="kick">PRÉVISIONS MACRO PAR IA</div><h2>Voyez le marché<br>avant qu’il <span>bouge</span>.</h2><p>Politique, macroéconomie, réglementation : MacroPulse AI mesure leur impact sur n’importe quelle action.</p><div class="btnrow"><button class="b p" id="go">Explorer le dashboard</button><button class="b" id="go2">Marchés &amp; Trading</button></div></div>
+<div class="scrollcard">Défilez pour plonger dans les données<span>↓</span></div></section>
+<div class="page" style="padding-top:10px"><div class="g stats"><div><b>5</b>actifs suivis</div><div><b>3</b>moteurs IA</div><div><b>3</b>horizons de prévision</div><div><b>12</b>types d’événements</div></div>
+<div class="g3" style="margin-top:14px"><div class="g"><h3>Sentiment politique</h3><p class="mu">Élections, sanctions, droits de douane et lois : leur ton et leur gravité sont notés.</p></div><div class="g"><h3>Macro mondiale</h3><p class="mu">PIB, inflation et taux d’intérêt de chaque pays, pondérés pour chaque entreprise.</p></div><div class="g"><h3>Chaîne d’approvisionnement</h3><p class="mu">Usines, routes et fournisseurs : l’exposition indirecte cachée derrière un ticker.</p></div></div>
+<div class="g cta" style="margin-top:14px"><div><b style="font-size:20px">Prêt à plonger ?</b><div class="mu">Choisissez une page pour commencer.</div></div><div class="btnrow"><a class="b p" href="#dashboard">Dashboard</a><a class="b" href="#markets">Marchés</a><a class="b" href="#news">Actualités</a><a class="b" href="#how">Méthode</a></div></div></div></section>
+<section class="view" id="v-dashboard" hidden>
+<div class="app" id="dash">
+<aside class="g side">
+ <div><h1>Macro<b>Pulse</b> AI</h1><div class="mu" style="font-size:11px"><span class="live"></span>Moteurs IA actifs</div></div>
+ <div><h3>Recherche d'actifs</h3><input id="q" placeholder="Apple, Tesla, NVIDIA…"><div id="assets" style="margin-top:8px"></div></div>
+ <div><h3>Pays / Zone</h3><select id="ctry"></select></div>
+ <div><h3>Gravité des crises</h3><div class="seg" id="sev"></div></div>
+</aside>
+<main class="main">
+ <section class="g hero"><div><div class="mu" id="nm"></div><div class="px" id="px"></div><div id="chg"></div><svg id="spark" width="100%" height="50" viewBox="0 0 300 50" preserveAspectRatio="none" style="margin-top:8px"></svg></div>
+ <div style="text-align:center"><h3 style="justify-content:center">Santé Macro Globale</h3><div id="health"></div><div class="mods" id="mods" style="grid-template-columns:repeat(3,auto);gap:14px"></div></div></section>
+ <div class="grid">
+  <section class="g"><h3>Prévisions multi-horizons</h3><div class="hz" id="hz"></div></section>
+  <section class="g"><h3>Matrice des risques <span id="rkn"></span></h3><div class="rk" id="rk"></div><div id="rkd"></div></section>
+  <section class="g full"><h3>Corrélation 3D · Politique × PIB → Action <span>glisser pour pivoter</span></h3><canvas id="cv" height="360"></canvas></section>
+  <section class="g full"><h3>Macro-Stream · analyse IA temps réel <span id="sc"></span></h3><div class="stream" id="st"></div></section>
+ </div>
+</main></div></section>
+<section class="view" id="v-markets" hidden><div class="page">
+<div class="g ph"><div><h3 style="margin:0 0 4px">Marchés · Trading</h3><div class="big" id="mk-title"></div></div>
+<div class="ctl"><select id="mk-a"></select><div class="seg" id="mk-tf" style="min-width:200px"></div><div class="seg" id="mk-mode" style="grid-template-columns:repeat(2,1fr);min-width:110px"><button data-m="2d" class="on">2D</button><button data-m="3d">3D</button></div></div></div>
+<div class="g wide"><canvas id="mkc"></canvas></div>
+<div class="g3"><div class="g"><h3>Profondeur du carnet <span>simulé</span></h3><canvas id="obc"></canvas></div><div class="g"><h3>Watchlist + signal IA</h3><div class="wrapx"><table id="wl"></table></div></div><div class="g"><h3>Carte des secteurs <span>simulée</span></h3><div class="hm" id="hm"></div></div></div>
+<div class="mu" style="font-size:11px">Prix et indicateurs macro : réels, clôture du 18 déc. 2026. Historique des bougies, carnet d’ordres et carte des secteurs : simulés. Ce n’est pas un conseil financier.</div></div></section>
+<section class="view" id="v-news" hidden><div class="page">
+<div class="g ph"><div><h3 style="margin:0 0 4px">Macro-Stream 3D</h3><div class="big">Le monde en direct, vu depuis le globe</div></div><div class="ctl"><select id="nw-a"></select><select id="nw-c"></select><div class="seg" id="nw-s"></div></div></div>
+<div class="nwgrid"><div class="g wide"><canvas id="nwg"></canvas></div>
+<div style="display:flex;flex-direction:column;gap:14px"><div class="g"><h3>Événement sélectionné</h3><div id="nw-d"></div></div><div class="g"><h3>Événements <span id="nw-n"></span></h3><div id="nw-l" style="max-height:230px;overflow:auto"></div></div></div></div>
+<div class="g"><h3>Impact net par secteur</h3><div id="nw-b"></div></div>
+</div></section>
+<section class="view" id="v-how" hidden><div class="page">
+<div class="g"><h3>Méthode</h3><div class="big">Comment MacroPulse AI calcule une prévision</div></div>
+<div class="g3"><div class="g"><h3>1 · Analyser</h3><p class="mu">Trois moteurs notent chaque événement de 0 à 100 pour l’entreprise et le pays choisis.</p></div><div class="g"><h3>2 · Compiler</h3><p class="mu">Les scores sont fusionnés avec des poids différents selon l’horizon.</p></div><div class="g"><h3>3 · Prédire</h3><p class="mu">Hausse, Baisse ou Neutre, avec un score de confiance en pourcentage.</p></div></div>
+<div class="g"><h3>Poids par horizon <span><i class="sw" style="background:var(--up)"></i>Politique <i class="sw" style="background:var(--cy)"></i>Macro <i class="sw" style="background:var(--ne)"></i>Chaîne d’appro.</span></h3>
+<div class="wrow"><span>Court terme</span><div class="wb"><i style="width:60%;background:var(--up)">60</i><i style="width:20%;background:var(--cy)">20</i><i style="width:20%;background:var(--ne)">20</i></div></div>
+<div class="wrow"><span>Moyen terme</span><div class="wb"><i style="width:30%;background:var(--up)">30</i><i style="width:40%;background:var(--cy)">40</i><i style="width:30%;background:var(--ne)">30</i></div></div>
+<div class="wrow"><span>Long terme</span><div class="wb"><i style="width:15%;background:var(--up)">15</i><i style="width:45%;background:var(--cy)">45</i><i style="width:40%;background:var(--ne)">40</i></div></div></div>
+<div class="g3"><div class="g"><h3>Seuils</h3><p class="mu">Score ≥ 58 : Hausse. Score &lt; 45 : Baisse. Entre les deux : Neutre.</p></div><div class="g"><h3>Confiance</h3><p class="mu">Elle baisse quand la volatilité monte, quand les moteurs sont en désaccord et quand l’horizon s’allonge.</p></div><div class="g"><h3>Important</h3><p class="mu">Prix et indicateurs macro : sources publiques au 18 déc. 2026. Scores et prévisions : démonstration. Pas de conseil financier.</p></div></div></div></section>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="script.js"></script>
+<script src="auto.js"></script></body></html>
