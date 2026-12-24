@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-24T16:48:38.469Z",
+ "updated": "2026-12-24T17:42:07.312Z",
  "quotes": {
   "AAPL": {
-   "px": 344.81,
-   "ch": 0.69,
+   "px": 344.68,
+   "ch": 0.66,
    "pc": 342.43
   },
   "TSLA": {
-   "px": 394.4,
-   "ch": 0.1,
+   "px": 394.04,
+   "ch": 0.01,
    "pc": 394.02
   },
   "NVDA": {
-   "px": 142.39,
-   "ch": 1.12,
+   "px": 141.88,
+   "ch": 0.76,
    "pc": 140.81
   },
   "TSM": {
-   "px": 350.4,
-   "ch": 0.16,
+   "px": 349.21,
+   "ch": -0.18,
    "pc": 349.85
   }
  },
@@ -66,7 +66,7 @@
    ],
    "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26296/notice-of-ofac-sanctions-actions",
    "src": "Federal Register",
-   "ts": 1798130941
+   "ts": 1798134179
   },
   {
    "h": "Trump 1.0 vs. Biden vs. Trump 2.0 — How do GDP growth and inflation stack up?",
@@ -88,40 +88,22 @@
    "ts": 1798126528
   },
   {
-   "h": "Stocks get Christmas lift from US-China trade truce, dollar firm - Reuters",
-   "hr": "Stocks get Christmas lift from US-China trade truce, dollar firm - Reuters",
+   "h": "Stocks get Christmas boost from US-China trade truce, dollar firm - Reuters",
+   "hr": "Stocks get Christmas boost from US-China trade truce, dollar firm - Reuters",
    "s": 1,
    "c": "CN",
    "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
+    "tech": 1,
+    "semi": 1,
+    "auto": 1,
+    "lux": 1
    },
    "tg": [
     "Devises"
    ],
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xUTFCaXFpbEhvRjl1TjE1MGR3c2tRVm5IeFlIaVctanoxbk1rYlBsVXYtcnUyWnBwbGJrUXlVb1hmMnU5MUZ2UWlJRXl3d0lDYWFTQXNaeDVqY2d2RTlyWDAwV0Y0aDlrYUJPWHZfeWRsbGptRzJzUy1pWQ?oc=5",
    "src": "Reuters",
-   "ts": 1798118366
-  },
-  {
-   "h": "Oil steadies as Trump eases Iran fears amid tanker attacks - Reuters",
-   "hr": "Oil steadies as Trump eases Iran fears amid tanker attacks - Reuters",
-   "s": 2,
-   "c": "US",
-   "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
-   },
-   "tg": [
-    "Géopolitique"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5",
-   "src": "Reuters",
-   "ts": 1798114280
+   "ts": 1798126286
   },
   {
    "h": "Saudi-led coalition intercepts Houthi missile as group claims attacks on kingdom - Reuters",
@@ -306,6 +288,24 @@
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRmJDVjB4WW5VUUtfX3ZFTE1mak9NTGg3YnRiTzNZMXBxRHNVM0diRURfQWJXZnYwVE9oU0MxSHNUZlptaHNFcmtKRFRKXzI5RURWMzNxRGtIQnhyemUxV0hkbFA3Ymk5ZlVDb09IRUpDSGFkM19GQS13dWdoSS1ZYmhnbGxiQ1NkODJfSzBBUmVoRmhSWXhiUWdKdUNpZw?oc=5",
    "src": "Reuters",
    "ts": 1798030200
+  },
+  {
+   "h": "Kremlin says Russia will stick to holiday ceasefire if Kyiv does too - Reuters",
+   "hr": "Kremlin says Russia will stick to holiday ceasefire if Kyiv does too - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
+   },
+   "tg": [
+    "Géopolitique"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYjlRMFd2bl9VdE1hVVJkV0Y0VEx4RFphemNtNzhUV0VzTG1zZUJkdzQwbVN1WUctNU1kTHB1NkxjMzVNcDdGSkZ6SUx4MUJvLTNxZEttM3Y0SWVneHFfaFlKaG9KNmxaZHJNMWg1STIwQWJXS2FYY3Jfb1JoS1k0WG9LdG5IcE5BVmRZQUJzUjJYYjFUMnJoRHZmWTdnQQ?oc=5",
+   "src": "Reuters",
+   "ts": 1798029916
   }
  ],
  "log": [
