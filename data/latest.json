@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T19:45:03.805Z",
+ "updated": "2026-12-24T20:41:13.110Z",
  "quotes": {
   "AAPL": {
    "px": 345.71,
@@ -66,7 +66,7 @@
    ],
    "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26296/notice-of-ofac-sanctions-actions",
    "src": "Federal Register",
-   "ts": 1798141527
+   "ts": 1798144891
   },
   {
    "h": "Trump says he will sign sweeping chip export controls. US stocks move lower",
@@ -252,6 +252,24 @@
    "ts": 1798048093
   },
   {
+   "h": "German regulator to charge grid fees for certain storage, solar operators - Reuters",
+   "hr": "German regulator to charge grid fees for certain storage, solar operators - Reuters",
+   "s": 2,
+   "c": "EU",
+   "i": {
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
+   },
+   "tg": [
+    "Réglementation"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaTBXTkM3WEZxWDNkblBlRzhPYUdIb0pPYjhVRE92TWtkcFYwQjJkNUpQWDBSbkNEQThCMHF5M2lsVGxjQzQxYnptUEpqTmRCSjZPSkh6aFZaaV9iQWxMQktrSjNQUTdvZXpVYktzaXIxT25NR0JhdEk3Unc5TmFWRlV0OGF1U3Q5eE5aN1lweDU0Zk10OV9nV19xYnUwM1luaGIzZVFoeDBieTNYMTF3emM3TjZpLW9P?oc=5",
+   "src": "Reuters",
+   "ts": 1798045673
+  },
+  {
    "h": "Gulf bourses end mixed as shipping risks, regional tensions weigh - Reuters",
    "hr": "Gulf bourses end mixed as shipping risks, regional tensions weigh - Reuters",
    "s": 2,
@@ -287,24 +305,6 @@
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQLUxfckhMUmFiMDFVNmNaN05OWXdiWmlCSGdLQW0zT19kQjJwckNuNFo3YjFocTMwc3JwTFRpaEgwZm9heU9QUm41b0pzY3VUNUVlUTlISU5MTXN4YkNheDVfQTFIWjk4QlVRMHpGWWRsSVQyYk1HS3ZpMEY2VGxOQ1d3eURScW50YS1pMWNBekFob05qUVVFZDlnaWk2ZHJGVGdqN0d1QjlLcjFsREdPSHdNLUhfbXVVeGdEQTFB?oc=5",
    "src": "Reuters",
    "ts": 1798032592
-  },
-  {
-   "h": "Gold holds steady ahead of key US inflation data - Reuters",
-   "hr": "Gold holds steady ahead of key US inflation data - Reuters",
-   "s": 1,
-   "c": "US",
-   "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
-   },
-   "tg": [
-    "Inflation"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRmJDVjB4WW5VUUtfX3ZFTE1mak9NTGg3YnRiTzNZMXBxRHNVM0diRURfQWJXZnYwVE9oU0MxSHNUZlptaHNFcmtKRFRKXzI5RURWMzNxRGtIQnhyemUxV0hkbFA3Ymk5ZlVDb09IRUpDSGFkM19GQS13dWdoSS1ZYmhnbGxiQ1NkODJfSzBBUmVoRmhSWXhiUWdKdUNpZw?oc=5",
-   "src": "Reuters",
-   "ts": 1798030200
   }
  ],
  "log": [
