@@ -1,0 +1,6 @@
+{
+  "_note": "Chine, Japon, Inde : pas de source gratuite fiable en automatique. Mets à jour ces chiffres quand une banque centrale change ses taux (valeurs du 18 déc. 2026).",
+  "CN": { "gdp": 4.5, "infl": 0.6, "rate": 3.0 },
+  "JP": { "gdp": -0.8, "infl": 2.6, "rate": 1.5 },
+  "IN": { "gdp": 7.9, "infl": 6.2, "rate": 6.0 }
+}
