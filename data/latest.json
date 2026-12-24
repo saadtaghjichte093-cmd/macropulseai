@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T22:44:41.863Z",
+ "updated": "2026-12-24T23:38:46.012Z",
  "quotes": {
   "AAPL": {
    "px": 345.67,
@@ -66,7 +66,7 @@
    ],
    "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26296/notice-of-ofac-sanctions-actions",
    "src": "Federal Register",
-   "ts": 1798152288
+   "ts": 1798155537
   },
   {
    "h": "Trump says he will sign sweeping chip export controls. US stocks move lower",
@@ -85,6 +85,24 @@
    "url": "https://investinglive.com/news/trump-says-he-will-sign-sweeping-chip-export-controls-us-stocks-move-lower/",
    "src": "Forexlive",
    "ts": 1798135080
+  },
+  {
+   "h": "India presents bill to hike FDI limit in state-run banks to 49% - Reuters",
+   "hr": "India presents bill to hike FDI limit in state-run banks to 49% - Reuters",
+   "s": 2,
+   "c": "IN",
+   "i": {
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
+   },
+   "tg": [
+    "Réglementation"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQk9BaGdlRC1Ed0VrRlJYRDY3ZUJOM2VxMHB6aHpCNUc5em0yXzVpdzd3X0RRdXFjWVpnRzR6cklTRU4zSzFQNnFDNVpWRFFMWjRSYnd2RWttZGxzcUtteDRISk9CbE80cVY2Y1h2S2VjYzdMOWdUNUpZc0dtUzlKbWFPV3lvVTVEY1l0STZ6bEl2MVJ6YkRMcHQyRldkTkJON0Vz?oc=5",
+   "src": "Reuters",
+   "ts": 1798131993
   },
   {
    "h": "Stocks get Christmas boost from US-China trade truce, dollar firm - Reuters",
@@ -286,24 +304,6 @@
    "url": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
    "src": "CNBC",
    "ts": 1798048093
-  },
-  {
-   "h": "German regulator to charge grid fees for certain storage, solar operators - Reuters",
-   "hr": "German regulator to charge grid fees for certain storage, solar operators - Reuters",
-   "s": 2,
-   "c": "EU",
-   "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
-   },
-   "tg": [
-    "Réglementation"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaTBXTkM3WEZxWDNkblBlRzhPYUdIb0pPYjhVRE92TWtkcFYwQjJkNUpQWDBSbkNEQThCMHF5M2lsVGxjQzQxYnptUEpqTmRCSjZPSkh6aFZaaV9iQWxMQktrSjNQUTdvZXpVYktzaXIxT25NR0JhdEk3Unc5TmFWRlV0OGF1U3Q5eE5aN1lweDU0Zk10OV9nV19xYnUwM1luaGIzZVFoeDBieTNYMTF3emM3TjZpLW9P?oc=5",
-   "src": "Reuters",
-   "ts": 1798045673
   }
  ],
  "log": [
