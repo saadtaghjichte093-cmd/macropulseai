@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T21:37:57.564Z",
+ "updated": "2026-12-24T22:44:41.863Z",
  "quotes": {
   "AAPL": {
    "px": 345.67,
@@ -66,7 +66,7 @@
    ],
    "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26296/notice-of-ofac-sanctions-actions",
    "src": "Federal Register",
-   "ts": 1798148293
+   "ts": 1798152288
   },
   {
    "h": "Trump says he will sign sweeping chip export controls. US stocks move lower",
@@ -139,6 +139,24 @@
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRXJqVjlmTUJzWjZXOHBjeDZjLVB1SF9aTkk5R2sySmF1cEdfZU5pRmxnWmxhSHJQVDYwNWRxRjJyVkpWN2UxWGV5S0IwVDJoQnVyV1p1NmsyUVpqZFBxckt5MWFsV1hFMldhOU9paEdwazJOSUFVUE93d2lYSHJqbUNyUEFkNFZmUERlUHI2SktKdy1jMXlsVUdsZ0xEelBIbVZPMHM1b0lYV3lPbjh4S2k5ZTJKYjVxeE52a01iSHBuU0hKU2NF?oc=5",
    "src": "Reuters",
    "ts": 1798096478
+  },
+  {
+   "h": "Japan moving to new phase in digital finance, BOJ executive says - Reuters",
+   "hr": "Japan moving to new phase in digital finance, BOJ executive says - Reuters",
+   "s": 2,
+   "c": "JP",
+   "i": {
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
+   },
+   "tg": [
+    "Taux d'intérêt"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYXZHMlNiQXZISTlpMlhJMW5raUtROFM1cFM3LVFweHBoN3hhT3NXdGgtSU1KSjdJWXRnS1Itd3d2QXREQnR5Tk4wM005a2xEQktEUjhKUkFoRG9lbmIyUG5sLUJaV2hiX05Va19ENkNmY0h4RFpNWnNaYVZGVUFQREI5OGVmZkMtSG5Za3FSbDFkVlVSUGVnaDNkNnVlVEFmZ2JfOEhxRQ?oc=5",
+   "src": "Reuters",
+   "ts": 1798083303
   },
   {
    "h": "Wall Street gains, oil dips after US inflation report - Reuters",
@@ -286,25 +304,6 @@
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaTBXTkM3WEZxWDNkblBlRzhPYUdIb0pPYjhVRE92TWtkcFYwQjJkNUpQWDBSbkNEQThCMHF5M2lsVGxjQzQxYnptUEpqTmRCSjZPSkh6aFZaaV9iQWxMQktrSjNQUTdvZXpVYktzaXIxT25NR0JhdEk3Unc5TmFWRlV0OGF1U3Q5eE5aN1lweDU0Zk10OV9nV19xYnUwM1luaGIzZVFoeDBieTNYMTF3emM3TjZpLW9P?oc=5",
    "src": "Reuters",
    "ts": 1798045673
-  },
-  {
-   "h": "Gulf bourses end mixed as shipping risks, regional tensions weigh - Reuters",
-   "hr": "Gulf bourses end mixed as shipping risks, regional tensions weigh - Reuters",
-   "s": 2,
-   "c": "US",
-   "i": {
-    "tech": -2,
-    "semi": -2,
-    "auto": -2,
-    "lux": -1
-   },
-   "tg": [
-    "Géopolitique",
-    "Chaîne d'approvisionnement"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdjh3cGhkd3IxaTB0Xzh6UXJaVGdJMDdLenRMY1cxUGxvc2QycTFNRFVkTGNiUm5FTlBNM2FqWVkyWUJPYXVPS2lmNy10dHJZWTkwaWhJS3M2SmJ5czVPY2hrMUdoc19URm5ydTQzLW9iVkd6bzh1eDczTjQxdVF0MU5TaWdOVUJYeHQwNXdSSFBKeEpEUFphbEplWkF4SEFIWXVLRWR5RWZKRG1oRXk2RDZ1M2pwZw?oc=5",
-   "src": "Reuters",
-   "ts": 1798033265
   }
  ],
  "log": [
