@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T22:40:21.476Z",
+ "updated": "2026-12-25T23:36:16.063Z",
  "quotes": {
   "AAPL": {
    "px": 345.67,
@@ -66,11 +66,11 @@
    ],
    "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26296/notice-of-ofac-sanctions-actions",
    "src": "Federal Register",
-   "ts": 1798238470
+   "ts": 1798241840
   },
   {
-   "h": "Trump to sign bill restricting China&#39;s access to AI chips; Beijing threatens retaliation - Reuters",
-   "hr": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation - Reuters",
+   "h": "Sudan&#39;s military and rival RSF battle near Ethiopian border - Reuters",
+   "hr": "Sudan's military and rival RSF battle near Ethiopian border - Reuters",
    "s": 2,
    "c": "US",
    "i": {
@@ -80,11 +80,11 @@
     "lux": 0
    },
    "tg": [
-    "Réglementation"
+    "Géopolitique"
    ],
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWkdqZXA5em1tX04wYzV5QlVsYk15Z1RIYlg1S2JlbTRQSkRCMjk5WTl3Zmc0aUlRX2ZhS1RFMGJIeEphYXpDVGtVNWRTVUMzXzBNUnJ1dlJyQ2Y2UXJ5aHZEX3hidU5ScEFPbWh0b1pZNkk4ZGhGTWt1MVBUdFdhMlZ4ZF8xRTBIWHNGUXpqanI4NG1FVmVGZWtvUlVXZWItMUx4OHcwYk9KZFliWHJGUEVrbEk0Umc?oc=5",
    "src": "Reuters",
-   "ts": 1798232166
+   "ts": 1798233609
   },
   {
    "h": "Iran-backed Iraq militia says it attacked US base in Kuwait - Reuters",
@@ -234,6 +234,24 @@
    "ts": 1798135080
   },
   {
+   "h": "Trump to sign bill restricting China&#39;s access to AI chips; Beijing threatens retaliation - Reuters",
+   "hr": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
+   },
+   "tg": [
+    "Réglementation"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
+   "src": "Reuters",
+   "ts": 1798134960
+  },
+  {
    "h": "India presents bill to hike FDI limit in state-run banks to 49% - Reuters",
    "hr": "India presents bill to hike FDI limit in state-run banks to 49% - Reuters",
    "s": 2,
@@ -286,24 +304,6 @@
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQLUxfckhMUmFiMDFVNmNaN05OWXdiWmlCSGdLQW0zT19kQjJwckNuNFo3YjFocTMwc3JwTFRpaEgwZm9heU9QUm41b0pzY3VUNUVlUTlISU5MTXN4YkNheDVfQTFIWjk4QlVRMHpGWWRsSVQyYk1HS3ZpMEY2VGxOQ1d3eURScW50YS1pMWNBekFob05qUVVFZDlnaWk2ZHJGVGdqN0d1QjlLcjFsREdPSHdNLUhfbXVVeGdEQTFB?oc=5",
    "src": "Reuters",
    "ts": 1798113032
-  },
-  {
-   "h": "China calls for stronger military ties as Saudi defence minister visits Beijing - Reuters",
-   "hr": "China calls for stronger military ties as Saudi defence minister visits Beijing - Reuters",
-   "s": 2,
-   "c": "CN",
-   "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
-   },
-   "tg": [
-    "Géopolitique"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWWZMcnNEUVpscmllX0x6Vno5aXpaVm53U3prRVNCMmxSSnk5TU5zblo3Ui14NzM1Z2d6dnZBYmY1ZjFXdldRUjV0QUVnVzBSM01GY09TVGVrSFJOVXZvSmJRTHA5eVpLT2V4X1poSlV1MWpSZnZnenRiQURfeVNHeHhWWFJKaC1JS00zNll5RUs2UVM2b3pKcjlQM1A1YjJ2MjZsd2g2R3VXRk91VTVqRTZVT2Q4UW9ZUXdtbQ?oc=5",
-   "src": "Reuters",
-   "ts": 1798102020
   }
  ],
  "log": [
