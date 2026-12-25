@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T02:51:29.107Z",
+ "updated": "2026-12-25T03:52:07.620Z",
  "quotes": {
   "AAPL": {
    "px": 345.67,
@@ -66,25 +66,7 @@
    ],
    "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26296/notice-of-ofac-sanctions-actions",
    "src": "Federal Register",
-   "ts": 1798167172
-  },
-  {
-   "h": "Trump signs first US farm bill since 2018 as growers struggle with high costs - Reuters",
-   "hr": "Trump signs first US farm bill since 2018 as growers struggle with high costs - Reuters",
-   "s": 2,
-   "c": "US",
-   "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
-   },
-   "tg": [
-    "Réglementation"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeDVZVVBzbW5oZmR1d0RLVExBSDlhQ0ZESXlMYm1fMzQ3QWZKdWFSb3RaNjV2VWhMZnJ0a1o5Sjc4S0xhdnZob2RTYTkwNUYxdGx5cUdKeElUVjNhaVFRYUgyTEY4YzFqMmt1N3hyRWVsR3pJbnpHVWZTQXFGb1V3MzU5LXZZbEtEcWdlS3Q4a0w4UGFMR2ZNNkRnb0xtd1B3WnlF?oc=5",
-   "src": "Reuters",
-   "ts": 1798155896
+   "ts": 1798170744
   },
   {
    "h": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains - Reuters",
@@ -176,6 +158,24 @@
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRXJqVjlmTUJzWjZXOHBjeDZjLVB1SF9aTkk5R2sySmF1cEdfZU5pRmxnWmxhSHJQVDYwNWRxRjJyVkpWN2UxWGV5S0IwVDJoQnVyV1p1NmsyUVpqZFBxckt5MWFsV1hFMldhOU9paEdwazJOSUFVUE93d2lYSHJqbUNyUEFkNFZmUERlUHI2SktKdy1jMXlsVUdsZ0xEelBIbVZPMHM1b0lYV3lPbjh4S2k5ZTJKYjVxeE52a01iSHBuU0hKU2NF?oc=5",
    "src": "Reuters",
    "ts": 1798096478
+  },
+  {
+   "h": "Rare-Earth stocks retreat after US-China trade truce extension",
+   "hr": "Rare-Earth stocks retreat after US-China trade truce extension",
+   "s": 2,
+   "c": "CN",
+   "i": {
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
+   },
+   "tg": [
+    "Géopolitique"
+   ],
+   "url": "https://www.bloomberg.com/news/articles/2026-12-24/rare-earth-stocks-retreat-after-us-china-trade-truce-extension",
+   "src": "Bloomberg",
+   "ts": 1798083347
   },
   {
    "h": "Japan moving to new phase in digital finance, BOJ executive says - Reuters",
