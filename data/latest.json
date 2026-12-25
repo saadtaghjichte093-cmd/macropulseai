@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-25T20:39:20.083Z",
+ "updated": "2026-12-25T21:37:46.571Z",
  "quotes": {
   "AAPL": {
-   "px": 345.71,
-   "ch": 0.96,
+   "px": 345.67,
+   "ch": 0.95,
    "pc": 342.43
   },
   "TSLA": {
-   "px": 393.56,
-   "ch": -0.12,
+   "px": 393.52,
+   "ch": -0.13,
    "pc": 394.02
   },
   "NVDA": {
-   "px": 141.86,
-   "ch": 0.75,
+   "px": 141.83,
+   "ch": 0.72,
    "pc": 140.81
   },
   "TSM": {
-   "px": 348.15,
-   "ch": -0.49,
+   "px": 348.11,
+   "ch": -0.5,
    "pc": 349.85
   }
  },
@@ -66,7 +66,7 @@
    ],
    "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26296/notice-of-ofac-sanctions-actions",
    "src": "Federal Register",
-   "ts": 1798231185
+   "ts": 1798234676
   },
   {
    "h": "Iran-backed Iraq militia says it attacked US base in Kuwait - Reuters",
@@ -84,7 +84,7 @@
    ],
    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdUdhU2ZWYVBfMmlIZ1NxTGgzMkxSZ0dMVnI3MFpSeVhEVUYtMDVXVlY4SUlKcmVLMVhqSmNOMUlMeVBSMVFtd3B5S0Vad2M5dUIzZXRrZEc1clQxUGdkblJUUTZOV0hNejdHb3RWOU5WX3pBN2Yzb0pzaGdxdVo2b3NWVG9sTVMwOVFKQ0VUV09LVkFzRVh6Q3VnZjFLQlYtZnRnNHp4YnBQOUZtaDFjQWhfODh1ckY4UDJYcE5yUGJIMk1XU1VicHhVNy1HUQ?oc=5",
    "src": "Reuters",
-   "ts": 1798230338
+   "ts": 1798230744
   },
   {
    "h": "Vessel was struck at Yemen&#39;s Ras Isa port, Yemeni government military sources say - Reuters",
@@ -104,6 +104,24 @@
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRUhIMTRiSnZ1OW9yWFpsVWhCQTBqU3NJRHRMVnc2U0c2RVVVWVdySHViQVhDek53Mi1kRHkzX1QxTGV0cXp1cFB3cG1PcTJCVzdfUjRsQUM3dFNDM0RRbTIzRkd5aEtmR01tMHFMc2NVMlhUQ0ZBb3JNM0VzdnAxcUU3Yl9JMVZDeWxYV2otSFFNMW9QZDIwMjVyX3hYLU5DdDlORWNuSXR3MjNN?oc=5",
    "src": "Reuters",
    "ts": 1798226391
+  },
+  {
+   "h": "US military says no major long-range attacks reported during Ukraine ceasefire - Reuters",
+   "hr": "US military says no major long-range attacks reported during Ukraine ceasefire - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
+   },
+   "tg": [
+    "Géopolitique"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcS1XMG82dGJZRHlTdzBCWmhIajJteDBFZjhZSDhILU9IUGlKSV84QmVWN1lpV3ZaUlFHTWZGWkZvNzlXZGJWSC05aVZ6MkZMLWVYc1RJQjlrdzd4aWpoQ1EwUzdfU3VGVnJxOG9kY3N0V0daV2p0a09KRGs3VmFpR2pHNTF4NFRVWmVnVFRpRTNQWWxiRDRvQ3hSZW9JWXRiT0RndzdwUThZT0Fsd0cwN01BZFFVTUZP?oc=5",
+   "src": "Reuters",
+   "ts": 1798218902
   },
   {
    "h": "China&#39;s central bank vows to maintain financial market stability - Reuters",
@@ -159,7 +177,7 @@
    ],
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSTV0bERUNHV5QVIxUUswY01oa2dLVGxHSlVUUHR5VXgzRGZLRTJhbERqM0tCSVJrWjVTY2ZnWXRJZW10UUlyVW1DY1M3M0ZwcmpfNWFZUGlvNU0yMVpTeDV1YmVtQWFCODYyd3pEN2dTdHFVVE13UzZHZi10QTlTaU9rYw?oc=5",
    "src": "Reuters",
-   "ts": 1798138585
+   "ts": 1798144613
   },
   {
    "h": "Trump says he will sign sweeping chip export controls. US stocks move lower",
@@ -180,6 +198,24 @@
    "ts": 1798135080
   },
   {
+   "h": "Trump to sign bill restricting China&#39;s access to AI chips; Beijing threatens retaliation - Reuters",
+   "hr": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
+   },
+   "tg": [
+    "Réglementation"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
+   "src": "Reuters",
+   "ts": 1798134960
+  },
+  {
    "h": "India presents bill to hike FDI limit in state-run banks to 49% - Reuters",
    "hr": "India presents bill to hike FDI limit in state-run banks to 49% - Reuters",
    "s": 2,
@@ -196,6 +232,24 @@
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQk9BaGdlRC1Ed0VrRlJYRDY3ZUJOM2VxMHB6aHpCNUc5em0yXzVpdzd3X0RRdXFjWVpnRzR6cklTRU4zSzFQNnFDNVpWRFFMWjRSYnd2RWttZGxzcUtteDRISk9CbE80cVY2Y1h2S2VjYzdMOWdUNUpZc0dtUzlKbWFPV3lvVTVEY1l0STZ6bEl2MVJ6YkRMcHQyRldkTkJON0Vz?oc=5",
    "src": "Reuters",
    "ts": 1798131993
+  },
+  {
+   "h": "US, China agree to extend trade truce for six months despite chip tensions - Reuters",
+   "hr": "US, China agree to extend trade truce for six months despite chip tensions - Reuters",
+   "s": 2,
+   "c": "CN",
+   "i": {
+    "tech": -2,
+    "semi": -2,
+    "auto": -2,
+    "lux": -2
+   },
+   "tg": [
+    "Géopolitique"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5",
+   "src": "Reuters",
+   "ts": 1798129101
   },
   {
    "h": "Stocks get Christmas boost from US-China trade truce, dollar firm - Reuters",
@@ -250,60 +304,6 @@
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWWZMcnNEUVpscmllX0x6Vno5aXpaVm53U3prRVNCMmxSSnk5TU5zblo3Ui14NzM1Z2d6dnZBYmY1ZjFXdldRUjV0QUVnVzBSM01GY09TVGVrSFJOVXZvSmJRTHA5eVpLT2V4X1poSlV1MWpSZnZnenRiQURfeVNHeHhWWFJKaC1JS00zNll5RUs2UVM2b3pKcjlQM1A1YjJ2MjZsd2g2R3VXRk91VTVqRTZVT2Q4UW9ZUXdtbQ?oc=5",
    "src": "Reuters",
    "ts": 1798102020
-  },
-  {
-   "h": "Saudi-led coalition intercepts Houthi missile as group claims attacks on kingdom - Reuters",
-   "hr": "Saudi-led coalition intercepts Houthi missile as group claims attacks on kingdom - Reuters",
-   "s": 2,
-   "c": "US",
-   "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
-   },
-   "tg": [
-    "Géopolitique"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRXJqVjlmTUJzWjZXOHBjeDZjLVB1SF9aTkk5R2sySmF1cEdfZU5pRmxnWmxhSHJQVDYwNWRxRjJyVkpWN2UxWGV5S0IwVDJoQnVyV1p1NmsyUVpqZFBxckt5MWFsV1hFMldhOU9paEdwazJOSUFVUE93d2lYSHJqbUNyUEFkNFZmUERlUHI2SktKdy1jMXlsVUdsZ0xEelBIbVZPMHM1b0lYV3lPbjh4S2k5ZTJKYjVxeE52a01iSHBuU0hKU2NF?oc=5",
-   "src": "Reuters",
-   "ts": 1798096478
-  },
-  {
-   "h": "Rare-Earth stocks retreat after US-China trade truce extension",
-   "hr": "Rare-Earth stocks retreat after US-China trade truce extension",
-   "s": 2,
-   "c": "CN",
-   "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
-   },
-   "tg": [
-    "Géopolitique"
-   ],
-   "url": "https://www.bloomberg.com/news/articles/2026-12-24/rare-earth-stocks-retreat-after-us-china-trade-truce-extension",
-   "src": "Bloomberg",
-   "ts": 1798083347
-  },
-  {
-   "h": "Japan moving to new phase in digital finance, BOJ executive says - Reuters",
-   "hr": "Japan moving to new phase in digital finance, BOJ executive says - Reuters",
-   "s": 2,
-   "c": "JP",
-   "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
-   },
-   "tg": [
-    "Taux d'intérêt"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYXZHMlNiQXZISTlpMlhJMW5raUtROFM1cFM3LVFweHBoN3hhT3NXdGgtSU1KSjdJWXRnS1Itd3d2QXREQnR5Tk4wM005a2xEQktEUjhKUkFoRG9lbmIyUG5sLUJaV2hiX05Va19ENkNmY0h4RFpNWnNaYVZGVUFQREI5OGVmZkMtSG5Za3FSbDFkVlVSUGVnaDNkNnVlVEFmZ2JfOEhxRQ?oc=5",
-   "src": "Reuters",
-   "ts": 1798083303
   }
  ],
  "log": [
