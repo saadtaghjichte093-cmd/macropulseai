@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T14:46:42.520Z",
+ "updated": "2026-12-25T15:42:51.435Z",
  "quotes": {
   "AAPL": {
    "px": 345.71,
@@ -66,7 +66,26 @@
    ],
    "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26296/notice-of-ofac-sanctions-actions",
    "src": "Federal Register",
-   "ts": 1798210050
+   "ts": 1798213409
+  },
+  {
+   "h": "Vessel struck at Yemen&#39;s Ras Isa port, military sources say - Reuters",
+   "hr": "Vessel struck at Yemen's Ras Isa port, military sources say - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
+   },
+   "tg": [
+    "Géopolitique",
+    "Chaîne d'approvisionnement"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRUhIMTRiSnZ1OW9yWFpsVWhCQTBqU3NJRHRMVnc2U0c2RVVVWVdySHViQVhDek53Mi1kRHkzX1QxTGV0cXp1cFB3cG1PcTJCVzdfUjRsQUM3dFNDM0RRbTIzRkd5aEtmR01tMHFMc2NVMlhUQ0ZBb3JNM0VzdnAxcUU3Yl9JMVZDeWxYV2otSFFNMW9QZDIwMjVyX3hYLU5DdDlORWNuSXR3MjNN?oc=5",
+   "src": "Reuters",
+   "ts": 1798204512
   },
   {
    "h": "China&#39;s central bank vows to maintain financial market stability - Reuters",
@@ -285,24 +304,6 @@
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOM19oX1dmX09sMGFhQnczeEhsNHpIVFlQTUd4MWtLSzAwcjVwMDdjekh4NDg0Rk8yZExmQjhkcHZYcDFpOF9tNHJwOTFsNXJvUDlNRHhiNlNnMUVFRXRJNDJ6VzBaUFNqZGd1YVNDTklILW10Vy1zeUR4dzBrSldHSm8wcUxyVjlBcUltb0Y0cVA1Y0t5c04wT3FpMFhKTER5Yi1MVktaVjV4MVFvQXluLWJkZS1Odw?oc=5",
    "src": "Reuters",
    "ts": 1798069684
-  },
-  {
-   "h": "Wall Street gains, oil dips after US inflation report - Reuters",
-   "hr": "Wall Street gains, oil dips after US inflation report - Reuters",
-   "s": 1,
-   "c": "US",
-   "i": {
-    "tech": 1,
-    "semi": 1,
-    "auto": 1,
-    "lux": 1
-   },
-   "tg": [
-    "Inflation"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZkVpNUNmLWpGYWNOQzdMQ29vOHptMjRhZ011bTZkc0pjbVVCaENwTTV2X1cybC1xSFc3SDRXMS1SZGVCc2s0V0xzLVBzd0Q3TzFHcnEzcElWdzBLclVRY1dCd1VVSy1RQkVPTUZRc1c2N045OHdFV1pIWE5pRjZlNVlMbw?oc=5",
-   "src": "Reuters",
-   "ts": 1798064700
   }
  ],
  "log": [
