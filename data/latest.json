@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T23:38:46.012Z",
+ "updated": "2026-12-25T00:58:21.825Z",
  "quotes": {
   "AAPL": {
    "px": 345.67,
@@ -66,7 +66,25 @@
    ],
    "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26296/notice-of-ofac-sanctions-actions",
    "src": "Federal Register",
-   "ts": 1798155537
+   "ts": 1798160340
+  },
+  {
+   "h": "Trump signs first US farm bill since 2018 as growers struggle with high costs - Reuters",
+   "hr": "Trump signs first US farm bill since 2018 as growers struggle with high costs - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
+   },
+   "tg": [
+    "Réglementation"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeDVZVVBzbW5oZmR1d0RLVExBSDlhQ0ZESXlMYm1fMzQ3QWZKdWFSb3RaNjV2VWhMZnJ0a1o5Sjc4S0xhdnZob2RTYTkwNUYxdGx5cUdKeElUVjNhaVFRYUgyTEY4YzFqMmt1N3hyRWVsR3pJbnpHVWZTQXFGb1V3MzU5LXZZbEtEcWdlS3Q4a0w4UGFMR2ZNNkRnb0xtd1B3WnlF?oc=5",
+   "src": "Reuters",
+   "ts": 1798155896
   },
   {
    "h": "Trump says he will sign sweeping chip export controls. US stocks move lower",
@@ -123,24 +141,6 @@
    "ts": 1798126286
   },
   {
-   "h": "Trump signs first US farm bill since 2018 as growers struggle with high costs - Reuters",
-   "hr": "Trump signs first US farm bill since 2018 as growers struggle with high costs - Reuters",
-   "s": 2,
-   "c": "US",
-   "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
-   },
-   "tg": [
-    "Réglementation"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeDVZVVBzbW5oZmR1d0RLVExBSDlhQ0ZESXlMYm1fMzQ3QWZKdWFSb3RaNjV2VWhMZnJ0a1o5Sjc4S0xhdnZob2RTYTkwNUYxdGx5cUdKeElUVjNhaVFRYUgyTEY4YzFqMmt1N3hyRWVsR3pJbnpHVWZTQXFGb1V3MzU5LXZZbEtEcWdlS3Q4a0w4UGFMR2ZNNkRnb0xtd1B3WnlF?oc=5",
-   "src": "Reuters",
-   "ts": 1798114622
-  },
-  {
    "h": "Saudi-led coalition intercepts Houthi missile as group claims attacks on kingdom - Reuters",
    "hr": "Saudi-led coalition intercepts Houthi missile as group claims attacks on kingdom - Reuters",
    "s": 2,
@@ -175,6 +175,24 @@
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYXZHMlNiQXZISTlpMlhJMW5raUtROFM1cFM3LVFweHBoN3hhT3NXdGgtSU1KSjdJWXRnS1Itd3d2QXREQnR5Tk4wM005a2xEQktEUjhKUkFoRG9lbmIyUG5sLUJaV2hiX05Va19ENkNmY0h4RFpNWnNaYVZGVUFQREI5OGVmZkMtSG5Za3FSbDFkVlVSUGVnaDNkNnVlVEFmZ2JfOEhxRQ?oc=5",
    "src": "Reuters",
    "ts": 1798083303
+  },
+  {
+   "h": "Ukraine ready to extend ceasefire past holidays, Zelenskiy tells Axios - Reuters",
+   "hr": "Ukraine ready to extend ceasefire past holidays, Zelenskiy tells Axios - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
+   },
+   "tg": [
+    "Géopolitique"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOM19oX1dmX09sMGFhQnczeEhsNHpIVFlQTUd4MWtLSzAwcjVwMDdjekh4NDg0Rk8yZExmQjhkcHZYcDFpOF9tNHJwOTFsNXJvUDlNRHhiNlNnMUVFRXRJNDJ6VzBaUFNqZGd1YVNDTklILW10Vy1zeUR4dzBrSldHSm8wcUxyVjlBcUltb0Y0cVA1Y0t5c04wT3FpMFhKTER5Yi1MVktaVjV4MVFvQXluLWJkZS1Odw?oc=5",
+   "src": "Reuters",
+   "ts": 1798069684
   },
   {
    "h": "Wall Street gains, oil dips after US inflation report - Reuters",
@@ -286,24 +304,6 @@
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQb0x0bDNGN3hSY0Z4YlY4TmYxNUc5MUwxbXFDbTNscFF2RURyai1TQjg1WXhYdDdGQnJvenJZcmh6Z3hHUUViMG9Zdm9aTF9zQzNObWRRZjZTYjV2WWZlcllXbnFDX1BGc2ZoMVk3Qk1DLXZqLUVERG4wZGlvOVJHY2hGS0lSd1F0bzh4SHYxV3E3UWtPaE5UclJVdUVPQQ?oc=5",
    "src": "Reuters",
    "ts": 1798051750
-  },
-  {
-   "h": "Bitcoin&#39;s four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
-   "hr": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
-   "s": 2,
-   "c": "US",
-   "i": {
-    "tech": -4,
-    "semi": -4,
-    "auto": -4,
-    "lux": -3
-   },
-   "tg": [
-    "Taux d'intérêt"
-   ],
-   "url": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
-   "src": "CNBC",
-   "ts": 1798048093
   }
  ],
  "log": [
