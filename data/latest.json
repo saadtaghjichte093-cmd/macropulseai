@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T02:00:09.060Z",
+ "updated": "2026-12-25T02:51:29.107Z",
  "quotes": {
   "AAPL": {
    "px": 345.67,
@@ -66,7 +66,44 @@
    ],
    "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26296/notice-of-ofac-sanctions-actions",
    "src": "Federal Register",
-   "ts": 1798164243
+   "ts": 1798167172
+  },
+  {
+   "h": "Trump signs first US farm bill since 2018 as growers struggle with high costs - Reuters",
+   "hr": "Trump signs first US farm bill since 2018 as growers struggle with high costs - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
+   },
+   "tg": [
+    "Réglementation"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeDVZVVBzbW5oZmR1d0RLVExBSDlhQ0ZESXlMYm1fMzQ3QWZKdWFSb3RaNjV2VWhMZnJ0a1o5Sjc4S0xhdnZob2RTYTkwNUYxdGx5cUdKeElUVjNhaVFRYUgyTEY4YzFqMmt1N3hyRWVsR3pJbnpHVWZTQXFGb1V3MzU5LXZZbEtEcWdlS3Q4a0w4UGFMR2ZNNkRnb0xtd1B3WnlF?oc=5",
+   "src": "Reuters",
+   "ts": 1798155896
+  },
+  {
+   "h": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains - Reuters",
+   "hr": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": 2,
+    "semi": 2,
+    "auto": 2,
+    "lux": 2
+   },
+   "tg": [
+    "Taux d'intérêt",
+    "Devises"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSTV0bERUNHV5QVIxUUswY01oa2dLVGxHSlVUUHR5VXgzRGZLRTJhbERqM0tCSVJrWjVTY2ZnWXRJZW10UUlyVW1DY1M3M0ZwcmpfNWFZUGlvNU0yMVpTeDV1YmVtQWFCODYyd3pEN2dTdHFVVE13UzZHZi10QTlTaU9rYw?oc=5",
+   "src": "Reuters",
+   "ts": 1798138585
   },
   {
    "h": "Trump says he will sign sweeping chip export controls. US stocks move lower",
@@ -87,76 +124,186 @@
    "ts": 1798135080
   },
   {
-   "h": "Additions and Revisions to the Entity List",
-   "hr": "Additions and Revisions to the Entity List",
+   "h": "India presents bill to hike FDI limit in state-run banks to 49% - Reuters",
+   "hr": "India presents bill to hike FDI limit in state-run banks to 49% - Reuters",
+   "s": 2,
+   "c": "IN",
+   "i": {
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
+   },
+   "tg": [
+    "Réglementation"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQk9BaGdlRC1Ed0VrRlJYRDY3ZUJOM2VxMHB6aHpCNUc5em0yXzVpdzd3X0RRdXFjWVpnRzR6cklTRU4zSzFQNnFDNVpWRFFMWjRSYnd2RWttZGxzcUtteDRISk9CbE80cVY2Y1h2S2VjYzdMOWdUNUpZc0dtUzlKbWFPV3lvVTVEY1l0STZ6bEl2MVJ6YkRMcHQyRldkTkJON0Vz?oc=5",
+   "src": "Reuters",
+   "ts": 1798131993
+  },
+  {
+   "h": "Stocks get Christmas boost from US-China trade truce, dollar firm - Reuters",
+   "hr": "Stocks get Christmas boost from US-China trade truce, dollar firm - Reuters",
+   "s": 1,
+   "c": "CN",
+   "i": {
+    "tech": 1,
+    "semi": 1,
+    "auto": 1,
+    "lux": 1
+   },
+   "tg": [
+    "Devises"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xUTFCaXFpbEhvRjl1TjE1MGR3c2tRVm5IeFlIaVctanoxbk1rYlBsVXYtcnUyWnBwbGJrUXlVb1hmMnU5MUZ2UWlJRXl3d0lDYWFTQXNaeDVqY2d2RTlyWDAwV0Y0aDlrYUJPWHZfeWRsbGptRzJzUy1pWQ?oc=5",
+   "src": "Reuters",
+   "ts": 1798126286
+  },
+  {
+   "h": "Saudi-led coalition intercepts Houthi missile as group claims attacks on kingdom - Reuters",
+   "hr": "Saudi-led coalition intercepts Houthi missile as group claims attacks on kingdom - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
+   },
+   "tg": [
+    "Géopolitique"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRXJqVjlmTUJzWjZXOHBjeDZjLVB1SF9aTkk5R2sySmF1cEdfZU5pRmxnWmxhSHJQVDYwNWRxRjJyVkpWN2UxWGV5S0IwVDJoQnVyV1p1NmsyUVpqZFBxckt5MWFsV1hFMldhOU9paEdwazJOSUFVUE93d2lYSHJqbUNyUEFkNFZmUERlUHI2SktKdy1jMXlsVUdsZ0xEelBIbVZPMHM1b0lYV3lPbjh4S2k5ZTJKYjVxeE52a01iSHBuU0hKU2NF?oc=5",
+   "src": "Reuters",
+   "ts": 1798096478
+  },
+  {
+   "h": "Japan moving to new phase in digital finance, BOJ executive says - Reuters",
+   "hr": "Japan moving to new phase in digital finance, BOJ executive says - Reuters",
+   "s": 2,
+   "c": "JP",
+   "i": {
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
+   },
+   "tg": [
+    "Taux d'intérêt"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYXZHMlNiQXZISTlpMlhJMW5raUtROFM1cFM3LVFweHBoN3hhT3NXdGgtSU1KSjdJWXRnS1Itd3d2QXREQnR5Tk4wM005a2xEQktEUjhKUkFoRG9lbmIyUG5sLUJaV2hiX05Va19ENkNmY0h4RFpNWnNaYVZGVUFQREI5OGVmZkMtSG5Za3FSbDFkVlVSUGVnaDNkNnVlVEFmZ2JfOEhxRQ?oc=5",
+   "src": "Reuters",
+   "ts": 1798083303
+  },
+  {
+   "h": "Ukraine ready to extend ceasefire past holidays, Zelenskiy tells Axios - Reuters",
+   "hr": "Ukraine ready to extend ceasefire past holidays, Zelenskiy tells Axios - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
+   },
+   "tg": [
+    "Géopolitique"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOM19oX1dmX09sMGFhQnczeEhsNHpIVFlQTUd4MWtLSzAwcjVwMDdjekh4NDg0Rk8yZExmQjhkcHZYcDFpOF9tNHJwOTFsNXJvUDlNRHhiNlNnMUVFRXRJNDJ6VzBaUFNqZGd1YVNDTklILW10Vy1zeUR4dzBrSldHSm8wcUxyVjlBcUltb0Y0cVA1Y0t5c04wT3FpMFhKTER5Yi1MVktaVjV4MVFvQXluLWJkZS1Odw?oc=5",
+   "src": "Reuters",
+   "ts": 1798069684
+  },
+  {
+   "h": "Wall Street gains, oil dips after US inflation report - Reuters",
+   "hr": "Wall Street gains, oil dips after US inflation report - Reuters",
+   "s": 1,
+   "c": "US",
+   "i": {
+    "tech": 1,
+    "semi": 1,
+    "auto": 1,
+    "lux": 1
+   },
+   "tg": [
+    "Inflation"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZkVpNUNmLWpGYWNOQzdMQ29vOHptMjRhZ011bTZkc0pjbVVCaENwTTV2X1cybC1xSFc3SDRXMS1SZGVCc2s0V0xzLVBzd0Q3TzFHcnEzcElWdzBLclVRY1dCd1VVSy1RQkVPTUZRc1c2N045OHdFV1pIWE5pRjZlNVlMbw?oc=5",
+   "src": "Reuters",
+   "ts": 1798062218
+  },
+  {
+   "h": "Iranian consul says Iraq drone attack victims targeted for their nationality - Reuters",
+   "hr": "Iranian consul says Iraq drone attack victims targeted for their nationality - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": -2,
+    "semi": -2,
+    "auto": -2,
+    "lux": -2
+   },
+   "tg": [
+    "Géopolitique"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOd3g2UHB5Mng1ZjhzUnVCdTc3bVdDblhZTnF2Qy1Jd3htWWpMQUwzSlhVSWZwZWYxbm5SYmlLZ08xT1BBalg1MWJMUjk4Z3FhWFVLbzd3eGVDeXU2U2xSbWpwTWUweFozSFZYNW9fbEZMdkpIMWFVdmhJQlJuczlhRmVJSnhUMjViNklLMF9IQ3F2c3ZvM2dWbHFBRmtfRzA2a0hfaFZGU1o1MkJ0M083bEh0dkFSNkV4dERQRDNOZHZhZm1N?oc=5",
+   "src": "Reuters",
+   "ts": 1798059831
+  },
+  {
+   "h": "Oil prices settle 3% lower after Trump rules out immediate military action against Iran - Reuters",
+   "hr": "Oil prices settle 3% lower after Trump rules out immediate military action against Iran - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
+   },
+   "tg": [
+    "Géopolitique"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm03RGZUdlRybC1fcC0tMmJPMzc4eTBkN1o5NFFWMlpXUHZKdncxQXdCcDRXWldyM2NkNmJjMFVPcmVCU0hhV1B5N09FNTFlOFpZZWtDcVFVTElDRGx4WGVaajZwcFFhYld3VG92TEVWblFfM2xNMUw1VURsVVQyYTNBc2p1ZmViMHlFY0ZCbXMzajZuNl9fU0lPWlFwQzNJaVdFMzkwc2xxbEN3d0JYRGE5dw?oc=5",
+   "src": "Reuters",
+   "ts": 1798057257
+  },
+  {
+   "h": "US-Iran war triggers profound shift in energy markets, IEA chief tells FT - Reuters",
+   "hr": "US-Iran war triggers profound shift in energy markets, IEA chief tells FT - Reuters",
    "s": 3,
    "c": "US",
    "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
+    "tech": -2,
+    "semi": -3,
+    "auto": -2,
+    "lux": -2
    },
    "tg": [
-    "Guerre commerciale"
+    "Géopolitique"
    ],
-   "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26009/additions-and-revisions-to-the-entity-list",
-   "src": "Federal Register",
-   "ts": 1797897600
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQLUxfckhMUmFiMDFVNmNaN05OWXdiWmlCSGdLQW0zT19kQjJwckNuNFo3YjFocTMwc3JwTFRpaEgwZm9heU9QUm41b0pzY3VUNUVlUTlISU5MTXN4YkNheDVfQTFIWjk4QlVRMHpGWWRsSVQyYk1HS3ZpMEY2VGxOQ1d3eURScW50YS1pMWNBekFob05qUVVFZDlnaWk2ZHJGVGdqN0d1QjlLcjFsREdPSHdNLUhfbXVVeGdEQTFB?oc=5",
+   "src": "Reuters",
+   "ts": 1798055420
   },
   {
-   "h": "Self-Regulatory Organizations; Cboe EDGX Exchange, Inc.; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Amend the Short Term Option Series Program",
-   "hr": "Self-Regulatory Organizations; Cboe EDGX Exchange, Inc.; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Amend the Short Term Option Series Program",
+   "h": "Dollar gains as inflation, growth data back Fed hike bets - Reuters",
+   "hr": "Dollar gains as inflation, growth data back Fed hike bets - Reuters",
    "s": 2,
    "c": "US",
    "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
+    "tech": -2,
+    "semi": -2,
+    "auto": -2,
+    "lux": -2
    },
    "tg": [
-    "Réglementation"
+    "Taux d'intérêt",
+    "Inflation",
+    "Devises"
    ],
-   "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25767/self-regulatory-organizations-cboe-edgx-exchange-inc-notice-of-filing-and-immediate-effectiveness-of",
-   "src": "Federal Register",
-   "ts": 1797552000
-  },
-  {
-   "h": "Self-Regulatory Organizations; Cboe BZX Exchange, Inc.; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Amend the Short Term Option Series Program",
-   "hr": "Self-Regulatory Organizations; Cboe BZX Exchange, Inc.; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Amend the Short Term Option Series Program",
-   "s": 2,
-   "c": "US",
-   "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
-   },
-   "tg": [
-    "Réglementation"
-   ],
-   "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25766/self-regulatory-organizations-cboe-bzx-exchange-inc-notice-of-filing-and-immediate-effectiveness-of",
-   "src": "Federal Register",
-   "ts": 1797552000
-  },
-  {
-   "h": "Self-Regulatory Organizations; The Nasdaq Stock Market LLC; Notice of Filing and Immediate Effectiveness of Proposed Rule Change To Amend Equity 7, Section 118(a) and Section 118(j) To Conform the List of Dates Excluded From the Calculation of Consolidated Volume",
-   "hr": "Self-Regulatory Organizations; The Nasdaq Stock Market LLC; Notice of Filing and Immediate Effectiveness of Proposed Rule Change To Amend Equity 7, Section 118(a) and Section 118(j) To Conform the List of Dates Excluded From the Calculation of Consolidated Volume",
-   "s": 2,
-   "c": "US",
-   "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
-   },
-   "tg": [
-    "Réglementation"
-   ],
-   "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25546/self-regulatory-organizations-the-nasdaq-stock-market-llc-notice-of-filing-and-immediate",
-   "src": "Federal Register",
-   "ts": 1797379200
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWlZzZGxpOENaekJiaExsSTJXMDJHclFyYy10UHR5WDRpMTgtb2pobGcwTmFRSGU0aThZOV9EVlJlS3FNa0ZXd1prSnlRZDk2VzY4SWlXRVlydXI5Yi01WTNGN0JZS2ZLYjBzcEpkT3RLeGZrY291eEdObXVOT3llVllqZlpMeHc3WU5QZkhVQW1VdTFlOGg0d2xJVWtKbVQ1YzVQXzJsZjdUZkE?oc=5",
+   "src": "Reuters",
+   "ts": 1798055016
   }
  ],
  "log": [
@@ -168,7 +315,7 @@
   "OK   US taux directeur",
   "OK   US inflation (CPI sur 12 mois)",
   "OK   US PIB (trimestriel annualisé)",
-  "ERR  EU taux de dépôt : 500 https://data-api.ecb.europa.eu/service/data/FM/D.U2.EUR.4F.KR.DFR.LEV",
+  "OK   EU taux de dépôt",
   "OK   EU inflation (IPCH)",
   "OK   EU PIB (sur un an)",
   "OK   actualités general",
