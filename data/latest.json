@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T11:34:17.440Z",
+ "updated": "2026-12-26T12:47:24.035Z",
  "quotes": {
   "AAPL": {
    "px": 345.67,
@@ -66,7 +66,25 @@
    ],
    "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26296/notice-of-ofac-sanctions-actions",
    "src": "Federal Register",
-   "ts": 1798284862
+   "ts": 1798289272
+  },
+  {
+   "h": "Boko Haram attack kills 56 Chadian soldiers, army statement says - Reuters",
+   "hr": "Boko Haram attack kills 56 Chadian soldiers, army statement says - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": -2,
+    "semi": -2,
+    "auto": -2,
+    "lux": -2
+   },
+   "tg": [
+    "Géopolitique"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPckxPTkJlUkJHSGwydXhWODJuSlI4ZmtZYVlPU0NEYml6RGgzcFpGWkNMRTdiTXh2dHNIaExLNUQtZGVNRzVWNDV1S1dQc2xnWDl0M1VkLXBicmdvOEdZaGVFVXVxSWJZTXl4cXlBQ2xMUHJ2THNIWXJNTGRxQjdPRFVDalVqNk5SNjNXVlhWUWVHT2pZRzVwTml6M2N3d3lrQlo0eG1ZYlRPdTBTMEJDUFJn?oc=5",
+   "src": "Reuters",
+   "ts": 1798275892
   },
   {
    "h": "Iran-backed Iraq militia says it attacked US base in Kuwait - Reuters",
@@ -286,24 +304,6 @@
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQk9BaGdlRC1Ed0VrRlJYRDY3ZUJOM2VxMHB6aHpCNUc5em0yXzVpdzd3X0RRdXFjWVpnRzR6cklTRU4zSzFQNnFDNVpWRFFMWjRSYnd2RWttZGxzcUtteDRISk9CbE80cVY2Y1h2S2VjYzdMOWdUNUpZc0dtUzlKbWFPV3lvVTVEY1l0STZ6bEl2MVJ6YkRMcHQyRldkTkJON0Vz?oc=5",
    "src": "Reuters",
    "ts": 1798131993
-  },
-  {
-   "h": "US, China agree to extend trade truce for six months despite chip tensions - Reuters",
-   "hr": "US, China agree to extend trade truce for six months despite chip tensions - Reuters",
-   "s": 2,
-   "c": "CN",
-   "i": {
-    "tech": -2,
-    "semi": -2,
-    "auto": -2,
-    "lux": -2
-   },
-   "tg": [
-    "Géopolitique"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5",
-   "src": "Reuters",
-   "ts": 1798129101
   }
  ],
  "log": [
