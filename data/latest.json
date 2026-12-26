@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T15:35:10.322Z",
+ "updated": "2026-12-26T16:37:35.158Z",
  "quotes": {
   "AAPL": {
    "px": 345.67,
@@ -66,7 +66,25 @@
    ],
    "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26296/notice-of-ofac-sanctions-actions",
    "src": "Federal Register",
-   "ts": 1798299317
+   "ts": 1798303078
+  },
+  {
+   "h": "Two women killed in Riyadh by shrapnel from intercepted Houthi missile - Reuters",
+   "hr": "Two women killed in Riyadh by shrapnel from intercepted Houthi missile - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
+   },
+   "tg": [
+    "Géopolitique"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYXJwSWxxSFVQNFc0SjVCa3k4WFNaWlFidGtreXdDYzNyQTlOTS11a1lOUkNESy10T1YySG1PRVNPUXZQa2dPZFFLM0RKdXFIWnhFc0JoR2loMDg5c1RFbkJYeU0xUjZQYkd5bWtrN2NmRUZlSUdTUC1zbU41TDVrd1FQeHp3cHFSNGdSVWkwcHhxeXc4OFFmU2FoZks2RV81RlcxclJrNnJPV2VuVmNLRmpiaGp4bFJueGRxdjdXLURha21lUjJuZA?oc=5",
+   "src": "Reuters",
+   "ts": 1798299659
   },
   {
    "h": "Boko Haram attack kills 56 Chadian soldiers, army statement says - Reuters",
@@ -286,24 +304,6 @@
    "url": "https://investinglive.com/news/trump-says-he-will-sign-sweeping-chip-export-controls-us-stocks-move-lower/",
    "src": "Forexlive",
    "ts": 1798135080
-  },
-  {
-   "h": "Trump to sign bill restricting China&#39;s access to AI chips; Beijing threatens retaliation - Reuters",
-   "hr": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation - Reuters",
-   "s": 2,
-   "c": "US",
-   "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
-   },
-   "tg": [
-    "Réglementation"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
-   "src": "Reuters",
-   "ts": 1798134960
   }
  ],
  "log": [
