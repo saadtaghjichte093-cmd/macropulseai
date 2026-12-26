@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T23:36:16.063Z",
+ "updated": "2026-12-26T00:57:25.321Z",
  "quotes": {
   "AAPL": {
    "px": 345.67,
@@ -66,7 +66,7 @@
    ],
    "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26296/notice-of-ofac-sanctions-actions",
    "src": "Federal Register",
-   "ts": 1798241840
+   "ts": 1798246654
   },
   {
    "h": "Sudan&#39;s military and rival RSF battle near Ethiopian border - Reuters",
@@ -288,22 +288,23 @@
    "ts": 1798129101
   },
   {
-   "h": "US-Iran war triggers profound shift in energy markets, IEA chief tells FT - Reuters",
-   "hr": "US-Iran war triggers profound shift in energy markets, IEA chief tells FT - Reuters",
-   "s": 3,
-   "c": "US",
+   "h": "Indian central bank turned net seller of dollars in October, data shows - Reuters",
+   "hr": "Indian central bank turned net seller of dollars in October, data shows - Reuters",
+   "s": 2,
+   "c": "IN",
    "i": {
-    "tech": -2,
-    "semi": -3,
-    "auto": -2,
-    "lux": -2
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
    },
    "tg": [
-    "Géopolitique"
+    "Taux d'intérêt",
+    "Devises"
    ],
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQLUxfckhMUmFiMDFVNmNaN05OWXdiWmlCSGdLQW0zT19kQjJwckNuNFo3YjFocTMwc3JwTFRpaEgwZm9heU9QUm41b0pzY3VUNUVlUTlISU5MTXN4YkNheDVfQTFIWjk4QlVRMHpGWWRsSVQyYk1HS3ZpMEY2VGxOQ1d3eURScW50YS1pMWNBekFob05qUVVFZDlnaWk2ZHJGVGdqN0d1QjlLcjFsREdPSHdNLUhfbXVVeGdEQTFB?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUVZBNFdlc3BNWkUyS1UyM1pGaTUtTm1Ec1NMQk5wR19OX0pUQ1lfV0I1TjVPX0RSRU0tSkJHeWJIdTVZWkJleWZ1dXpWT3paWHQ3Y2dtbEVsclZRRTkwMl9DcUJ1Nk10ZDFPOENuSi1WS3VjWEpXSFozX0Z0WXB1MnJLdzRGX21KdWZtLUJGdTU0Wm1uckNTbVUtMzdlWDhOd0licFRsbEVHQmlrNHU0dUVn?oc=5",
    "src": "Reuters",
-   "ts": 1798113032
+   "ts": 1798118543
   }
  ],
  "log": [
