@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T20:35:29.680Z",
+ "updated": "2026-12-26T21:33:49.886Z",
  "quotes": {
   "AAPL": {
    "px": 345.67,
@@ -66,7 +66,25 @@
    ],
    "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26296/notice-of-ofac-sanctions-actions",
    "src": "Federal Register",
-   "ts": 1798317336
+   "ts": 1798320833
+  },
+  {
+   "h": "Israeli military says it struck Hezbollah&#39;s chief of staff - Reuters",
+   "hr": "Israeli military says it struck Hezbollah's chief of staff - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
+   },
+   "tg": [
+    "Géopolitique"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVZPdlpqOEhIWTVOcWEtaGw1SmxFSlBjeEtHZFctNUdETGdiVkJMaF9HTWlnMnBPeGNyNWhkWXhBeTVjNFJkdmZXY1hOQ0kxZEdidEJlaGZmWTV2NHlyRjBqWEY5RTAxT3ViNkdyWXA3TEw1M1kyZWprM0pGRnBhTlU3S09RbWpDalVBZW8zR0FKY0sxUC1waU5pOUlPNHg2OV95RUoxNHpUSEFWbHc?oc=5",
+   "src": "Reuters",
+   "ts": 1798318791
   },
   {
    "h": "Two women killed in Riyadh by shrapnel from intercepted Houthi missile - Reuters",
@@ -286,24 +304,6 @@
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xUTFCaXFpbEhvRjl1TjE1MGR3c2tRVm5IeFlIaVctanoxbk1rYlBsVXYtcnUyWnBwbGJrUXlVb1hmMnU5MUZ2UWlJRXl3d0lDYWFTQXNaeDVqY2d2RTlyWDAwV0Y0aDlrYUJPWHZfeWRsbGptRzJzUy1pWQ?oc=5",
    "src": "Reuters",
    "ts": 1798141291
-  },
-  {
-   "h": "Trump says he will sign sweeping chip export controls. US stocks move lower",
-   "hr": "Trump says he will sign sweeping chip export controls. US stocks move lower",
-   "s": 2,
-   "c": "US",
-   "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
-   },
-   "tg": [
-    "Guerre commerciale"
-   ],
-   "url": "https://investinglive.com/news/trump-says-he-will-sign-sweeping-chip-export-controls-us-stocks-move-lower/",
-   "src": "Forexlive",
-   "ts": 1798135080
   }
  ],
  "log": [
