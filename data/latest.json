@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T07:53:32.339Z",
+ "updated": "2026-12-27T08:44:10.359Z",
  "quotes": {
   "AAPL": {
    "px": 345.67,
@@ -66,7 +66,7 @@
    ],
    "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26296/notice-of-ofac-sanctions-actions",
    "src": "Federal Register",
-   "ts": 1798358016
+   "ts": 1798361055
   },
   {
    "h": "Israeli military kills Hezbollah commander, group says - Reuters",
@@ -156,7 +156,7 @@
    ],
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNEI0VHI1VEJ1YzBoRXJYdDVyUTQ3MXh5NTVyQ2tTM1FjdmtXdHFUSU94V2N5bkdGeUhxX082VEh3NFp0YzdjUEl0WGRsMVdIMkkyN3d5bkF1WTFUcWJkQXJRSVc0RnFtaEpaY0RaVTVKV0xHcmI5c0RuY3FnOGktX193S0Vad044Y2tiem9MSV9Oc3A5WU9RbnNfZ1hjanhmOG1BTU45bFdtRXd0MXZrSTFHakg?oc=5",
    "src": "Reuters",
-   "ts": 1798250640
+   "ts": 1798250698
   },
   {
    "h": "Sudan&#39;s military and rival RSF battle near Ethiopian border - Reuters",
@@ -287,23 +287,22 @@
    "ts": 1798184136
   },
   {
-   "h": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains - Reuters",
-   "hr": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains - Reuters",
-   "s": 2,
-   "c": "US",
+   "h": "Japan plans $2.3 billion rare earth push at remote Pacific island - Reuters",
+   "hr": "Japan plans $2.3 billion rare earth push at remote Pacific island - Reuters",
+   "s": 1,
+   "c": "JP",
    "i": {
-    "tech": 2,
-    "semi": 2,
-    "auto": 2,
-    "lux": 2
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
    },
    "tg": [
-    "Taux d'intérêt",
-    "Devises"
+    "Chaîne d'approvisionnement"
    ],
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSTV0bERUNHV5QVIxUUswY01oa2dLVGxHSlVUUHR5VXgzRGZLRTJhbERqM0tCSVJrWjVTY2ZnWXRJZW10UUlyVW1DY1M3M0ZwcmpfNWFZUGlvNU0yMVpTeDV1YmVtQWFCODYyd3pEN2dTdHFVVE13UzZHZi10QTlTaU9rYw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQXpPOHU2elpYampkZ1VjekNKMmk2QXpXU2tiaGhZZVN6SUZTOWpsTTVwQUh0dGFwU194WG9QTGN0bXdJMHRieldEYmZ1SkFZQnNhSHZ2Z1haS25jN2JlS0ltWU5WRVFuMHFHb05KWW1kT1E2MmxPUFNmdk9XN1hFYlhQUlY1cFFhemU1eVdzRjVMUTZtLXNDNGJTakd2M2JSeHpYblRIM05DZUhaNXZUTWJfeEE3Mlk?oc=5",
    "src": "Reuters",
-   "ts": 1798144613
+   "ts": 1798158600
   }
  ],
  "log": [
