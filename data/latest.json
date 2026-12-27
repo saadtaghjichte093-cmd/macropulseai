@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T09:39:09.443Z",
+ "updated": "2026-12-27T10:36:26.676Z",
  "quotes": {
   "AAPL": {
    "px": 345.67,
@@ -66,11 +66,29 @@
    ],
    "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26296/notice-of-ofac-sanctions-actions",
    "src": "Federal Register",
-   "ts": 1798364355
+   "ts": 1798367791
   },
   {
-   "h": "Israeli military kills Hezbollah commander, group says - Reuters",
-   "hr": "Israeli military kills Hezbollah commander, group says - Reuters",
+   "h": "Israel launches wave of strikes on eastern Lebanon in escalating attacks on Hezbollah - Reuters",
+   "hr": "Israel launches wave of strikes on eastern Lebanon in escalating attacks on Hezbollah - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
+   },
+   "tg": [
+    "Géopolitique"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbVVkOEJIM1lSakhoWjBfUzhJVnh4UHVnVEZSRjlRc01DVlBCTTdPOTNIXzZuckJiQUxwMVk4WnpMUjhkYXJzbThsbGZQOXEwVTIxazktVnB3TFdNY29NVUtkX2haeUdtSjV5SmZEY18zZmRKVzJha2xUd1BtRVFyU2M2ZVZpeXUtVzFRZm1mQmdSMjZld2RFbHNDNWIyR3dNRWIxTm4tNE05ak5kN2VBcW0zTm5TcGh5TUZ2Y3phbUt4TXRfQ3c?oc=5",
+   "src": "Reuters",
+   "ts": 1798365220
+  },
+  {
+   "h": "Israeli military says it will strike Hezbollah in Bekaa after killing group&#39;s commander - Reuters",
+   "hr": "Israeli military says it will strike Hezbollah in Bekaa after killing group's commander - Reuters",
    "s": 2,
    "c": "US",
    "i": {
@@ -84,7 +102,7 @@
    ],
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVZPdlpqOEhIWTVOcWEtaGw1SmxFSlBjeEtHZFctNUdETGdiVkJMaF9HTWlnMnBPeGNyNWhkWXhBeTVjNFJkdmZXY1hOQ0kxZEdidEJlaGZmWTV2NHlyRjBqWEY5RTAxT3ViNkdyWXA3TEw1M1kyZWprM0pGRnBhTlU3S09RbWpDalVBZW8zR0FKY0sxUC1waU5pOUlPNHg2OV95RUoxNHpUSEFWbHc?oc=5",
    "src": "Reuters",
-   "ts": 1798351761
+   "ts": 1798365046
   },
   {
    "h": "Chilean court orders extension of shutdown at Anglo American&#39;s copper mine - Reuters",
@@ -268,8 +286,8 @@
    "ts": 1798196780
   },
   {
-   "h": "PODCAST: Trade truce extension, rare earths and Russia-Ukraine Christmas ceasefire - Reuters",
-   "hr": "PODCAST: Trade truce extension, rare earths and Russia-Ukraine Christmas ceasefire - Reuters",
+   "h": "Trump to sign bill restricting China&#39;s access to AI chips; Beijing threatens retaliation - Reuters",
+   "hr": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation - Reuters",
    "s": 2,
    "c": "US",
    "i": {
@@ -279,30 +297,11 @@
     "lux": 0
    },
    "tg": [
-    "Géopolitique",
-    "Chaîne d'approvisionnement"
+    "Réglementation"
    ],
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUkhheW93cDJ5MEZyRVA2TVRRRndNV2w0emd2UldJdTR2RnZCeXFvZjJ4NHFnMUYwNUd6aHRselhib2VNQjRvX1ZfRFRKeUdmR2w4T3NQZldWVFpjMGNMMUI2dDl6LUM4elRXQUJITy0xNFlNd2VuYW5VNVdiUXB4TUdSY3JCSXh0bnBBZ0NvTzVGeWFIWVFfcUtFeDNfM2hFNFV3bE41MFdkeGYtTDA5Zy1qbw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
    "src": "Reuters",
-   "ts": 1798184136
-  },
-  {
-   "h": "Japan plans $2.3 billion rare earth push at remote Pacific island - Reuters",
-   "hr": "Japan plans $2.3 billion rare earth push at remote Pacific island - Reuters",
-   "s": 1,
-   "c": "JP",
-   "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
-   },
-   "tg": [
-    "Chaîne d'approvisionnement"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQXpPOHU2elpYampkZ1VjekNKMmk2QXpXU2tiaGhZZVN6SUZTOWpsTTVwQUh0dGFwU194WG9QTGN0bXdJMHRieldEYmZ1SkFZQnNhSHZ2Z1haS25jN2JlS0ltWU5WRVFuMHFHb05KWW1kT1E2MmxPUFNmdk9XN1hFYlhQUlY1cFFhemU1eVdzRjVMUTZtLXNDNGJTakd2M2JSeHpYblRIM05DZUhaNXZUTWJfeEE3Mlk?oc=5",
-   "src": "Reuters",
-   "ts": 1798158600
+   "ts": 1798192177
   }
  ],
  "log": [
