@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T13:46:34.334Z",
+ "updated": "2026-12-27T14:36:08.962Z",
  "quotes": {
   "AAPL": {
    "px": 345.67,
@@ -66,7 +66,61 @@
    ],
    "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26296/notice-of-ofac-sanctions-actions",
    "src": "Federal Register",
-   "ts": 1798379201
+   "ts": 1798382178
+  },
+  {
+   "h": "Israel&#39;s central bank governor Amir Yaron announces his resignation - Reuters",
+   "hr": "Israel's central bank governor Amir Yaron announces his resignation - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
+   },
+   "tg": [
+    "Taux d'intérêt"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTThmc2ZfRFFUeHhhR01pbnRjRTVDOGxyUkp0bmROUEJZWlBWaVczbTZhb3hUZ0txVnRIa2lQZHNfWVE5T2laNXFsNnhiU2x3WXNrdU1wbEZPcHZjLU1OS05Nem1MVHU1ZGNDRU5tdmdjZks0X2tGSGlOZkhCRG1VaDJhZWlJdHVhdVJEZ3JxX1ZNMVp5OWdpeVQ4cTBSMGt4MDlCT0Vuaw?oc=5",
+   "src": "Reuters",
+   "ts": 1798378897
+  },
+  {
+   "h": "China completes US trade barrier probes, holds back findings - Reuters",
+   "hr": "China completes US trade barrier probes, holds back findings - Reuters",
+   "s": 2,
+   "c": "CN",
+   "i": {
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
+   },
+   "tg": [
+    "Réglementation"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaUpJOFBJNFV2UWtiM3dodmg4RFBiYmE1YTFMNGs1NEp2WjNUZEpILTU0QU94ZnloWjVWXzVybXVFclo1cTgzVzE3cno2Q0NjWFVLSU1aZlowYVpCRU9fcVVyQnBtal9vMUNIdmw3bDBXRzBnM3FjMTd4MlB0TTI2aDZOWWZvQm0tMlA1ekluUlRwWU1WOC1XRTdVbUFYRmY1RWs1N0NrSzlta1U?oc=5",
+   "src": "Reuters",
+   "ts": 1798378406
+  },
+  {
+   "h": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander - Reuters",
+   "hr": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
+   },
+   "tg": [
+    "Géopolitique"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbVVkOEJIM1lSakhoWjBfUzhJVnh4UHVnVEZSRjlRc01DVlBCTTdPOTNIXzZuckJiQUxwMVk4WnpMUjhkYXJzbThsbGZQOXEwVTIxazktVnB3TFdNY29NVUtkX2haeUdtSjV5SmZEY18zZmRKVzJha2xUd1BtRVFyU2M2ZVZpeXUtVzFRZm1mQmdSMjZld2RFbHNDNWIyR3dNRWIxTm4tNE05ak5kN2VBcW0zTm5TcGh5TUZ2Y3phbUt4TXRfQ3c?oc=5",
+   "src": "Reuters",
+   "ts": 1798377468
   },
   {
    "h": "Israeli military says it will strike Hezbollah in Bekaa after killing group&#39;s commander - Reuters",
@@ -85,42 +139,6 @@
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVZPdlpqOEhIWTVOcWEtaGw1SmxFSlBjeEtHZFctNUdETGdiVkJMaF9HTWlnMnBPeGNyNWhkWXhBeTVjNFJkdmZXY1hOQ0kxZEdidEJlaGZmWTV2NHlyRjBqWEY5RTAxT3ViNkdyWXA3TEw1M1kyZWprM0pGRnBhTlU3S09RbWpDalVBZW8zR0FKY0sxUC1waU5pOUlPNHg2OV95RUoxNHpUSEFWbHc?oc=5",
    "src": "Reuters",
    "ts": 1798376364
-  },
-  {
-   "h": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander - Reuters",
-   "hr": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander - Reuters",
-   "s": 2,
-   "c": "US",
-   "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
-   },
-   "tg": [
-    "Géopolitique"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbVVkOEJIM1lSakhoWjBfUzhJVnh4UHVnVEZSRjlRc01DVlBCTTdPOTNIXzZuckJiQUxwMVk4WnpMUjhkYXJzbThsbGZQOXEwVTIxazktVnB3TFdNY29NVUtkX2haeUdtSjV5SmZEY18zZmRKVzJha2xUd1BtRVFyU2M2ZVZpeXUtVzFRZm1mQmdSMjZld2RFbHNDNWIyR3dNRWIxTm4tNE05ak5kN2VBcW0zTm5TcGh5TUZ2Y3phbUt4TXRfQ3c?oc=5",
-   "src": "Reuters",
-   "ts": 1798374945
-  },
-  {
-   "h": "China completes US trade barrier probes, holds back findings - Reuters",
-   "hr": "China completes US trade barrier probes, holds back findings - Reuters",
-   "s": 2,
-   "c": "CN",
-   "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
-   },
-   "tg": [
-    "Réglementation"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaUpJOFBJNFV2UWtiM3dodmg4RFBiYmE1YTFMNGs1NEp2WjNUZEpILTU0QU94ZnloWjVWXzVybXVFclo1cTgzVzE3cno2Q0NjWFVLSU1aZlowYVpCRU9fcVVyQnBtal9vMUNIdmw3bDBXRzBnM3FjMTd4MlB0TTI2aDZOWWZvQm0tMlA1ekluUlRwWU1WOC1XRTdVbUFYRmY1RWs1N0NrSzlta1U?oc=5",
-   "src": "Reuters",
-   "ts": 1798372407
   },
   {
    "h": "Iran prioritises military spending as war squeezes finances - Reuters",
@@ -284,24 +302,6 @@
    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdUdhU2ZWYVBfMmlIZ1NxTGgzMkxSZ0dMVnI3MFpSeVhEVUYtMDVXVlY4SUlKcmVLMVhqSmNOMUlMeVBSMVFtd3B5S0Vad2M5dUIzZXRrZEc1clQxUGdkblJUUTZOV0hNejdHb3RWOU5WX3pBN2Yzb0pzaGdxdVo2b3NWVG9sTVMwOVFKQ0VUV09LVkFzRVh6Q3VnZjFLQlYtZnRnNHp4YnBQOUZtaDFjQWhfODh1ckY4UDJYcE5yUGJIMk1XU1VicHhVNy1HUQ?oc=5",
    "src": "Reuters",
    "ts": 1798218900
-  },
-  {
-   "h": "UAE markets subdued as US interest rate expectations weigh - Reuters",
-   "hr": "UAE markets subdued as US interest rate expectations weigh - Reuters",
-   "s": 2,
-   "c": "US",
-   "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
-   },
-   "tg": [
-    "Taux d'intérêt"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbzBjXzNIZW9QSDhKMFc4aFRQSlYwRm5rdXE5dVJYQ09WN19aVWd3dm0zYVpqQlFvd3ZWUHpMdEc5UnRCYnJiMnlwcm4zWFZVRjZFcFFJM0dVYjh6WFpUUXNqY2dqeWJVZmFTMWFZSFA1WmhWWFRnQTlTRFZuMDhxV2dPQmtzRmVwald4a2p2S1JVOVZEMnc0bVFjVXVpSHI5VWJjeEpGenQzVmUya0E?oc=5",
-   "src": "Reuters",
-   "ts": 1798202818
   }
  ],
  "log": [
