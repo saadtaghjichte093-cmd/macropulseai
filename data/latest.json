@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T20:36:13.554Z",
+ "updated": "2026-12-27T21:34:19.878Z",
  "quotes": {
   "AAPL": {
    "px": 345.67,
@@ -66,7 +66,43 @@
    ],
    "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26296/notice-of-ofac-sanctions-actions",
    "src": "Federal Register",
-   "ts": 1798403778
+   "ts": 1798407267
+  },
+  {
+   "h": "US Democrats, some Republicans warn against Trump attack on Cuba - Reuters",
+   "hr": "US Democrats, some Republicans warn against Trump attack on Cuba - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": -2,
+    "semi": -2,
+    "auto": -2,
+    "lux": -2
+   },
+   "tg": [
+    "Géopolitique"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaEcxNjRUNGtmeW1Hc3pBMFZNV29hQlU3Vk1XSW92SmFaS2R3QVZCN0ZFRDJNbGlZQTZzZ3ZfSDdSWGxKMlhNS2s4UEpXVEZXOFFwOVlTelJWRERybDEzRXVoWWZFX0pINVBiNVQ3cHJEY3hIMXI0dzhyZTMxWGpfZWctd3NVQ0Jva0Jpb191dkp2UE0zSkI4SVZxVXpWX25MMllBRnNzTVY?oc=5",
+   "src": "Reuters",
+   "ts": 1798403974
+  },
+  {
+   "h": "Serbia&#39;s Saicic set to win presidential vote-pollster - Reuters",
+   "hr": "Serbia's Saicic set to win presidential vote-pollster - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
+   },
+   "tg": [
+    "Élections"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTGdlV1p6SEpYNzQ1ZzkyaVpNczVnNGJBamNMR2dpRHhiYTcxNnlLcDdNUFBEc1JMdThjTF9lYjVvVUZ4bXJRXzRSWUR2ZXNjbElmVjgyVFJ4N19HQVh3UFAybk92Y2RBN1hyTGJNQ3NTa1ZJS3VyZE1tZDk2NXFVRGlxUUowVE1YeEpNRjBhb0hDUno4Y3c?oc=5",
+   "src": "Reuters",
+   "ts": 1798402724
   },
   {
    "h": "Israel central bank chief to step down nearly two years early - Reuters",
@@ -85,24 +121,6 @@
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTThmc2ZfRFFUeHhhR01pbnRjRTVDOGxyUkp0bmROUEJZWlBWaVczbTZhb3hUZ0txVnRIa2lQZHNfWVE5T2laNXFsNnhiU2x3WXNrdU1wbEZPcHZjLU1OS05Nem1MVHU1ZGNDRU5tdmdjZks0X2tGSGlOZkhCRG1VaDJhZWlJdHVhdVJEZ3JxX1ZNMVp5OWdpeVQ4cTBSMGt4MDlCT0Vuaw?oc=5",
    "src": "Reuters",
    "ts": 1798399912
-  },
-  {
-   "h": "US Democrats, some Republicans warn against Trump attack on Cuba - Reuters",
-   "hr": "US Democrats, some Republicans warn against Trump attack on Cuba - Reuters",
-   "s": 2,
-   "c": "US",
-   "i": {
-    "tech": -2,
-    "semi": -2,
-    "auto": -2,
-    "lux": -2
-   },
-   "tg": [
-    "Géopolitique"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaEcxNjRUNGtmeW1Hc3pBMFZNV29hQlU3Vk1XSW92SmFaS2R3QVZCN0ZFRDJNbGlZQTZzZ3ZfSDdSWGxKMlhNS2s4UEpXVEZXOFFwOVlTelJWRERybDEzRXVoWWZFX0pINVBiNVQ3cHJEY3hIMXI0dzhyZTMxWGpfZWctd3NVQ0Jva0Jpb191dkp2UE0zSkI4SVZxVXpWX25MMllBRnNzTVY?oc=5",
-   "src": "Reuters",
-   "ts": 1798399359
   },
   {
    "h": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander - Reuters",
@@ -195,24 +213,6 @@
    "ts": 1798377082
   },
   {
-   "h": "Israeli military says it will strike Hezbollah in Bekaa after killing group&#39;s commander - Reuters",
-   "hr": "Israeli military says it will strike Hezbollah in Bekaa after killing group's commander - Reuters",
-   "s": 2,
-   "c": "US",
-   "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
-   },
-   "tg": [
-    "Géopolitique"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVZPdlpqOEhIWTVOcWEtaGw1SmxFSlBjeEtHZFctNUdETGdiVkJMaF9HTWlnMnBPeGNyNWhkWXhBeTVjNFJkdmZXY1hOQ0kxZEdidEJlaGZmWTV2NHlyRjBqWEY5RTAxT3ViNkdyWXA3TEw1M1kyZWprM0pGRnBhTlU3S09RbWpDalVBZW8zR0FKY0sxUC1waU5pOUlPNHg2OV95RUoxNHpUSEFWbHc?oc=5",
-   "src": "Reuters",
-   "ts": 1798376364
-  },
-  {
    "h": "Iran prioritises military spending as war squeezes finances - Reuters",
    "hr": "Iran prioritises military spending as war squeezes finances - Reuters",
    "s": 3,
@@ -249,6 +249,24 @@
    "ts": 1798331977
   },
   {
+   "h": "Israeli military says it will strike Hezbollah in Bekaa after killing group&#39;s commander - Reuters",
+   "hr": "Israeli military says it will strike Hezbollah in Bekaa after killing group's commander - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
+   },
+   "tg": [
+    "Géopolitique"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVZPdlpqOEhIWTVOcWEtaGw1SmxFSlBjeEtHZFctNUdETGdiVkJMaF9HTWlnMnBPeGNyNWhkWXhBeTVjNFJkdmZXY1hOQ0kxZEdidEJlaGZmWTV2NHlyRjBqWEY5RTAxT3ViNkdyWXA3TEw1M1kyZWprM0pGRnBhTlU3S09RbWpDalVBZW8zR0FKY0sxUC1waU5pOUlPNHg2OV95RUoxNHpUSEFWbHc?oc=5",
+   "src": "Reuters",
+   "ts": 1798313820
+  },
+  {
    "h": "Two women killed in Riyadh by shrapnel from intercepted Houthi missile - Reuters",
    "hr": "Two women killed in Riyadh by shrapnel from intercepted Houthi missile - Reuters",
    "s": 2,
@@ -283,24 +301,6 @@
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPckxPTkJlUkJHSGwydXhWODJuSlI4ZmtZYVlPU0NEYml6RGgzcFpGWkNMRTdiTXh2dHNIaExLNUQtZGVNRzVWNDV1S1dQc2xnWDl0M1VkLXBicmdvOEdZaGVFVXVxSWJZTXl4cXlBQ2xMUHJ2THNIWXJNTGRxQjdPRFVDalVqNk5SNjNXVlhWUWVHT2pZRzVwTml6M2N3d3lrQlo0eG1ZYlRPdTBTMEJDUFJn?oc=5",
    "src": "Reuters",
    "ts": 1798275892
-  },
-  {
-   "h": "Myanmar&#39;s military-backed leader to visit China ahead of peace conference - Reuters",
-   "hr": "Myanmar's military-backed leader to visit China ahead of peace conference - Reuters",
-   "s": 2,
-   "c": "CN",
-   "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
-   },
-   "tg": [
-    "Géopolitique"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNEI0VHI1VEJ1YzBoRXJYdDVyUTQ3MXh5NTVyQ2tTM1FjdmtXdHFUSU94V2N5bkdGeUhxX082VEh3NFp0YzdjUEl0WGRsMVdIMkkyN3d5bkF1WTFUcWJkQXJRSVc0RnFtaEpaY0RaVTVKV0xHcmI5c0RuY3FnOGktX193S0Vad044Y2tiem9MSV9Oc3A5WU9RbnNfZ1hjanhmOG1BTU45bFdtRXd0MXZrSTFHakg?oc=5",
-   "src": "Reuters",
-   "ts": 1798250640
   }
  ],
  "log": [
