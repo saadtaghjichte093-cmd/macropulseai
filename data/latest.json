@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T03:57:13.387Z",
+ "updated": "2026-12-28T05:08:29.215Z",
  "quotes": {
   "AAPL": {
    "px": 345.67,
@@ -50,6 +50,42 @@
   }
  },
  "feed": [
+  {
+   "h": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander - Reuters",
+   "hr": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
+   },
+   "tg": [
+    "Géopolitique"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbVVkOEJIM1lSakhoWjBfUzhJVnh4UHVnVEZSRjlRc01DVlBCTTdPOTNIXzZuckJiQUxwMVk4WnpMUjhkYXJzbThsbGZQOXEwVTIxazktVnB3TFdNY29NVUtkX2haeUdtSjV5SmZEY18zZmRKVzJha2xUd1BtRVFyU2M2ZVZpeXUtVzFRZm1mQmdSMjZld2RFbHNDNWIyR3dNRWIxTm4tNE05ak5kN2VBcW0zTm5TcGh5TUZ2Y3phbUt4TXRfQ3c?oc=5",
+   "src": "Reuters",
+   "ts": 1798429045
+  },
+  {
+   "h": "US Democrats, some Republicans warn against Trump attack on Cuba - Reuters",
+   "hr": "US Democrats, some Republicans warn against Trump attack on Cuba - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": -2,
+    "semi": -2,
+    "auto": -2,
+    "lux": -2
+   },
+   "tg": [
+    "Géopolitique"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaEcxNjRUNGtmeW1Hc3pBMFZNV29hQlU3Vk1XSW92SmFaS2R3QVZCN0ZFRDJNbGlZQTZzZ3ZfSDdSWGxKMlhNS2s4UEpXVEZXOFFwOVlTelJWRERybDEzRXVoWWZFX0pINVBiNVQ3cHJEY3hIMXI0dzhyZTMxWGpfZWctd3NVQ0Jva0Jpb191dkp2UE0zSkI4SVZxVXpWX25MMllBRnNzTVY?oc=5",
+   "src": "Reuters",
+   "ts": 1798429040
+  },
   {
    "h": "Oil falls as US push for direct talks with Iran reduces Middle East tensions - Reuters",
    "hr": "Oil falls as US push for direct talks with Iran reduces Middle East tensions - Reuters",
@@ -159,24 +195,6 @@
    "ts": 1798418638
   },
   {
-   "h": "US Democrats, some Republicans warn against Trump attack on Cuba - Reuters",
-   "hr": "US Democrats, some Republicans warn against Trump attack on Cuba - Reuters",
-   "s": 2,
-   "c": "US",
-   "i": {
-    "tech": -2,
-    "semi": -2,
-    "auto": -2,
-    "lux": -2
-   },
-   "tg": [
-    "Géopolitique"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaEcxNjRUNGtmeW1Hc3pBMFZNV29hQlU3Vk1XSW92SmFaS2R3QVZCN0ZFRDJNbGlZQTZzZ3ZfSDdSWGxKMlhNS2s4UEpXVEZXOFFwOVlTelJWRERybDEzRXVoWWZFX0pINVBiNVQ3cHJEY3hIMXI0dzhyZTMxWGpfZWctd3NVQ0Jva0Jpb191dkp2UE0zSkI4SVZxVXpWX25MMllBRnNzTVY?oc=5",
-   "src": "Reuters",
-   "ts": 1798418078
-  },
-  {
    "h": "Notice of OFAC Sanctions Actions",
    "hr": "Notice of OFAC Sanctions Actions",
    "s": 3,
@@ -265,24 +283,6 @@
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONDFmWEpMREw4bnNHSUxFZndSaml6MkUtd2tmYTQ0cHBVMHk4Ymt2azZhbUNVUkJqNE5ONkZBQVhzTTcwRDZkVzdaa2s4ZXlqNmFDNUZnenU2a0lxT0Jkc2JlSFFBaHBzUldWZVNHTW5DZURxSXRGaVN1OGVLNUkyU1Y2bC1rR0Q4QzlIWV9Hbmx4MjBkSzBpMXFXOXo5YlVxaFU0SjhGNEtDbTUxRkE?oc=5",
    "src": "Reuters",
    "ts": 1798399502
-  },
-  {
-   "h": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander - Reuters",
-   "hr": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander - Reuters",
-   "s": 2,
-   "c": "US",
-   "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
-   },
-   "tg": [
-    "Géopolitique"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbVVkOEJIM1lSakhoWjBfUzhJVnh4UHVnVEZSRjlRc01DVlBCTTdPOTNIXzZuckJiQUxwMVk4WnpMUjhkYXJzbThsbGZQOXEwVTIxazktVnB3TFdNY29NVUtkX2haeUdtSjV5SmZEY18zZmRKVzJha2xUd1BtRVFyU2M2ZVZpeXUtVzFRZm1mQmdSMjZld2RFbHNDNWIyR3dNRWIxTm4tNE05ak5kN2VBcW0zTm5TcGh5TUZ2Y3phbUt4TXRfQ3c?oc=5",
-   "src": "Reuters",
-   "ts": 1798388828
   },
   {
    "h": "Haiti omits former president from candidate list for 2027 presidential election - Reuters",
