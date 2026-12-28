@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T23:34:03.979Z",
+ "updated": "2026-12-28T01:03:20.946Z",
  "quotes": {
   "AAPL": {
    "px": 345.67,
@@ -51,24 +51,6 @@
  },
  "feed": [
   {
-   "h": "Notice of OFAC Sanctions Actions",
-   "hr": "Notice of OFAC Sanctions Actions",
-   "s": 3,
-   "c": "US",
-   "i": {
-    "tech": -2,
-    "semi": -3,
-    "auto": -2,
-    "lux": -2
-   },
-   "tg": [
-    "Sanctions"
-   ],
-   "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26296/notice-of-ofac-sanctions-actions",
-   "src": "Federal Register",
-   "ts": 1798414456
-  },
-  {
    "h": "Trump won&#39;t sign China AI chip bill but will let it become law - Reuters",
    "hr": "Trump won't sign China AI chip bill but will let it become law - Reuters",
    "s": 2,
@@ -84,7 +66,43 @@
    ],
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5",
    "src": "Reuters",
-   "ts": 1798412515
+   "ts": 1798417941
+  },
+  {
+   "h": "Notice of OFAC Sanctions Actions",
+   "hr": "Notice of OFAC Sanctions Actions",
+   "s": 3,
+   "c": "US",
+   "i": {
+    "tech": -2,
+    "semi": -3,
+    "auto": -2,
+    "lux": -2
+   },
+   "tg": [
+    "Sanctions"
+   ],
+   "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26296/notice-of-ofac-sanctions-actions",
+   "src": "Federal Register",
+   "ts": 1798416000
+  },
+  {
+   "h": "Japan factory output rises just 0.2% in November, missing forecasts as retail sales lag",
+   "hr": "Japan factory output rises just 0.2% in November, missing forecasts as retail sales lag",
+   "s": 1,
+   "c": "JP",
+   "i": {
+    "tech": 1,
+    "semi": 2,
+    "auto": 1,
+    "lux": 1
+   },
+   "tg": [
+    "Chaîne d'approvisionnement"
+   ],
+   "url": "https://investinglive.com/news/japan-factory-output-rises-just-0-2-in-november-missing-forecasts-as-retail-sales-lag/",
+   "src": "Forexlive",
+   "ts": 1798415672
   },
   {
    "h": "US Democrats, some Republicans warn against Trump attack on Cuba - Reuters",
@@ -102,7 +120,7 @@
    ],
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaEcxNjRUNGtmeW1Hc3pBMFZNV29hQlU3Vk1XSW92SmFaS2R3QVZCN0ZFRDJNbGlZQTZzZ3ZfSDdSWGxKMlhNS2s4UEpXVEZXOFFwOVlTelJWRERybDEzRXVoWWZFX0pINVBiNVQ3cHJEY3hIMXI0dzhyZTMxWGpfZWctd3NVQ0Jva0Jpb191dkp2UE0zSkI4SVZxVXpWX25MMllBRnNzTVY?oc=5",
    "src": "Reuters",
-   "ts": 1798409383
+   "ts": 1798413479
   },
   {
    "h": "Serbia&#39;s Saicic set to win presidential vote-pollster - Reuters",
@@ -265,24 +283,6 @@
    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOThPeGxocHB4a3l6czRudTgxNW9UN1NpTXJBWW9HREQ2MkxuTUwyRTJ0cURoRTdEY044Z2ktQWRteEwxd1poUGQ2M05FUW9yTWJEM3pKR0dYWHBvaEV2QkJmdVM2Z0pLbGtVaGI4MUtOVlhqOUZ2d2kxX21rMlJnNXhQOFF3SHZDTnl6Q0RwNDFLaWtjOWRYLXVVMWV6cG5XQWdsN1Znd3BDM2lSMVE3cmNzWFpDNWZYRE1qYnhVQnM3a0ozUEV1NExIYmhHZw?oc=5",
    "src": "Reuters",
    "ts": 1798377082
-  },
-  {
-   "h": "Israeli military says it will strike Hezbollah in Bekaa after killing group&#39;s commander - Reuters",
-   "hr": "Israeli military says it will strike Hezbollah in Bekaa after killing group's commander - Reuters",
-   "s": 2,
-   "c": "US",
-   "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
-   },
-   "tg": [
-    "Géopolitique"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVZPdlpqOEhIWTVOcWEtaGw1SmxFSlBjeEtHZFctNUdETGdiVkJMaF9HTWlnMnBPeGNyNWhkWXhBeTVjNFJkdmZXY1hOQ0kxZEdidEJlaGZmWTV2NHlyRjBqWEY5RTAxT3ViNkdyWXA3TEw1M1kyZWprM0pGRnBhTlU3S09RbWpDalVBZW8zR0FKY0sxUC1waU5pOUlPNHg2OV95RUoxNHpUSEFWbHc?oc=5",
-   "src": "Reuters",
-   "ts": 1798376364
   },
   {
    "h": "Iran prioritises military spending as war squeezes finances - Reuters",
