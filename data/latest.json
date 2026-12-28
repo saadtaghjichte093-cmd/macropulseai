@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-28T15:51:15.166Z",
+ "updated": "2026-12-28T16:53:03.697Z",
  "quotes": {
   "AAPL": {
-   "px": 343.95,
-   "ch": -0.5,
+   "px": 344.23,
+   "ch": -0.42,
    "pc": 345.67
   },
   "TSLA": {
-   "px": 382.6,
-   "ch": -2.77,
+   "px": 382.65,
+   "ch": -2.76,
    "pc": 393.52
   },
   "NVDA": {
-   "px": 139.69,
-   "ch": -1.51,
+   "px": 140.82,
+   "ch": -0.71,
    "pc": 141.83
   },
   "TSM": {
-   "px": 343.89,
-   "ch": -1.21,
+   "px": 344.04,
+   "ch": -1.17,
    "pc": 348.11
   }
  },
@@ -51,6 +51,24 @@
  },
  "feed": [
   {
+   "h": "Dallas Fed December manufacturing business index -1.9 vs +6.8 prior",
+   "hr": "Dallas Fed December manufacturing business index -1.9 vs +6.8 prior",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
+   },
+   "tg": [
+    "Taux d'intérêt"
+   ],
+   "url": "https://investinglive.com/news/dallas-fed-december-manufacturing-business-index-1-9-vs-6-8-prior/",
+   "src": "Forexlive",
+   "ts": 1798472236
+  },
+  {
    "h": "US launches long-threatened attack on Cuban military targets - Reuters",
    "hr": "US launches long-threatened attack on Cuban military targets - Reuters",
    "s": 2,
@@ -66,7 +84,25 @@
    ],
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSmN0ZVBEYU9RbDg4aU9CTmxUN1VQeGdIeUpZRll1eXFHc3o1Wk9fQlBlUzRSLVJRZ3pyOUdBTE1PM1E0S05kc0x5MlpZZWxWcjNBbXdZTTNSVzg2QjVVU3lGTWI3cVhmV0FzeklHOHAyTTRGcUhOSVZFZWRLazJaOWgwNmRkMTNGSlZjWlltbDduaEpJQk1pUzVxTXdoTFg0ZWVhYllidFAydm1RbFpvdE9B?oc=5",
    "src": "Reuters",
-   "ts": 1798470559
+   "ts": 1798471861
+  },
+  {
+   "h": "Investor risk aversion flares after US attacks on Cuba - Reuters",
+   "hr": "Investor risk aversion flares after US attacks on Cuba - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
+   },
+   "tg": [
+    "Géopolitique"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQU3ZzNUluV0ZBOTg0S1d3d1hDWTMyLWFyN3NLTS11Q1FZbEFaOHI0bV9CZVJ5RlByYWlwYWtZcUlrRm9hVUVBOW5GNEpUUXhfcWk4NS1WM1VVUXlKWEhwajd3VG0wSGM0YWxXWWlXWUR4emVnRDFtQ3YwLUI1TnotV2toTGlYNVJxdGFwT2M4MEdrUTFEUkRmOG03WEd3bkxnakp6Xw?oc=5",
+   "src": "Reuters",
+   "ts": 1798468410
   },
   {
    "h": "World reacts to US military strikes on Cuba - Reuters",
@@ -87,24 +123,6 @@
    "ts": 1798467736
   },
   {
-   "h": "Investor risk aversion flares after US attacks on Cuba - Reuters",
-   "hr": "Investor risk aversion flares after US attacks on Cuba - Reuters",
-   "s": 2,
-   "c": "US",
-   "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
-   },
-   "tg": [
-    "Géopolitique"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQU3ZzNUluV0ZBOTg0S1d3d1hDWTMyLWFyN3NLTS11Q1FZbEFaOHI0bV9CZVJ5RlByYWlwYWtZcUlrRm9hVUVBOW5GNEpUUXhfcWk4NS1WM1VVUXlKWEhwajd3VG0wSGM0YWxXWWlXWUR4emVnRDFtQ3YwLUI1TnotV2toTGlYNVJxdGFwT2M4MEdrUTFEUkRmOG03WEd3bkxnakp6Xw?oc=5",
-   "src": "Reuters",
-   "ts": 1798467521
-  },
-  {
    "h": "Stocks dip on chip worries; US attack on Cuba boosts dollar - Reuters",
    "hr": "Stocks dip on chip worries; US attack on Cuba boosts dollar - Reuters",
    "s": 2,
@@ -122,6 +140,24 @@
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5",
    "src": "Reuters",
    "ts": 1798463213
+  },
+  {
+   "h": "Israel military denies strikes that caused large fire near Beirut - Reuters",
+   "hr": "Israel military denies strikes that caused large fire near Beirut - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
+   },
+   "tg": [
+    "Géopolitique"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZDVBU2FmeGFhTzlGUjBhMmxkU0lzM1JZZ2d1YlNrRkJ2cEdmM0V3dE9oTnBpTmdJUnNueUZzYk9tam1XUTlMd2tsSlJfNDdsd2U3WTFhdGVzOEJ1WmpUdzYyU0FhQldnTWlxYUxuVlFYMGZPOUJEWC1BampQNVVGT3gwVVpyQURFWkI4Q2JzNWh5b1lIQ1VTakM0R2R2NkFBRVMyVmIzd1lhcDBBYzBtWVpZd1dVMUp2UHBpbVV2MjdjVFdjbzA5Sg?oc=5",
+   "src": "Reuters",
+   "ts": 1798463025
   },
   {
    "h": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
@@ -266,42 +302,6 @@
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVXo3RnJhOE1PenBxU0pkaUk0MmUxNEhQU0h2Qi1sSTRHWVRXRm82czFvaGh0SWJReDM4VUcwbkpGMFRHODFxbFlGWFJBU1Q2ME5IUVBlQ0tqUkZzZXR5clBJUl9Xb0YyZzREZXVBY1JReDVvMHlRVTdNaUttYmZ3cFV2SXZRck5NOEZZWWFkWnR6bjBuQnByVkNWem1WNUV3QTRsQ054MzJ4RFhKNVh6T3NaOWZZZw?oc=5",
    "src": "Reuters",
    "ts": 1798451029
-  },
-  {
-   "h": "Trump says US struck military targets in Cuba, destroyed weapons - Reuters",
-   "hr": "Trump says US struck military targets in Cuba, destroyed weapons - Reuters",
-   "s": 2,
-   "c": "US",
-   "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
-   },
-   "tg": [
-    "Géopolitique"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZUlYV21tZ0x2RDN1emFjVVpmVWsxMFFEdkVrcDFVSTBPMF9VOUpYRERFTlhnaGdKcTVMRlBzbkFHOW5rNmdOMzNpZ1NEbDFSUTBkM3NNMzQxTDJ5bnNWUXpYV19tTVIzN0JPQXpVbjR2QWlZLVJHNnh6anFsbWVnQi16cEFPb1ZtWGJjTDcxM1g1eTc1SklkajV4S0hjTW1PaDBlZmJ6WFo?oc=5",
-   "src": "Reuters",
-   "ts": 1798449271
-  },
-  {
-   "h": "Trump will not sign China AI chip bill but will let it become law - Reuters",
-   "hr": "Trump will not sign China AI chip bill but will let it become law - Reuters",
-   "s": 2,
-   "c": "US",
-   "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
-   },
-   "tg": [
-    "Réglementation"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5",
-   "src": "Reuters",
-   "ts": 1798447007
   }
  ],
  "log": [
