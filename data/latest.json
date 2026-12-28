@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-28T14:56:49.021Z",
+ "updated": "2026-12-28T15:51:15.166Z",
  "quotes": {
   "AAPL": {
-   "px": 343.72,
-   "ch": -0.56,
+   "px": 343.95,
+   "ch": -0.5,
    "pc": 345.67
   },
   "TSLA": {
-   "px": 381.26,
-   "ch": -3.12,
+   "px": 382.6,
+   "ch": -2.77,
    "pc": 393.52
   },
   "NVDA": {
-   "px": 139.04,
-   "ch": -1.97,
+   "px": 139.69,
+   "ch": -1.51,
    "pc": 141.83
   },
   "TSM": {
-   "px": 343.16,
-   "ch": -1.42,
+   "px": 343.89,
+   "ch": -1.21,
    "pc": 348.11
   }
  },
@@ -66,7 +66,43 @@
    ],
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSmN0ZVBEYU9RbDg4aU9CTmxUN1VQeGdIeUpZRll1eXFHc3o1Wk9fQlBlUzRSLVJRZ3pyOUdBTE1PM1E0S05kc0x5MlpZZWxWcjNBbXdZTTNSVzg2QjVVU3lGTWI3cVhmV0FzeklHOHAyTTRGcUhOSVZFZWRLazJaOWgwNmRkMTNGSlZjWlltbDduaEpJQk1pUzVxTXdoTFg0ZWVhYllidFAydm1RbFpvdE9B?oc=5",
    "src": "Reuters",
-   "ts": 1798465614
+   "ts": 1798470559
+  },
+  {
+   "h": "World reacts to US military strikes on Cuba - Reuters",
+   "hr": "World reacts to US military strikes on Cuba - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
+   },
+   "tg": [
+    "Géopolitique"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRmVYNVFNdGxFY1oxZkZ6R2w0MlFkaFRjUjBWblVVbDdER2o4eWZtZmpNcmRNY0Z1cE5uTEYyTzRnX18ydTlNaEU2eXVERWc5bTdldnhNRFhRNktsSnJWalJIdHNaZHY1VmZhMHZPY3BySXBSbndwQUxSTnpKTFhQNV9CTHI1aERqZXVKNlM5a1RUa1c0Q2JKNW1uaWZySW1NV0tyNjNZQlJkSWY2Znc?oc=5",
+   "src": "Reuters",
+   "ts": 1798467736
+  },
+  {
+   "h": "Investor risk aversion flares after US attacks on Cuba - Reuters",
+   "hr": "Investor risk aversion flares after US attacks on Cuba - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
+   },
+   "tg": [
+    "Géopolitique"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQU3ZzNUluV0ZBOTg0S1d3d1hDWTMyLWFyN3NLTS11Q1FZbEFaOHI0bV9CZVJ5RlByYWlwYWtZcUlrRm9hVUVBOW5GNEpUUXhfcWk4NS1WM1VVUXlKWEhwajd3VG0wSGM0YWxXWWlXWUR4emVnRDFtQ3YwLUI1TnotV2toTGlYNVJxdGFwT2M4MEdrUTFEUkRmOG03WEd3bkxnakp6Xw?oc=5",
+   "src": "Reuters",
+   "ts": 1798467521
   },
   {
    "h": "Stocks dip on chip worries; US attack on Cuba boosts dollar - Reuters",
@@ -104,24 +140,6 @@
    "url": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html",
    "src": "CNBC",
    "ts": 1798462841
-  },
-  {
-   "h": "World reacts to US military strikes on Cuba - Reuters",
-   "hr": "World reacts to US military strikes on Cuba - Reuters",
-   "s": 2,
-   "c": "US",
-   "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
-   },
-   "tg": [
-    "Géopolitique"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRmVYNVFNdGxFY1oxZkZ6R2w0MlFkaFRjUjBWblVVbDdER2o4eWZtZmpNcmRNY0Z1cE5uTEYyTzRnX18ydTlNaEU2eXVERWc5bTdldnhNRFhRNktsSnJWalJIdHNaZHY1VmZhMHZPY3BySXBSbndwQUxSTnpKTFhQNV9CTHI1aERqZXVKNlM5a1RUa1c0Q2JKNW1uaWZySW1NV0tyNjNZQlJkSWY2Znc?oc=5",
-   "src": "Reuters",
-   "ts": 1798460818
   },
   {
    "h": "U.S. closes Cuba airspace to commercial flights after attack",
@@ -284,24 +302,6 @@
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5",
    "src": "Reuters",
    "ts": 1798447007
-  },
-  {
-   "h": "South African rand starts year&#39;s final week softer as dollar firms, gold slips - Reuters",
-   "hr": "South African rand starts year's final week softer as dollar firms, gold slips - Reuters",
-   "s": 1,
-   "c": "US",
-   "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
-   },
-   "tg": [
-    "Devises"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZVpCUXVIczlxVWgySm02XzNtclduNllWcVU4bnMyR09vNVVOdEp4N1d6VnhsbnZaX0dZTGs0aHdBU1FZTFktU3BVN1AwOTdCV3F0M2Q2c20ybkVWVDVOdk5KQmFpeWxBczktNVpsRXVsMjdoZWtHZjZnc2s0WE5Kbml6UlM3VV9jeEw1eklHWDlPQzBVSEt0ODJRODZydDUweDY5S1dBbTZnVVpNWVh3VVcwNGk0YTY3NDcwdzFKMA?oc=5",
-   "src": "Reuters",
-   "ts": 1798440879
   }
  ],
  "log": [
