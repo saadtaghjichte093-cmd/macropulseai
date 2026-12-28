@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-28T17:48:20.889Z",
+ "updated": "2026-12-28T18:50:09.839Z",
  "quotes": {
   "AAPL": {
-   "px": 344.7,
-   "ch": -0.28,
+   "px": 344.6,
+   "ch": -0.31,
    "pc": 345.67
   },
   "TSLA": {
-   "px": 382.72,
-   "ch": -2.74,
+   "px": 384.91,
+   "ch": -2.19,
    "pc": 393.52
   },
   "NVDA": {
-   "px": 139.94,
-   "ch": -1.33,
+   "px": 140.61,
+   "ch": -0.86,
    "pc": 141.83
   },
   "TSM": {
-   "px": 343.48,
-   "ch": -1.33,
+   "px": 345.37,
+   "ch": -0.79,
    "pc": 348.11
   }
  },
@@ -66,7 +66,7 @@
    ],
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSmN0ZVBEYU9RbDg4aU9CTmxUN1VQeGdIeUpZRll1eXFHc3o1Wk9fQlBlUzRSLVJRZ3pyOUdBTE1PM1E0S05kc0x5MlpZZWxWcjNBbXdZTTNSVzg2QjVVU3lGTWI3cVhmV0FzeklHOHAyTTRGcUhOSVZFZWRLazJaOWgwNmRkMTNGSlZjWlltbDduaEpJQk1pUzVxTXdoTFg0ZWVhYllidFAydm1RbFpvdE9B?oc=5",
    "src": "Reuters",
-   "ts": 1798478289
+   "ts": 1798481928
   },
   {
    "h": "US attack on Cuba pressures world stocks, lifts dollar - Reuters",
