@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-28T19:49:26.372Z",
+ "updated": "2026-12-28T20:41:17.767Z",
  "quotes": {
   "AAPL": {
-   "px": 344.51,
-   "ch": -0.34,
+   "px": 344.31,
+   "ch": -0.39,
    "pc": 345.67
   },
   "TSLA": {
-   "px": 384,
-   "ch": -2.42,
+   "px": 384.59,
+   "ch": -2.27,
    "pc": 393.52
   },
   "NVDA": {
-   "px": 141.55,
-   "ch": -0.2,
+   "px": 141.92,
+   "ch": 0.06,
    "pc": 141.83
   },
   "TSM": {
-   "px": 346.4,
-   "ch": -0.49,
+   "px": 347.18,
+   "ch": -0.27,
    "pc": 348.11
   }
  },
@@ -66,7 +66,7 @@
    ],
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSmN0ZVBEYU9RbDg4aU9CTmxUN1VQeGdIeUpZRll1eXFHc3o1Wk9fQlBlUzRSLVJRZ3pyOUdBTE1PM1E0S05kc0x5MlpZZWxWcjNBbXdZTTNSVzg2QjVVU3lGTWI3cVhmV0FzeklHOHAyTTRGcUhOSVZFZWRLazJaOWgwNmRkMTNGSlZjWlltbDduaEpJQk1pUzVxTXdoTFg0ZWVhYllidFAydm1RbFpvdE9B?oc=5",
    "src": "Reuters",
-   "ts": 1798483696
+   "ts": 1798486339
   },
   {
    "h": "US attack on Cuba pressures world stocks, lifts dollar - Reuters",
@@ -85,7 +85,43 @@
    ],
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5",
    "src": "Reuters",
-   "ts": 1798474003
+   "ts": 1798482906
+  },
+  {
+   "h": "Cuba strikes spur Democrats to seek limits on Trump&#39;s war powers - Reuters",
+   "hr": "Cuba strikes spur Democrats to seek limits on Trump's war powers - Reuters",
+   "s": 3,
+   "c": "US",
+   "i": {
+    "tech": -2,
+    "semi": -3,
+    "auto": -2,
+    "lux": -2
+   },
+   "tg": [
+    "Géopolitique"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWVhvZzkyWkJwallFSUVBUFBfeTJsR2R1MUxOcWZweGhEZi1vNFo0c0NUeFNVVWpPeUNjMjZSQTcxSmJOckstRTZlQU1pZWhvaHNEUGhNZDNRTGVIRTlZSU55d2ljVkpkcEx4RTFBRmFMaTFKOVlVZi1pNGdNM25HTS1qbkFGRnhnRFllekpEenktaGtuNE5SenU2REtsVjBsQl8xZ29rUkE0M3hCWWNJ?oc=5",
+   "src": "Reuters",
+   "ts": 1798482605
+  },
+  {
+   "h": "President Kiir launches campaign in South Sudan&#39;s first national election - Reuters",
+   "hr": "President Kiir launches campaign in South Sudan's first national election - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
+   },
+   "tg": [
+    "Élections"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSFY5Ymo3VmlOUGFoSGFWdEs5ekowVnQ4VjVBMWdSd0tacm1Sa1E5Z2ZyRGNNYzQ5cXdueEd6cFdmTlNSdFpOR1hfNmVkQjUxOHItaUlpUU9GWFFqUE5CWG5sbVo3QXJzdEllQmxLMkV4M3dVZ1UzSW1qZGdYcFZkeXdCc2N3UXdvaFZkYUlsaEZEdE1yV2hTWkt6WVR3S1R3NXNpUDYtbWFKNGpxV1FHWllnMDZ2c01acmhEOHlfaF9iVEVCVERR?oc=5",
+   "src": "Reuters",
+   "ts": 1798473823
   },
   {
    "h": "Investor risk aversion flares after US attacks on Cuba - Reuters",
@@ -266,42 +302,6 @@
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdnAwaG5XZExCSEZvN1k4LXRreW5KTjBIcTBKczBmWHVuSVU3VEZMZXh3UU9mVEt0cm42RjZZbVdhNVNvaV92WjhVNWhRdEYtNnk2TTRlSXUzODVObzJPLWtaQnplclBzWGQyeVFTTkg0emlyTXRFR3dZN3ZhZkppMThGZ1FIRDgzdHU2d3dRT3daQXkxRGJCYmFwa19Bd1NPRkJwekFvVmRNQUk5emc?oc=5",
    "src": "Reuters",
    "ts": 1798451267
-  },
-  {
-   "h": "Iran says Iraq capable of resolving tensions with armed factions - Reuters",
-   "hr": "Iran says Iraq capable of resolving tensions with armed factions - Reuters",
-   "s": 2,
-   "c": "US",
-   "i": {
-    "tech": -2,
-    "semi": -2,
-    "auto": -2,
-    "lux": -2
-   },
-   "tg": [
-    "Géopolitique"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVXo3RnJhOE1PenBxU0pkaUk0MmUxNEhQU0h2Qi1sSTRHWVRXRm82czFvaGh0SWJReDM4VUcwbkpGMFRHODFxbFlGWFJBU1Q2ME5IUVBlQ0tqUkZzZXR5clBJUl9Xb0YyZzREZXVBY1JReDVvMHlRVTdNaUttYmZ3cFV2SXZRck5NOEZZWWFkWnR6bjBuQnByVkNWem1WNUV3QTRsQ054MzJ4RFhKNVh6T3NaOWZZZw?oc=5",
-   "src": "Reuters",
-   "ts": 1798451029
-  },
-  {
-   "h": "Italy set to approve Ukraine aid decree, may hold off military supplies - Reuters",
-   "hr": "Italy set to approve Ukraine aid decree, may hold off military supplies - Reuters",
-   "s": 2,
-   "c": "US",
-   "i": {
-    "tech": 2,
-    "semi": 2,
-    "auto": 2,
-    "lux": 2
-   },
-   "tg": [
-    "Géopolitique"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNa1N4WWNuMjg1QmJ2UGtfMGUwYWpYcTd5aGtzWjFDSnZQRml0OVhXMGVlbDV5czlEb1l1Ykw5ZUYyRDYtT3puS1JHc21jbjRtd2J1d3FWcm4wOHFSclE0TUxjNlItVWFFLUxXM01ENUduU1I3UEp4RUZtd2Z3WFg0YWNVdzdGNmVwUk1IMXdSVjFwU05PTVZvTWQ0M3FrWXEwMGNjdGlwUTZkaFhmQ1E?oc=5",
-   "src": "Reuters",
-   "ts": 1798450802
   }
  ],
  "log": [
