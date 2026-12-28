@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T07:24:49.040Z",
+ "updated": "2026-12-28T09:00:31.069Z",
  "quotes": {
   "AAPL": {
    "px": 345.67,
@@ -51,22 +51,22 @@
  },
  "feed": [
   {
-   "h": "Israel military denies strikes that caused large fire near Beirut - Reuters",
-   "hr": "Israel military denies strikes that caused large fire near Beirut - Reuters",
+   "h": "US attack on Cuba more of a headline risk than a macro risk, for now",
+   "hr": "US attack on Cuba more of a headline risk than a macro risk, for now",
    "s": 2,
    "c": "US",
    "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
+    "tech": -2,
+    "semi": -2,
+    "auto": -2,
+    "lux": -2
    },
    "tg": [
     "Géopolitique"
    ],
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZDVBU2FmeGFhTzlGUjBhMmxkU0lzM1JZZ2d1YlNrRkJ2cEdmM0V3dE9oTnBpTmdJUnNueUZzYk9tam1XUTlMd2tsSlJfNDdsd2U3WTFhdGVzOEJ1WmpUdzYyU0FhQldnTWlxYUxuVlFYMGZPOUJEWC1BampQNVVGT3gwVVpyQURFWkI4Q2JzNWh5b1lIQ1VTakM0R2R2NkFBRVMyVmIzd1lhcDBBYzBtWVpZd1dVMUp2UHBpbVV2MjdjVFdjbzA5Sg?oc=5",
-   "src": "Reuters",
-   "ts": 1798436174
+   "url": "https://investinglive.com/news/us-attack-on-cuba-more-of-a-headline-risk-than-a-macro-risk-for-now/",
+   "src": "Forexlive",
+   "ts": 1798444242
   },
   {
    "h": "Brent futures edge lower as hopes of US-Iran talks offset tanker attacks - Reuters",
@@ -84,7 +84,61 @@
    ],
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWmFwNFh2THdWeVR2em1ZZjhqbklYa3E0bmpEZDI1TWtVV05YVmdZbDdkai1NdU1aRENSQ19CLVN3cDh2Qy1WVFlJUGhvZDljSmlSWlpac0hjNmNqZEtwcjhhVWRieVRIVERVaGN5WlRka0Q0bHNuWEpYVExfcGh0dTJnVno5MHdHZWYxd3FfZnBLaXJ6Sjc5Y1RGdFhwNlZVaFJENERlV2gyYW1pMTJTRHVaTExDeVBzeUVVVEtR?oc=5",
    "src": "Reuters",
-   "ts": 1798435974
+   "ts": 1798443603
+  },
+  {
+   "h": "US hit military targets in Cuba, says Trump - Reuters",
+   "hr": "US hit military targets in Cuba, says Trump - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
+   },
+   "tg": [
+    "Géopolitique"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSmN0ZVBEYU9RbDg4aU9CTmxUN1VQeGdIeUpZRll1eXFHc3o1Wk9fQlBlUzRSLVJRZ3pyOUdBTE1PM1E0S05kc0x5MlpZZWxWcjNBbXdZTTNSVzg2QjVVU3lGTWI3cVhmV0FzeklHOHAyTTRGcUhOSVZFZWRLazJaOWgwNmRkMTNGSlZjWlltbDduaEpJQk1pUzVxTXdoTFg0ZWVhYllidFAydm1RbFpvdE9B?oc=5",
+   "src": "Reuters",
+   "ts": 1798443392
+  },
+  {
+   "h": "Stocks falter on chip worries; yen hits five-month low - Reuters",
+   "hr": "Stocks falter on chip worries; yen hits five-month low - Reuters",
+   "s": 1,
+   "c": "JP",
+   "i": {
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
+   },
+   "tg": [
+    "Devises"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5",
+   "src": "Reuters",
+   "ts": 1798438965
+  },
+  {
+   "h": "Israel military denies strikes that caused large fire near Beirut - Reuters",
+   "hr": "Israel military denies strikes that caused large fire near Beirut - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
+   },
+   "tg": [
+    "Géopolitique"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZDVBU2FmeGFhTzlGUjBhMmxkU0lzM1JZZ2d1YlNrRkJ2cEdmM0V3dE9oTnBpTmdJUnNueUZzYk9tam1XUTlMd2tsSlJfNDdsd2U3WTFhdGVzOEJ1WmpUdzYyU0FhQldnTWlxYUxuVlFYMGZPOUJEWC1BampQNVVGT3gwVVpyQURFWkI4Q2JzNWh5b1lIQ1VTakM0R2R2NkFBRVMyVmIzd1lhcDBBYzBtWVpZd1dVMUp2UHBpbVV2MjdjVFdjbzA5Sg?oc=5",
+   "src": "Reuters",
+   "ts": 1798436174
   },
   {
    "h": "Rupee hits one-month low on firm dollar, waning foreign equity inflows - Reuters",
@@ -159,24 +213,6 @@
    "ts": 1798421044
   },
   {
-   "h": "Stocks hesitant as US bill to curb China&#39;s chip access casts shadow - Reuters",
-   "hr": "Stocks hesitant as US bill to curb China's chip access casts shadow - Reuters",
-   "s": 2,
-   "c": "CN",
-   "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
-   },
-   "tg": [
-    "Réglementation"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5",
-   "src": "Reuters",
-   "ts": 1798420179
-  },
-  {
    "h": "China completes US trade barrier probes, holds back findings - Reuters",
    "hr": "China completes US trade barrier probes, holds back findings - Reuters",
    "s": 2,
@@ -231,24 +267,6 @@
    "ts": 1798416000
   },
   {
-   "h": "Japan factory output rises just 0.2% in November, missing forecasts as retail sales lag",
-   "hr": "Japan factory output rises just 0.2% in November, missing forecasts as retail sales lag",
-   "s": 1,
-   "c": "JP",
-   "i": {
-    "tech": 1,
-    "semi": 2,
-    "auto": 1,
-    "lux": 1
-   },
-   "tg": [
-    "Chaîne d'approvisionnement"
-   ],
-   "url": "https://investinglive.com/news/japan-factory-output-rises-just-0-2-in-november-missing-forecasts-as-retail-sales-lag/",
-   "src": "Forexlive",
-   "ts": 1798415672
-  },
-  {
    "h": "Serbia&#39;s Saicic set to win presidential vote-pollster - Reuters",
    "hr": "Serbia's Saicic set to win presidential vote-pollster - Reuters",
    "s": 2,
@@ -283,24 +301,6 @@
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWTg1Yy1QRENOYTBPYzduMEJ1YWZ1S2NSbEV2bFBvX0RLbkxMeWwxT1RSTm1vODg1cF9mNUNfQmNnVGNNOHNMZkVaV0hSNWI3Z01PRFZMTm9QaUFYTUdGbmxvZnJBbFVuajBCY3RXdzdla01yOERaWnFudEI5dTFvNWsxZ1REejZvenp6UzhnVV9vdndQdXdWenZKTUxRTDZxaVBmZ1hleXZfSWluaWM5NURhYmNCU0RxN0N0WWgwNm03TzFw?oc=5",
    "src": "Reuters",
    "ts": 1798401076
-  },
-  {
-   "h": "Houthis claim responsibility for attack on Saudi power station - Reuters",
-   "hr": "Houthis claim responsibility for attack on Saudi power station - Reuters",
-   "s": 2,
-   "c": "US",
-   "i": {
-    "tech": -2,
-    "semi": -2,
-    "auto": -2,
-    "lux": -2
-   },
-   "tg": [
-    "Géopolitique"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONDFmWEpMREw4bnNHSUxFZndSaml6MkUtd2tmYTQ0cHBVMHk4Ymt2azZhbUNVUkJqNE5ONkZBQVhzTTcwRDZkVzdaa2s4ZXlqNmFDNUZnenU2a0lxT0Jkc2JlSFFBaHBzUldWZVNHTW5DZURxSXRGaVN1OGVLNUkyU1Y2bC1rR0Q4QzlIWV9Hbmx4MjBkSzBpMXFXOXo5YlVxaFU0SjhGNEtDbTUxRkE?oc=5",
-   "src": "Reuters",
-   "ts": 1798399502
   }
  ],
  "log": [
