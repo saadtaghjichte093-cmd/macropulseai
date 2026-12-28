@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-28T14:06:00.661Z",
+ "updated": "2026-12-28T14:56:49.021Z",
  "quotes": {
   "AAPL": {
-   "px": 345.67,
-   "ch": 0.95,
-   "pc": 342.43
+   "px": 343.72,
+   "ch": -0.56,
+   "pc": 345.67
   },
   "TSLA": {
-   "px": 393.52,
-   "ch": -0.13,
-   "pc": 394.02
+   "px": 381.26,
+   "ch": -3.12,
+   "pc": 393.52
   },
   "NVDA": {
-   "px": 141.83,
-   "ch": 0.72,
-   "pc": 140.81
+   "px": 139.04,
+   "ch": -1.97,
+   "pc": 141.83
   },
   "TSM": {
-   "px": 348.11,
-   "ch": -0.5,
-   "pc": 349.85
+   "px": 343.16,
+   "ch": -1.42,
+   "pc": 348.11
   }
  },
  "macro": {
@@ -140,6 +140,24 @@
    "url": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
    "src": "CNBC",
    "ts": 1798460714
+  },
+  {
+   "h": "China &#39;strongly condemns&#39; US strike on Cuba, urges immediate stop to military operations - Reuters",
+   "hr": "China 'strongly condemns' US strike on Cuba, urges immediate stop to military operations - Reuters",
+   "s": 2,
+   "c": "CN",
+   "i": {
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
+   },
+   "tg": [
+    "Géopolitique"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZjNTWkpsNU5yZnBubFl5SnRUMHhYTGpTSzczTmtpMzlKclg2SVFvME9uY1pPZFlJZVFtd0tQZDVaWkhXTWoxUDFxeE1TTTJRb2l1TUIxRUtjbjc5VFR6cmYxWkpMRFRrVVdIa0FzdDNhSXFEaGp1aTZfYzVaYmZsaWdOY0tFZzlWZnpxUG5wbDVJZzllZWczTlhTc3pic21nWWVVNUJmUHowNWpmS0dYYVVkWEUwdWdJdUNEMnQyS182NkV5R1E?oc=5",
+   "src": "Reuters",
+   "ts": 1798458374
   },
   {
    "h": "Iran says no talks with US unless sanctions lifted, naval blockade ended - Reuters",
@@ -266,24 +284,6 @@
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5",
    "src": "Reuters",
    "ts": 1798447007
-  },
-  {
-   "h": "US attack on Cuba more of a headline risk than a macro risk, for now",
-   "hr": "US attack on Cuba more of a headline risk than a macro risk, for now",
-   "s": 2,
-   "c": "US",
-   "i": {
-    "tech": -2,
-    "semi": -2,
-    "auto": -2,
-    "lux": -2
-   },
-   "tg": [
-    "Géopolitique"
-   ],
-   "url": "https://investinglive.com/news/us-attack-on-cuba-more-of-a-headline-risk-than-a-macro-risk-for-now/",
-   "src": "Forexlive",
-   "ts": 1798444242
   },
   {
    "h": "South African rand starts year&#39;s final week softer as dollar firms, gold slips - Reuters",
