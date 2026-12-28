@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T21:40:02.732Z",
+ "updated": "2026-12-28T22:43:42.037Z",
  "quotes": {
   "AAPL": {
    "px": 343.76,
@@ -51,6 +51,42 @@
  },
  "feed": [
   {
+   "h": "Cuba strikes spur Democrats to seek limits on Trump&#39;s war powers - Reuters",
+   "hr": "Cuba strikes spur Democrats to seek limits on Trump's war powers - Reuters",
+   "s": 3,
+   "c": "US",
+   "i": {
+    "tech": -2,
+    "semi": -3,
+    "auto": -2,
+    "lux": -2
+   },
+   "tg": [
+    "Géopolitique"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWVhvZzkyWkJwallFSUVBUFBfeTJsR2R1MUxOcWZweGhEZi1vNFo0c0NUeFNVVWpPeUNjMjZSQTcxSmJOckstRTZlQU1pZWhvaHNEUGhNZDNRTGVIRTlZSU55d2ljVkpkcEx4RTFBRmFMaTFKOVlVZi1pNGdNM25HTS1qbkFGRnhnRFllekpEenktaGtuNE5SenU2REtsVjBsQl8xZ29rUkE0M3hCWWNJ?oc=5",
+   "src": "Reuters",
+   "ts": 1798494061
+  },
+  {
+   "h": "Macron calls US strikes on Cuba a violation of international law - Reuters",
+   "hr": "Macron calls US strikes on Cuba a violation of international law - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
+   },
+   "tg": [
+    "Réglementation"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdURYUDd4Yk05YlZhSUphUE9tUEtmaDdZbGxwSno1cXZiRzVMQ011T1hDNG1Vbnd4NExRVU1jYy1fM2hNazAycUF0em5VclBHWVdqZzJncEVhWXJoTVdmWHFEeG5ORURiT05IUDluTlVGLW1HRXB5Z09oR3BjTG9fSTJHdmJBSVZoRmJjWVZNZ005akRNQ1V1RVl3SHBibEpSTVlJeEwtTHdtR0U?oc=5",
+   "src": "Reuters",
+   "ts": 1798485832
+  },
+  {
    "h": "US attack on Cuba pressures world stocks, lifts dollar - Reuters",
    "hr": "US attack on Cuba pressures world stocks, lifts dollar - Reuters",
    "s": 2,
@@ -68,24 +104,6 @@
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5",
    "src": "Reuters",
    "ts": 1798482906
-  },
-  {
-   "h": "Cuba strikes spur Democrats to seek limits on Trump&#39;s war powers - Reuters",
-   "hr": "Cuba strikes spur Democrats to seek limits on Trump's war powers - Reuters",
-   "s": 3,
-   "c": "US",
-   "i": {
-    "tech": -2,
-    "semi": -3,
-    "auto": -2,
-    "lux": -2
-   },
-   "tg": [
-    "Géopolitique"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWVhvZzkyWkJwallFSUVBUFBfeTJsR2R1MUxOcWZweGhEZi1vNFo0c0NUeFNVVWpPeUNjMjZSQTcxSmJOckstRTZlQU1pZWhvaHNEUGhNZDNRTGVIRTlZSU55d2ljVkpkcEx4RTFBRmFMaTFKOVlVZi1pNGdNM25HTS1qbkFGRnhnRFllekpEenktaGtuNE5SenU2REtsVjBsQl8xZ29rUkE0M3hCWWNJ?oc=5",
-   "src": "Reuters",
-   "ts": 1798482605
   },
   {
    "h": "President Kiir launches campaign in South Sudan&#39;s first national election - Reuters",
@@ -284,24 +302,6 @@
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNemh3akRGSkUwdmFWZVhkQ3BCTGFJUEtpWDk2NFI3MDVETzFTV3dNU3lxdEhzWTBkLVQ2dGtxZEdmYTRwalBqeUJIQ0V3Zl85XzRQZFp3T0h3TmhQT2t2QndNOHU1Z2V1R3dxQmdmc2FVQ25XMS1BdE9KT0R4UXpQLXp1WGYyc3V2clVTb2VIRVNXNGo5bmUtcjNlc2J3cXM?oc=5",
    "src": "Reuters",
    "ts": 1798452394
-  },
-  {
-   "h": "Thai court suspends 25 senators in vote manipulation case - Reuters",
-   "hr": "Thai court suspends 25 senators in vote manipulation case - Reuters",
-   "s": 2,
-   "c": "US",
-   "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
-   },
-   "tg": [
-    "Élections"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdnAwaG5XZExCSEZvN1k4LXRreW5KTjBIcTBKczBmWHVuSVU3VEZMZXh3UU9mVEt0cm42RjZZbVdhNVNvaV92WjhVNWhRdEYtNnk2TTRlSXUzODVObzJPLWtaQnplclBzWGQyeVFTTkg0emlyTXRFR3dZN3ZhZkppMThGZ1FIRDgzdHU2d3dRT3daQXkxRGJCYmFwa19Bd1NPRkJwekFvVmRNQUk5emc?oc=5",
-   "src": "Reuters",
-   "ts": 1798451267
   }
  ],
  "log": [
