@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T09:00:31.069Z",
+ "updated": "2026-12-28T09:59:05.580Z",
  "quotes": {
   "AAPL": {
    "px": 345.67,
@@ -51,6 +51,24 @@
  },
  "feed": [
   {
+   "h": "Trump says US hit military targets in Cuba - Reuters",
+   "hr": "Trump says US hit military targets in Cuba - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
+   },
+   "tg": [
+    "Géopolitique"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSmN0ZVBEYU9RbDg4aU9CTmxUN1VQeGdIeUpZRll1eXFHc3o1Wk9fQlBlUzRSLVJRZ3pyOUdBTE1PM1E0S05kc0x5MlpZZWxWcjNBbXdZTTNSVzg2QjVVU3lGTWI3cVhmV0FzeklHOHAyTTRGcUhOSVZFZWRLazJaOWgwNmRkMTNGSlZjWlltbDduaEpJQk1pUzVxTXdoTFg0ZWVhYllidFAydm1RbFpvdE9B?oc=5",
+   "src": "Reuters",
+   "ts": 1798447856
+  },
+  {
    "h": "US attack on Cuba more of a headline risk than a macro risk, for now",
    "hr": "US attack on Cuba more of a headline risk than a macro risk, for now",
    "s": 2,
@@ -85,24 +103,6 @@
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWmFwNFh2THdWeVR2em1ZZjhqbklYa3E0bmpEZDI1TWtVV05YVmdZbDdkai1NdU1aRENSQ19CLVN3cDh2Qy1WVFlJUGhvZDljSmlSWlpac0hjNmNqZEtwcjhhVWRieVRIVERVaGN5WlRka0Q0bHNuWEpYVExfcGh0dTJnVno5MHdHZWYxd3FfZnBLaXJ6Sjc5Y1RGdFhwNlZVaFJENERlV2gyYW1pMTJTRHVaTExDeVBzeUVVVEtR?oc=5",
    "src": "Reuters",
    "ts": 1798443603
-  },
-  {
-   "h": "US hit military targets in Cuba, says Trump - Reuters",
-   "hr": "US hit military targets in Cuba, says Trump - Reuters",
-   "s": 2,
-   "c": "US",
-   "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
-   },
-   "tg": [
-    "Géopolitique"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSmN0ZVBEYU9RbDg4aU9CTmxUN1VQeGdIeUpZRll1eXFHc3o1Wk9fQlBlUzRSLVJRZ3pyOUdBTE1PM1E0S05kc0x5MlpZZWxWcjNBbXdZTTNSVzg2QjVVU3lGTWI3cVhmV0FzeklHOHAyTTRGcUhOSVZFZWRLazJaOWgwNmRkMTNGSlZjWlltbDduaEpJQk1pUzVxTXdoTFg0ZWVhYllidFAydm1RbFpvdE9B?oc=5",
-   "src": "Reuters",
-   "ts": 1798443392
   },
   {
    "h": "Stocks falter on chip worries; yen hits five-month low - Reuters",
