@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-28T20:41:17.767Z",
+ "updated": "2026-12-28T21:40:02.732Z",
  "quotes": {
   "AAPL": {
-   "px": 344.31,
-   "ch": -0.39,
+   "px": 343.76,
+   "ch": -0.55,
    "pc": 345.67
   },
   "TSLA": {
-   "px": 384.59,
-   "ch": -2.27,
+   "px": 385.83,
+   "ch": -1.95,
    "pc": 393.52
   },
   "NVDA": {
-   "px": 141.92,
-   "ch": 0.06,
+   "px": 141.85,
+   "ch": 0.01,
    "pc": 141.83
   },
   "TSM": {
-   "px": 347.18,
-   "ch": -0.27,
+   "px": 348.03,
+   "ch": -0.02,
    "pc": 348.11
   }
  },
@@ -50,24 +50,6 @@
   }
  },
  "feed": [
-  {
-   "h": "Trump calls Cuba &#39;direct threat&#39; to US after ordering overnight attacks on Havana - Reuters",
-   "hr": "Trump calls Cuba 'direct threat' to US after ordering overnight attacks on Havana - Reuters",
-   "s": 2,
-   "c": "US",
-   "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
-   },
-   "tg": [
-    "Géopolitique"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSmN0ZVBEYU9RbDg4aU9CTmxUN1VQeGdIeUpZRll1eXFHc3o1Wk9fQlBlUzRSLVJRZ3pyOUdBTE1PM1E0S05kc0x5MlpZZWxWcjNBbXdZTTNSVzg2QjVVU3lGTWI3cVhmV0FzeklHOHAyTTRGcUhOSVZFZWRLazJaOWgwNmRkMTNGSlZjWlltbDduaEpJQk1pUzVxTXdoTFg0ZWVhYllidFAydm1RbFpvdE9B?oc=5",
-   "src": "Reuters",
-   "ts": 1798486339
-  },
   {
    "h": "US attack on Cuba pressures world stocks, lifts dollar - Reuters",
    "hr": "US attack on Cuba pressures world stocks, lifts dollar - Reuters",
@@ -158,6 +140,24 @@
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRmVYNVFNdGxFY1oxZkZ6R2w0MlFkaFRjUjBWblVVbDdER2o4eWZtZmpNcmRNY0Z1cE5uTEYyTzRnX18ydTlNaEU2eXVERWc5bTdldnhNRFhRNktsSnJWalJIdHNaZHY1VmZhMHZPY3BySXBSbndwQUxSTnpKTFhQNV9CTHI1aERqZXVKNlM5a1RUa1c0Q2JKNW1uaWZySW1NV0tyNjNZQlJkSWY2Znc?oc=5",
    "src": "Reuters",
    "ts": 1798467736
+  },
+  {
+   "h": "Indian banks&#39; bad loans at multi-decade low, lenders&#39; sensitive sector exposure rises, RBI says - Reuters",
+   "hr": "Indian banks' bad loans at multi-decade low, lenders' sensitive sector exposure rises, RBI says - Reuters",
+   "s": 2,
+   "c": "IN",
+   "i": {
+    "tech": 2,
+    "semi": 2,
+    "auto": 2,
+    "lux": 1
+   },
+   "tg": [
+    "Taux d'intérêt"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUHc2dTAwZFVUREdvZFNmYVMxY0FILTFCcHZ1MmZza2cycUV6T3B3LWpsdGdQR3dyQ19yRFlrR0JySkhGaUtwUlZTaFVUWG1QWnVWRXpCUVRreU4zaVVFMlRQNU1WMG93dFhJczNCMkF1RXdrZDZTMjh4cERlNVlYeE5Kb055NnpHTDJmN0VHd2Fmbl9Ba004cC03WHA0NkZIZ1BVdFJpZmx5S1J5d2dXVncwOGNnaGZHTUVFZVkyWlJMRkJ3a3c?oc=5",
+   "src": "Reuters",
+   "ts": 1798464886
   },
   {
    "h": "Israel military denies strikes that caused large fire near Beirut - Reuters",
