@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T09:59:05.580Z",
+ "updated": "2026-12-28T10:54:05.165Z",
  "quotes": {
   "AAPL": {
    "px": 345.67,
@@ -51,6 +51,25 @@
  },
  "feed": [
   {
+   "h": "Stocks falter on chip worries; US attack on Cuba lifts dollar - Reuters",
+   "hr": "Stocks falter on chip worries; US attack on Cuba lifts dollar - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": -2,
+    "semi": -2,
+    "auto": -2,
+    "lux": -2
+   },
+   "tg": [
+    "Géopolitique",
+    "Devises"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5",
+   "src": "Reuters",
+   "ts": 1798452066
+  },
+  {
    "h": "Trump says US hit military targets in Cuba - Reuters",
    "hr": "Trump says US hit military targets in Cuba - Reuters",
    "s": 2,
@@ -66,7 +85,25 @@
    ],
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSmN0ZVBEYU9RbDg4aU9CTmxUN1VQeGdIeUpZRll1eXFHc3o1Wk9fQlBlUzRSLVJRZ3pyOUdBTE1PM1E0S05kc0x5MlpZZWxWcjNBbXdZTTNSVzg2QjVVU3lGTWI3cVhmV0FzeklHOHAyTTRGcUhOSVZFZWRLazJaOWgwNmRkMTNGSlZjWlltbDduaEpJQk1pUzVxTXdoTFg0ZWVhYllidFAydm1RbFpvdE9B?oc=5",
    "src": "Reuters",
-   "ts": 1798447856
+   "ts": 1798451286
+  },
+  {
+   "h": "Trump will not sign China AI chip bill but will let it become law - Reuters",
+   "hr": "Trump will not sign China AI chip bill but will let it become law - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
+   },
+   "tg": [
+    "Réglementation"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5",
+   "src": "Reuters",
+   "ts": 1798447007
   },
   {
    "h": "US attack on Cuba more of a headline risk than a macro risk, for now",
@@ -103,24 +140,6 @@
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWmFwNFh2THdWeVR2em1ZZjhqbklYa3E0bmpEZDI1TWtVV05YVmdZbDdkai1NdU1aRENSQ19CLVN3cDh2Qy1WVFlJUGhvZDljSmlSWlpac0hjNmNqZEtwcjhhVWRieVRIVERVaGN5WlRka0Q0bHNuWEpYVExfcGh0dTJnVno5MHdHZWYxd3FfZnBLaXJ6Sjc5Y1RGdFhwNlZVaFJENERlV2gyYW1pMTJTRHVaTExDeVBzeUVVVEtR?oc=5",
    "src": "Reuters",
    "ts": 1798443603
-  },
-  {
-   "h": "Stocks falter on chip worries; yen hits five-month low - Reuters",
-   "hr": "Stocks falter on chip worries; yen hits five-month low - Reuters",
-   "s": 1,
-   "c": "JP",
-   "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
-   },
-   "tg": [
-    "Devises"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5",
-   "src": "Reuters",
-   "ts": 1798438965
   },
   {
    "h": "Israel military denies strikes that caused large fire near Beirut - Reuters",
@@ -229,24 +248,6 @@
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaUpJOFBJNFV2UWtiM3dodmg4RFBiYmE1YTFMNGs1NEp2WjNUZEpILTU0QU94ZnloWjVWXzVybXVFclo1cTgzVzE3cno2Q0NjWFVLSU1aZlowYVpCRU9fcVVyQnBtal9vMUNIdmw3bDBXRzBnM3FjMTd4MlB0TTI2aDZOWWZvQm0tMlA1ekluUlRwWU1WOC1XRTdVbUFYRmY1RWs1N0NrSzlta1U?oc=5",
    "src": "Reuters",
    "ts": 1798418863
-  },
-  {
-   "h": "Trump won&#39;t sign China AI chip bill but will let it become law - Reuters",
-   "hr": "Trump won't sign China AI chip bill but will let it become law - Reuters",
-   "s": 2,
-   "c": "US",
-   "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
-   },
-   "tg": [
-    "Réglementation"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5",
-   "src": "Reuters",
-   "ts": 1798418638
   },
   {
    "h": "Notice of OFAC Sanctions Actions",
