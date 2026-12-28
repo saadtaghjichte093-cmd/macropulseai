@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T10:54:05.165Z",
+ "updated": "2026-12-28T11:48:59.200Z",
  "quotes": {
   "AAPL": {
    "px": 345.67,
@@ -51,6 +51,60 @@
  },
  "feed": [
   {
+   "h": "Iran says no talks with US unless sanctions lifted, naval blockade ended - Reuters",
+   "hr": "Iran says no talks with US unless sanctions lifted, naval blockade ended - Reuters",
+   "s": 3,
+   "c": "US",
+   "i": {
+    "tech": -2,
+    "semi": -3,
+    "auto": -2,
+    "lux": -2
+   },
+   "tg": [
+    "Sanctions"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQV2NoR0FWcDU3VlM0RDZZTllLRmNYWHJpTnhzWTdOMXF0VlVhWS1IU2JXYXlFUm1kNU0zSnd5aTZ6VlFfTk9WUHBBZkdIeU05OE9GNFdncnY0ME1XTFVaVlRsWlFrYnlQYnZsbkVjMGZmdXFnUnhnWnlybmcwZmFKNjBJUmlXQWRoWE5uSVQ2WTIwOWpZV0h5T0tBTnd4QnBPUFQ5LVhKUmdRN1FXRmUzLTNobUJrc3FmcUROY1VDVkpjODQ?oc=5",
+   "src": "Reuters",
+   "ts": 1798454345
+  },
+  {
+   "h": "Cuban state media confirms US strikes on Havana port - Reuters",
+   "hr": "Cuban state media confirms US strikes on Havana port - Reuters",
+   "s": 1,
+   "c": "US",
+   "i": {
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
+   },
+   "tg": [
+    "Chaîne d'approvisionnement"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNN1N2LWVzRTdBejBwSVFWOFlZZHZXMTlsb2o0bjZ2TmRSLUZmUTdVbG10TzRQQS02WTdnekNHMjNqM1laUGdORDhjNmViaGhBaTduTnhINXBDU0xVN21RbjE4bXd2cDN4Rl9ZSExuaTFSNlpHZlhseGpFTDNBdVhfOVlqVERMZHhVa0ZvdGJiRHV3VHJ4YnFzWkhhOUd1dXFTWkE?oc=5",
+   "src": "Reuters",
+   "ts": 1798453543
+  },
+  {
+   "h": "Upbeat dollar drags rupee to one-month low, forward premiums slide - Reuters",
+   "hr": "Upbeat dollar drags rupee to one-month low, forward premiums slide - Reuters",
+   "s": 1,
+   "c": "IN",
+   "i": {
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
+   },
+   "tg": [
+    "Devises"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNemh3akRGSkUwdmFWZVhkQ3BCTGFJUEtpWDk2NFI3MDVETzFTV3dNU3lxdEhzWTBkLVQ2dGtxZEdmYTRwalBqeUJIQ0V3Zl85XzRQZFp3T0h3TmhQT2t2QndNOHU1Z2V1R3dxQmdmc2FVQ25XMS1BdE9KT0R4UXpQLXp1WGYyc3V2clVTb2VIRVNXNGo5bmUtcjNlc2J3cXM?oc=5",
+   "src": "Reuters",
+   "ts": 1798452394
+  },
+  {
    "h": "Stocks falter on chip worries; US attack on Cuba lifts dollar - Reuters",
    "hr": "Stocks falter on chip worries; US attack on Cuba lifts dollar - Reuters",
    "s": 2,
@@ -86,6 +140,24 @@
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSmN0ZVBEYU9RbDg4aU9CTmxUN1VQeGdIeUpZRll1eXFHc3o1Wk9fQlBlUzRSLVJRZ3pyOUdBTE1PM1E0S05kc0x5MlpZZWxWcjNBbXdZTTNSVzg2QjVVU3lGTWI3cVhmV0FzeklHOHAyTTRGcUhOSVZFZWRLazJaOWgwNmRkMTNGSlZjWlltbDduaEpJQk1pUzVxTXdoTFg0ZWVhYllidFAydm1RbFpvdE9B?oc=5",
    "src": "Reuters",
    "ts": 1798451286
+  },
+  {
+   "h": "Trump says US struck military targets in Cuba, destroyed weapons - Reuters",
+   "hr": "Trump says US struck military targets in Cuba, destroyed weapons - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
+   },
+   "tg": [
+    "Géopolitique"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZUlYV21tZ0x2RDN1emFjVVpmVWsxMFFEdkVrcDFVSTBPMF9VOUpYRERFTlhnaGdKcTVMRlBzbkFHOW5rNmdOMzNpZ1NEbDFSUTBkM3NNMzQxTDJ5bnNWUXpYV19tTVIzN0JPQXpVbjR2QWlZLVJHNnh6anFsbWVnQi16cEFPb1ZtWGJjTDcxM1g1eTc1SklkajV4S0hjTW1PaDBlZmJ6WFo?oc=5",
+   "src": "Reuters",
+   "ts": 1798449271
   },
   {
    "h": "Trump will not sign China AI chip bill but will let it become law - Reuters",
@@ -124,9 +196,9 @@
    "ts": 1798444242
   },
   {
-   "h": "Brent futures edge lower as hopes of US-Iran talks offset tanker attacks - Reuters",
-   "hr": "Brent futures edge lower as hopes of US-Iran talks offset tanker attacks - Reuters",
-   "s": 2,
+   "h": "South African rand starts year&#39;s final week softer as dollar firms, gold slips - Reuters",
+   "hr": "South African rand starts year's final week softer as dollar firms, gold slips - Reuters",
+   "s": 1,
    "c": "US",
    "i": {
     "tech": 0,
@@ -135,11 +207,11 @@
     "lux": 0
    },
    "tg": [
-    "Géopolitique"
+    "Devises"
    ],
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWmFwNFh2THdWeVR2em1ZZjhqbklYa3E0bmpEZDI1TWtVV05YVmdZbDdkai1NdU1aRENSQ19CLVN3cDh2Qy1WVFlJUGhvZDljSmlSWlpac0hjNmNqZEtwcjhhVWRieVRIVERVaGN5WlRka0Q0bHNuWEpYVExfcGh0dTJnVno5MHdHZWYxd3FfZnBLaXJ6Sjc5Y1RGdFhwNlZVaFJENERlV2gyYW1pMTJTRHVaTExDeVBzeUVVVEtR?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZVpCUXVIczlxVWgySm02XzNtclduNllWcVU4bnMyR09vNVVOdEp4N1d6VnhsbnZaX0dZTGs0aHdBU1FZTFktU3BVN1AwOTdCV3F0M2Q2c20ybkVWVDVOdk5KQmFpeWxBczktNVpsRXVsMjdoZWtHZjZnc2s0WE5Kbml6UlM3VV9jeEw1eklHWDlPQzBVSEt0ODJRODZydDUweDY5S1dBbTZnVVpNWVh3VVcwNGk0YTY3NDcwdzFKMA?oc=5",
    "src": "Reuters",
-   "ts": 1798443603
+   "ts": 1798440879
   },
   {
    "h": "Israel military denies strikes that caused large fire near Beirut - Reuters",
@@ -158,24 +230,6 @@
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZDVBU2FmeGFhTzlGUjBhMmxkU0lzM1JZZ2d1YlNrRkJ2cEdmM0V3dE9oTnBpTmdJUnNueUZzYk9tam1XUTlMd2tsSlJfNDdsd2U3WTFhdGVzOEJ1WmpUdzYyU0FhQldnTWlxYUxuVlFYMGZPOUJEWC1BampQNVVGT3gwVVpyQURFWkI4Q2JzNWh5b1lIQ1VTakM0R2R2NkFBRVMyVmIzd1lhcDBBYzBtWVpZd1dVMUp2UHBpbVV2MjdjVFdjbzA5Sg?oc=5",
    "src": "Reuters",
    "ts": 1798436174
-  },
-  {
-   "h": "Rupee hits one-month low on firm dollar, waning foreign equity inflows - Reuters",
-   "hr": "Rupee hits one-month low on firm dollar, waning foreign equity inflows - Reuters",
-   "s": 1,
-   "c": "IN",
-   "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
-   },
-   "tg": [
-    "Devises"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNemh3akRGSkUwdmFWZVhkQ3BCTGFJUEtpWDk2NFI3MDVETzFTV3dNU3lxdEhzWTBkLVQ2dGtxZEdmYTRwalBqeUJIQ0V3Zl85XzRQZFp3T0h3TmhQT2t2QndNOHU1Z2V1R3dxQmdmc2FVQ25XMS1BdE9KT0R4UXpQLXp1WGYyc3V2clVTb2VIRVNXNGo5bmUtcjNlc2J3cXM?oc=5",
-   "src": "Reuters",
-   "ts": 1798435553
   },
   {
    "h": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander - Reuters",
@@ -248,60 +302,6 @@
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaUpJOFBJNFV2UWtiM3dodmg4RFBiYmE1YTFMNGs1NEp2WjNUZEpILTU0QU94ZnloWjVWXzVybXVFclo1cTgzVzE3cno2Q0NjWFVLSU1aZlowYVpCRU9fcVVyQnBtal9vMUNIdmw3bDBXRzBnM3FjMTd4MlB0TTI2aDZOWWZvQm0tMlA1ekluUlRwWU1WOC1XRTdVbUFYRmY1RWs1N0NrSzlta1U?oc=5",
    "src": "Reuters",
    "ts": 1798418863
-  },
-  {
-   "h": "Notice of OFAC Sanctions Actions",
-   "hr": "Notice of OFAC Sanctions Actions",
-   "s": 3,
-   "c": "US",
-   "i": {
-    "tech": -2,
-    "semi": -3,
-    "auto": -2,
-    "lux": -2
-   },
-   "tg": [
-    "Sanctions"
-   ],
-   "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26296/notice-of-ofac-sanctions-actions",
-   "src": "Federal Register",
-   "ts": 1798416000
-  },
-  {
-   "h": "Serbia&#39;s Saicic set to win presidential vote-pollster - Reuters",
-   "hr": "Serbia's Saicic set to win presidential vote-pollster - Reuters",
-   "s": 2,
-   "c": "US",
-   "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
-   },
-   "tg": [
-    "Élections"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTGdlV1p6SEpYNzQ1ZzkyaVpNczVnNGJBamNMR2dpRHhiYTcxNnlLcDdNUFBEc1JMdThjTF9lYjVvVUZ4bXJRXzRSWUR2ZXNjbElmVjgyVFJ4N19HQVh3UFAybk92Y2RBN1hyTGJNQ3NTa1ZJS3VyZE1tZDk2NXFVRGlxUUowVE1YeEpNRjBhb0hDUno4Y3c?oc=5",
-   "src": "Reuters",
-   "ts": 1798402724
-  },
-  {
-   "h": "Sudan says it recalled ambassador in Ethiopia&#39;s Addis Ababa after border conflict - Reuters",
-   "hr": "Sudan says it recalled ambassador in Ethiopia's Addis Ababa after border conflict - Reuters",
-   "s": 2,
-   "c": "US",
-   "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
-   },
-   "tg": [
-    "Géopolitique"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWTg1Yy1QRENOYTBPYzduMEJ1YWZ1S2NSbEV2bFBvX0RLbkxMeWwxT1RSTm1vODg1cF9mNUNfQmNnVGNNOHNMZkVaV0hSNWI3Z01PRFZMTm9QaUFYTUdGbmxvZnJBbFVuajBCY3RXdzdla01yOERaWnFudEI5dTFvNWsxZ1REejZvenp6UzhnVV9vdndQdXdWenZKTUxRTDZxaVBmZ1hleXZfSWluaWM5NURhYmNCU0RxN0N0WWgwNm03TzFw?oc=5",
-   "src": "Reuters",
-   "ts": 1798401076
   }
  ],
  "log": [
