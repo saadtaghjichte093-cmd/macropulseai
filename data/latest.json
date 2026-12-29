@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T10:52:21.997Z",
+ "updated": "2026-12-29T11:45:50.896Z",
  "quotes": {
   "AAPL": {
    "px": 343.76,
@@ -51,6 +51,42 @@
  },
  "feed": [
   {
+   "h": "Is the US attack on Cuba legal? - Reuters",
+   "hr": "Is the US attack on Cuba legal? - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": -2,
+    "semi": -2,
+    "auto": -2,
+    "lux": -2
+   },
+   "tg": [
+    "Géopolitique"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE04czV2eDNlSk9JRURDdGdtSVhFQ1YtQ1Zsd2tDVzRjQm01N3pYM3IyNTV5eTBRUTg4bzRZaHdoN0RRUmU4S3ozVUppbUg3Wk5DY0VlMTYyelN4bGliY2VuMTZwN19SSmJWQzZQRXlNN0lzenI4bUQ2aFpsckNUbE0?oc=5",
+   "src": "Reuters",
+   "ts": 1798540347
+  },
+  {
+   "h": "Dollar pauses after rally as investors take Cuba strike in stride - Reuters",
+   "hr": "Dollar pauses after rally as investors take Cuba strike in stride - Reuters",
+   "s": 1,
+   "c": "US",
+   "i": {
+    "tech": 1,
+    "semi": 1,
+    "auto": 1,
+    "lux": 1
+   },
+   "tg": [
+    "Devises"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLUpxcXQyY1N1MjQ4TURQYm1IUndMR1pUUF8yWHBMNmVvcU9ueXAxV1VnOElfYmtlRW5maUdabndsZUZ4ZGNWMUNtazZ3TS1hbWRzUGtSaW5sc0ZvbnBwMGVvSUJSME1ZNmpaTFZlM2RQMUNfUFhvcHZGX2lyNGZza3FJNlMzZUw4YW5sWFFSUHVKeGVEVTZXbzFZejVkSm1sbjBFYkZlMV9oNHlrZU0xNDBFZjVyQ3Uy?oc=5",
+   "src": "Reuters",
+   "ts": 1798537963
+  },
+  {
    "h": "Oil prices rise as Hormuz tanker attacks revive supply concerns - Reuters",
    "hr": "Oil prices rise as Hormuz tanker attacks revive supply concerns - Reuters",
    "s": 2,
@@ -85,42 +121,6 @@
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeDBIR3BzcDJpdlFiMHN0dHdPUlRXU2VhTE5fWjEtQUtlUjBycjNIRnVGdTBIMUxCQU9KLVU5ZmdmaXJnVDh4TmIzU2pWVENLN3l1Nm8wTjM3RHN5U0V1bExKc2E3dUc3TWFackZRQ0JUMzdOX1c3SGNfMlpSUk1pb3JldUpuUkxvZnE0VGdnNzJYX3J0QXdtX0NJOWF1clNoMmtDa1prZmVnMDJaUWF5LWhQTWRPS2I3WmVnV3I2aDVudjVxbVNtdQ?oc=5",
    "src": "Reuters",
    "ts": 1798536005
-  },
-  {
-   "h": "Explainer: Is the US attack on Cuba legal? - Reuters",
-   "hr": "Explainer: Is the US attack on Cuba legal? - Reuters",
-   "s": 2,
-   "c": "US",
-   "i": {
-    "tech": -2,
-    "semi": -2,
-    "auto": -2,
-    "lux": -2
-   },
-   "tg": [
-    "Géopolitique"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE04czV2eDNlSk9JRURDdGdtSVhFQ1YtQ1Zsd2tDVzRjQm01N3pYM3IyNTV5eTBRUTg4bzRZaHdoN0RRUmU4S3ozVUppbUg3Wk5DY0VlMTYyelN4bGliY2VuMTZwN19SSmJWQzZQRXlNN0lzenI4bUQ2aFpsckNUbE0?oc=5",
-   "src": "Reuters",
-   "ts": 1798535603
-  },
-  {
-   "h": "Dollar holds firm after US strikes on Cuba, yen near 5-month low - Reuters",
-   "hr": "Dollar holds firm after US strikes on Cuba, yen near 5-month low - Reuters",
-   "s": 1,
-   "c": "JP",
-   "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
-   },
-   "tg": [
-    "Devises"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLUpxcXQyY1N1MjQ4TURQYm1IUndMR1pUUF8yWHBMNmVvcU9ueXAxV1VnOElfYmtlRW5maUdabndsZUZ4ZGNWMUNtazZ3TS1hbWRzUGtSaW5sc0ZvbnBwMGVvSUJSME1ZNmpaTFZlM2RQMUNfUFhvcHZGX2lyNGZza3FJNlMzZUw4YW5sWFFSUHVKeGVEVTZXbzFZejVkSm1sbjBFYkZlMV9oNHlrZU0xNDBFZjVyQ3Uy?oc=5",
-   "src": "Reuters",
-   "ts": 1798525875
   },
   {
    "h": "Iran says no talks with US unless sanctions lifted, naval blockade ended - Reuters",
