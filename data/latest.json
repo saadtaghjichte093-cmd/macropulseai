@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T21:41:30.310Z",
+ "updated": "2026-12-29T22:36:47.677Z",
  "quotes": {
   "AAPL": {
    "px": 343.4,
@@ -51,6 +51,24 @@
  },
  "feed": [
   {
+   "h": "Musk, Altman among AI bosses to face US Congress as Democrats seek regulation - Reuters",
+   "hr": "Musk, Altman among AI bosses to face US Congress as Democrats seek regulation - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
+   },
+   "tg": [
+    "Réglementation"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTEd1ZGJyaTBFdUxJMlFyZVBPWE9SNDAxWTAtbHlmdXF0X1FXVE5ZT0VDRllQS2FzXzRGMnFzYmpIdENnazlUSzFJdTg4NW1PQW0wRmNxWm5BaDZNa0tlYTNLQ3dUVVpWZ1JPbmpOMFpGQ0laNkVsc3RLbTRmN0FIbjhzY1lUZlZrOW9Dd3BKRWk0a3RUYnVTaDRjYjdNUDMtUzZYVXBkR3Y?oc=5",
+   "src": "Reuters",
+   "ts": 1798582443
+  },
+  {
    "h": "Oil prices dip despite Gulf tanker attacks - Reuters",
    "hr": "Oil prices dip despite Gulf tanker attacks - Reuters",
    "s": 2,
@@ -67,6 +85,24 @@
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5",
    "src": "Reuters",
    "ts": 1798574077
+  },
+  {
+   "h": "Strikes &#39;significantly reduced&#39; Russian military use of Crimea, Ukraine&#39;s drone forces chief says - Reuters",
+   "hr": "Strikes 'significantly reduced' Russian military use of Crimea, Ukraine's drone forces chief says - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
+   },
+   "tg": [
+    "Géopolitique"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUVUzakRmSmtOY3I5T0lSU2NBd2VQMm5lY3FwSWJTQ09mdFdUX3hmSkpDZWk4QUtDMEZuMTFhUkktMGhkaS1ramxWdGIzT2VadjlSQTlGQzVHWlpSSUZTYnc5Wmt5ZV83TWN4Rm5wMFVUbG1yRWZ4RENLWHZiVDlMV2NwY2h4bEI4SGN0dWVId2trLTRrSXBkV2VicHF2LTg1cW4xejBPVmFSRHptb1U0ZWJjSF9BbTQ?oc=5",
+   "src": "Reuters",
+   "ts": 1798570746
   },
   {
    "h": "Two LNG tankers change course away from Florida Straits after US strikes on Cuba, data shows - Reuters",
@@ -178,6 +214,24 @@
    "ts": 1798552272
   },
   {
+   "h": "Explosions heard near Ethiopian military camp close to Sudanese border, witnesses say - Reuters",
+   "hr": "Explosions heard near Ethiopian military camp close to Sudanese border, witnesses say - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
+   },
+   "tg": [
+    "Géopolitique"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMkIwWkZRUXBRN0VDdzB4TjBSMUs3NUQ4NEQ2M3dacmhDWV9iSDF3TGQyd0RQaXlZWUxZX01UbXd3OWNycXlqRmV0d1BlV1ZVRmc5NVNRU2dyNXFXSXo1ZDF5UFhLWVNuWkNhSXEyd2JIZzlLZ0NhZUd1RHhSTXNkWWluX2lVQkJjTUJhYU82VUlkeF8tdGpVdTlkdmtvbU5aRDdPUmpma1hsYXd4SzB2X2lDUHA5cURPcy1nUGQ2WHJhTEdB?oc=5",
+   "src": "Reuters",
+   "ts": 1798551132
+  },
+  {
    "h": "Tanker attacked off Iraq, another in Hormuz, UKMTO says - Reuters",
    "hr": "Tanker attacked off Iraq, another in Hormuz, UKMTO says - Reuters",
    "s": 2,
@@ -249,60 +303,6 @@
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaWxFbU9ocTRoTXMtQklSTHAtLTRyRnRuSlRubGJXc2NWVmI5SHo1RmZNVkxJVlcxR00wWGFCM3VkVk42MzN0RWxOY19ObjVsdmNuTE9iTlJGU2lPUGF0UzJiRXVtWEx6VGVIdEtrNElMUFRUTTcybFNidU5xandhLWFvTFQtVXpzU3RqMV9NbGhfQi1ubFVmd0NQYjFKSWY2YnY0MGxPMExXVm5VbzJVUzFSSQ?oc=5",
    "src": "Reuters",
    "ts": 1798547340
-  },
-  {
-   "h": "Airlines suspend flights to Cuba following US military strikes - Reuters",
-   "hr": "Airlines suspend flights to Cuba following US military strikes - Reuters",
-   "s": 2,
-   "c": "US",
-   "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
-   },
-   "tg": [
-    "Géopolitique"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNlJyMzdRZERIOExSak1XOExyT0dvQUwwUDloSGw2SVphUVpITmRHMXF3Tm15VUZBY0F2aXg5QWw2R2UySm1zb1Q4Wmx5Z1REaHdwcVdNTlp3VG5OdjA5Z1NFdU5aaDROcFphLVZNSnpXWjYtZ2hzcnJYS0RTSk9LeTdWNGxwMkR1N09aeGRGS3ZVd3JKR2l0UzFOT0tuQUk3ZjltY2MwanpfTGZ4eTZr?oc=5",
-   "src": "Reuters",
-   "ts": 1798542639
-  },
-  {
-   "h": "Indonesian mining shares drop after new 60% government levy ruling - Reuters",
-   "hr": "Indonesian mining shares drop after new 60% government levy ruling - Reuters",
-   "s": 2,
-   "c": "US",
-   "i": {
-    "tech": -2,
-    "semi": -2,
-    "auto": -2,
-    "lux": -1
-   },
-   "tg": [
-    "Réglementation"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaVFZT0EyanRXZ2Npd3Z4bTlNY0ppUzdmc0duYjVDU01pTmFmU0lNR2RUTFZia25DTzlScXFEajF0UVZ2R2JWQ2drRU1kbm5wY3VxaFhBd2gzMjExYWRZTndiT3JqVXRFUWs5amNSYmhyaGM5Z05nWUhLbFVqaGtxYUlxdk9XT1duckZoYndackZYeUJNLV9rcmUxajN0WHJmcjNFTGZ2NGIzY3hOMHlfNGJsSDM?oc=5",
-   "src": "Reuters",
-   "ts": 1798538549
-  },
-  {
-   "h": "South Korea December exports seen rising 87.9% as chip boom endures: Reuters poll - Reuters",
-   "hr": "South Korea December exports seen rising 87.9% as chip boom endures: Reuters poll - Reuters",
-   "s": 2,
-   "c": "US",
-   "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
-   },
-   "tg": [
-    "Élections"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaHlrcmhyTXVzdHV5cWRiQm5jaFR1NThtdFl2M20tdjBPRFJHbThUN0R3bFFGU2g2allGSjl2MTI0RkpXODhGUmRPNFplTTQzbkdCNzVOZm9wcy1mLVFSV2c1LXlUTVBYWUFSZWhQTDlaeWVDems2NngzbVBZWFZxeHI1VWg4UGlkcjNqVWEyamdMOFFaZkF2QURZOTBGWlBrVU9MTTFsajRSOWtmRjFyTUFFazNlZkM3?oc=5",
-   "src": "Reuters",
-   "ts": 1798523285
   }
  ],
  "log": [
