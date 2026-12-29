@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T01:46:09.858Z",
+ "updated": "2026-12-29T04:02:49.072Z",
  "quotes": {
   "AAPL": {
    "px": 343.76,
@@ -50,6 +50,60 @@
   }
  },
  "feed": [
+  {
+   "h": "Oil edges up as Hormuz attacks stoke supply concern - Reuters",
+   "hr": "Oil edges up as Hormuz attacks stoke supply concern - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
+   },
+   "tg": [
+    "Géopolitique"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5",
+   "src": "Reuters",
+   "ts": 1798508691
+  },
+  {
+   "h": "Dollar stands strong as strikes on Cuba lift safe-haven demand, yen lingers - Reuters",
+   "hr": "Dollar stands strong as strikes on Cuba lift safe-haven demand, yen lingers - Reuters",
+   "s": 1,
+   "c": "JP",
+   "i": {
+    "tech": 1,
+    "semi": 1,
+    "auto": 1,
+    "lux": 1
+   },
+   "tg": [
+    "Devises"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLUpxcXQyY1N1MjQ4TURQYm1IUndMR1pUUF8yWHBMNmVvcU9ueXAxV1VnOElfYmtlRW5maUdabndsZUZ4ZGNWMUNtazZ3TS1hbWRzUGtSaW5sc0ZvbnBwMGVvSUJSME1ZNmpaTFZlM2RQMUNfUFhvcHZGX2lyNGZza3FJNlMzZUw4YW5sWFFSUHVKeGVEVTZXbzFZejVkSm1sbjBFYkZlMV9oNHlrZU0xNDBFZjVyQ3Uy?oc=5",
+   "src": "Reuters",
+   "ts": 1798506308
+  },
+  {
+   "h": "Iran says no talks with US unless sanctions lifted, naval blockade ended - Reuters",
+   "hr": "Iran says no talks with US unless sanctions lifted, naval blockade ended - Reuters",
+   "s": 3,
+   "c": "US",
+   "i": {
+    "tech": -2,
+    "semi": -3,
+    "auto": -2,
+    "lux": -2
+   },
+   "tg": [
+    "Sanctions"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQV2NoR0FWcDU3VlM0RDZZTllLRmNYWHJpTnhzWTdOMXF0VlVhWS1IU2JXYXlFUm1kNU0zSnd5aTZ6VlFfTk9WUHBBZkdIeU05OE9GNFdncnY0ME1XTFVaVlRsWlFrYnlQYnZsbkVjMGZmdXFnUnhnWnlybmcwZmFKNjBJUmlXQWRoWE5uSVQ2WTIwOWpZV0h5T0tBTnd4QnBPUFQ5LVhKUmdRN1FXRmUzLTNobUJrc3FmcUROY1VDVkpjODQ?oc=5",
+   "src": "Reuters",
+   "ts": 1798501343
+  },
   {
    "h": "Explainer: Is the US attack on Cuba legal? - Reuters",
    "hr": "Explainer: Is the US attack on Cuba legal? - Reuters",
@@ -247,60 +301,6 @@
    "url": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
    "src": "CNBC",
    "ts": 1798460714
-  },
-  {
-   "h": "China &#39;strongly condemns&#39; US strike on Cuba, urges immediate stop to military operations - Reuters",
-   "hr": "China 'strongly condemns' US strike on Cuba, urges immediate stop to military operations - Reuters",
-   "s": 2,
-   "c": "CN",
-   "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
-   },
-   "tg": [
-    "Géopolitique"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZjNTWkpsNU5yZnBubFl5SnRUMHhYTGpTSzczTmtpMzlKclg2SVFvME9uY1pPZFlJZVFtd0tQZDVaWkhXTWoxUDFxeE1TTTJRb2l1TUIxRUtjbjc5VFR6cmYxWkpMRFRrVVdIa0FzdDNhSXFEaGp1aTZfYzVaYmZsaWdOY0tFZzlWZnpxUG5wbDVJZzllZWczTlhTc3pic21nWWVVNUJmUHowNWpmS0dYYVVkWEUwdWdJdUNEMnQyS182NkV5R1E?oc=5",
-   "src": "Reuters",
-   "ts": 1798458374
-  },
-  {
-   "h": "Cuba&#39;s Diaz-Canel rejects US justification for strike, says military ready to respond - Reuters",
-   "hr": "Cuba's Diaz-Canel rejects US justification for strike, says military ready to respond - Reuters",
-   "s": 2,
-   "c": "US",
-   "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
-   },
-   "tg": [
-    "Géopolitique"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSXVUNXNncHN3TVFaSUo2MWFzM0ZfT0RqbDVjaWRVVDUzTURGQ3o4R0dtV3B1RktOV01UQWxzLWx4MVQ2eERoT24yUnRCdktQaDhXX3B2ZnFscXFlRWNRck5oQVhNS3dRX3o5bElMcTk0VE9qSVNzZDFBSDAzbzlQUElyOHdzaE95MUlnRjRFQ05SeDhMTUNLUzZYMmlONGJTU01IcWhMUGpNWGZaaG44YUFmN0tCbzdvWlZ0aTdhaGNpVmFZekE?oc=5",
-   "src": "Reuters",
-   "ts": 1798458243
-  },
-  {
-   "h": "Iran says no talks with US unless sanctions lifted, naval blockade ended - Reuters",
-   "hr": "Iran says no talks with US unless sanctions lifted, naval blockade ended - Reuters",
-   "s": 3,
-   "c": "US",
-   "i": {
-    "tech": -2,
-    "semi": -3,
-    "auto": -2,
-    "lux": -2
-   },
-   "tg": [
-    "Sanctions"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQV2NoR0FWcDU3VlM0RDZZTllLRmNYWHJpTnhzWTdOMXF0VlVhWS1IU2JXYXlFUm1kNU0zSnd5aTZ6VlFfTk9WUHBBZkdIeU05OE9GNFdncnY0ME1XTFVaVlRsWlFrYnlQYnZsbkVjMGZmdXFnUnhnWnlybmcwZmFKNjBJUmlXQWRoWE5uSVQ2WTIwOWpZV0h5T0tBTnd4QnBPUFQ5LVhKUmdRN1FXRmUzLTNobUJrc3FmcUROY1VDVkpjODQ?oc=5",
-   "src": "Reuters",
-   "ts": 1798456955
   }
  ],
  "log": [
