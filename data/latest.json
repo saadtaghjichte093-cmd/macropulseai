@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-29T14:50:52.884Z",
+ "updated": "2026-12-29T15:50:07.155Z",
  "quotes": {
   "AAPL": {
-   "px": 343.77,
-   "ch": 0,
+   "px": 343.7,
+   "ch": -0.02,
    "pc": 343.76
   },
   "TSLA": {
-   "px": 387.58,
-   "ch": 0.45,
+   "px": 387.23,
+   "ch": 0.36,
    "pc": 385.83
   },
   "NVDA": {
-   "px": 141.46,
-   "ch": -0.27,
+   "px": 141.56,
+   "ch": -0.2,
    "pc": 141.85
   },
   "TSM": {
-   "px": 345.77,
-   "ch": -0.65,
+   "px": 345.89,
+   "ch": -0.61,
    "pc": 348.03
   }
  },
@@ -50,6 +50,79 @@
   }
  },
  "feed": [
+  {
+   "h": "FAA extends Cuba airspace ban for US airlines after military strikes - Reuters",
+   "hr": "FAA extends Cuba airspace ban for US airlines after military strikes - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": -2,
+    "semi": -2,
+    "auto": -2,
+    "lux": -2
+   },
+   "tg": [
+    "Géopolitique"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPd0wtYlZfX2FqM3NyRG96M204YmtJY2pSTzFRZmF1M2t4YXpCVVVzdEJLWlZWUk5QdlRDX0JvZ2VMVEltWDNNZTd2R0tFMXhDUVJpU0wtM3otYmx5djdSYXVRQ0ZObmVJbzNLR2cySmotY2dOQ1dLUkNTdjJxU214bTNBTDh2X1ZsM25faUVjNVNWMnJ6ZVRqOXUtT3JPS21jS1VXUkd1R2dMWFhtTlRFaVMxUWtESXl0Ymc?oc=5",
+   "src": "Reuters",
+   "ts": 1798557696
+  },
+  {
+   "h": "Oil prices steady, though Hormuz tanker attacks revive supply concerns - Reuters",
+   "hr": "Oil prices steady, though Hormuz tanker attacks revive supply concerns - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
+   },
+   "tg": [
+    "Géopolitique"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5",
+   "src": "Reuters",
+   "ts": 1798552477
+  },
+  {
+   "h": "Most Gulf bourses rise despite U.S.-Iran tensions, shipping attacks - Reuters",
+   "hr": "Most Gulf bourses rise despite U.S.-Iran tensions, shipping attacks - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
+   },
+   "tg": [
+    "Géopolitique",
+    "Chaîne d'approvisionnement"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOT01qeG9iNlFyc3ItRlUxYnltVzU5OWExekNjS2Y1aEhQaTBVTE5pVk5rQ04wa0R2Q3NPVm8tMnhqTWp0aVprWE5EZnpUVWNJeHdubTRfTFI5NnZuZlBhMXVmekRQbWhxNWFzZzNicHB1MGxmb2VENll0M3BFQzhzUldrQ3JicGtwcEhoa1VrQ0h2UFhTVkE3Q2VaM3ZROFczcTZwSw?oc=5",
+   "src": "Reuters",
+   "ts": 1798552272
+  },
+  {
+   "h": "Tanker attacked off Iraq, another in Hormuz, UKMTO says - Reuters",
+   "hr": "Tanker attacked off Iraq, another in Hormuz, UKMTO says - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
+   },
+   "tg": [
+    "Géopolitique"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOElRUjVVUnhMYUE4MG43dXpBRnNsYkwxelJ2dkVlZXlnM1B6Rk9zOG5SWUhRaG1QVUhsd2hnOEZJYjlxNEEtWXNpWktKRmtZVEc4eXJtSmhoX3V5Y2x6cXA0LXlPU3RQQko3Y05YV2NyNnk1M1ExSUp6NGU0RXZIOHdhTV9VM25ELS05TUc3TTBrV2xiQkhFYzVGUEV4elJlTVN2ZzVuRQ?oc=5",
+   "src": "Reuters",
+   "ts": 1798550570
+  },
   {
    "h": "Dollar pauses after rally as investors take Cuba strike in stride - Reuters",
    "hr": "Dollar pauses after rally as investors take Cuba strike in stride - Reuters",
@@ -85,24 +158,6 @@
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeDBIR3BzcDJpdlFiMHN0dHdPUlRXU2VhTE5fWjEtQUtlUjBycjNIRnVGdTBIMUxCQU9KLVU5ZmdmaXJnVDh4TmIzU2pWVENLN3l1Nm8wTjM3RHN5U0V1bExKc2E3dUc3TWFackZRQ0JUMzdOX1c3SGNfMlpSUk1pb3JldUpuUkxvZnE0VGdnNzJYX3J0QXdtX0NJOWF1clNoMmtDa1prZmVnMDJaUWF5LWhQTWRPS2I3WmVnV3I2aDVudjVxbVNtdQ?oc=5",
    "src": "Reuters",
    "ts": 1798545845
-  },
-  {
-   "h": "Oil prices steady, though Hormuz tanker attacks revive some supply concerns - Reuters",
-   "hr": "Oil prices steady, though Hormuz tanker attacks revive some supply concerns - Reuters",
-   "s": 2,
-   "c": "US",
-   "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
-   },
-   "tg": [
-    "Géopolitique"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5",
-   "src": "Reuters",
-   "ts": 1798545333
   },
   {
    "h": "Is the US attack on Cuba legal? - Reuters",
@@ -247,60 +302,6 @@
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVDhsaVRmaDhHZnJuaFBEVUd3QXZKS09CZGdCSUd6T2lWdEViNUxfQnF0c1NFLTQ3TXdPd1QzU2w0ZXJVTFhqWGFXRmRfUjNxdlJCbU9xb2ZXU2J1Y3g2ZzVwcUhEeE80RmdRSG0yVDlxZUJCNERjX0JqZG0wcGpxV2NKbl9nOWdpaXdqRnV2RmtMQm5zSkp0LXc5ajROZG4zXy1LTkVtazBDUDNoaUlYaFZR?oc=5",
    "src": "Reuters",
    "ts": 1798478235
-  },
-  {
-   "h": "Israel central bank chief to step down nearly two years early - Reuters",
-   "hr": "Israel central bank chief to step down nearly two years early - Reuters",
-   "s": 2,
-   "c": "US",
-   "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
-   },
-   "tg": [
-    "Taux d'intérêt"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTThmc2ZfRFFUeHhhR01pbnRjRTVDOGxyUkp0bmROUEJZWlBWaVczbTZhb3hUZ0txVnRIa2lQZHNfWVE5T2laNXFsNnhiU2x3WXNrdU1wbEZPcHZjLU1OS05Nem1MVHU1ZGNDRU5tdmdjZks0X2tGSGlOZkhCRG1VaDJhZWlJdHVhdVJEZ3JxX1ZNMVp5OWdpeVQ4cTBSMGt4MDlCT0Vuaw?oc=5",
-   "src": "Reuters",
-   "ts": 1798475712
-  },
-  {
-   "h": "President Kiir launches campaign in South Sudan&#39;s first national election - Reuters",
-   "hr": "President Kiir launches campaign in South Sudan's first national election - Reuters",
-   "s": 2,
-   "c": "US",
-   "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
-   },
-   "tg": [
-    "Élections"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSFY5Ymo3VmlOUGFoSGFWdEs5ekowVnQ4VjVBMWdSd0tacm1Sa1E5Z2ZyRGNNYzQ5cXdueEd6cFdmTlNSdFpOR1hfNmVkQjUxOHItaUlpUU9GWFFqUE5CWG5sbVo3QXJzdEllQmxLMkV4M3dVZ1UzSW1qZGdYcFZkeXdCc2N3UXdvaFZkYUlsaEZEdE1yV2hTWkt6WVR3S1R3NXNpUDYtbWFKNGpxV1FHWllnMDZ2c01acmhEOHlfaF9iVEVCVERR?oc=5",
-   "src": "Reuters",
-   "ts": 1798473823
-  },
-  {
-   "h": "Ivory Coast&#39;s trade body calls for ministry hearing over dispute with cocoa regulator - Reuters",
-   "hr": "Ivory Coast's trade body calls for ministry hearing over dispute with cocoa regulator - Reuters",
-   "s": 2,
-   "c": "US",
-   "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
-   },
-   "tg": [
-    "Réglementation"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRlNRNy16dm5MekY0NUQyV3U1dnJBMktqLXFPeFp0TVZOUFVZbzAxMl9UalViV2VfNjdmOU91T1VjRjZmTUxWMFBsRkRZS3VyTkRkOGU4cEJpcnRRU0FWelR2cGltUnQzbmpZWFBNaks0eDl5ZTJ2dHFBNXYyVlphdTEzZ1I0SDVXMnRLT1NibjdQd1QyNWFwUlN0OHp6cFJEUUdEQ3RpaEhiZFpFUHRUT2czY0xEdXo0WVE3SU1qRHNIVGRDbVJGVA?oc=5",
-   "src": "Reuters",
-   "ts": 1798473103
   }
  ],
  "log": [
