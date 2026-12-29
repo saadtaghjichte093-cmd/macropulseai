@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-29T13:59:00.212Z",
+ "updated": "2026-12-29T14:50:52.884Z",
  "quotes": {
   "AAPL": {
-   "px": 343.76,
-   "ch": -0.55,
-   "pc": 345.67
+   "px": 343.77,
+   "ch": 0,
+   "pc": 343.76
   },
   "TSLA": {
-   "px": 385.83,
-   "ch": -1.95,
-   "pc": 393.52
+   "px": 387.58,
+   "ch": 0.45,
+   "pc": 385.83
   },
   "NVDA": {
-   "px": 141.85,
-   "ch": 0.01,
-   "pc": 141.83
+   "px": 141.46,
+   "ch": -0.27,
+   "pc": 141.85
   },
   "TSM": {
-   "px": 348.03,
-   "ch": -0.02,
-   "pc": 348.11
+   "px": 345.77,
+   "ch": -0.65,
+   "pc": 348.03
   }
  },
  "macro": {
@@ -177,24 +177,6 @@
    "ts": 1798516163
   },
   {
-   "h": "World stocks under pressure, dollar gains after US strike on Cuba - Reuters",
-   "hr": "World stocks under pressure, dollar gains after US strike on Cuba - Reuters",
-   "s": 1,
-   "c": "US",
-   "i": {
-    "tech": 1,
-    "semi": 1,
-    "auto": 1,
-    "lux": 1
-   },
-   "tg": [
-    "Devises"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5",
-   "src": "Reuters",
-   "ts": 1798495105
-  },
-  {
    "h": "Cuba strikes spur Democrats to seek limits on Trump&#39;s war powers - Reuters",
    "hr": "Cuba strikes spur Democrats to seek limits on Trump's war powers - Reuters",
    "s": 3,
@@ -249,24 +231,6 @@
    "ts": 1798485700
   },
   {
-   "h": "Iran says no talks with US unless sanctions lifted, naval blockade ended - Reuters",
-   "hr": "Iran says no talks with US unless sanctions lifted, naval blockade ended - Reuters",
-   "s": 3,
-   "c": "US",
-   "i": {
-    "tech": -2,
-    "semi": -3,
-    "auto": -2,
-    "lux": -2
-   },
-   "tg": [
-    "Sanctions"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQV2NoR0FWcDU3VlM0RDZZTllLRmNYWHJpTnhzWTdOMXF0VlVhWS1IU2JXYXlFUm1kNU0zSnd5aTZ6VlFfTk9WUHBBZkdIeU05OE9GNFdncnY0ME1XTFVaVlRsWlFrYnlQYnZsbkVjMGZmdXFnUnhnWnlybmcwZmFKNjBJUmlXQWRoWE5uSVQ2WTIwOWpZV0h5T0tBTnd4QnBPUFQ5LVhKUmdRN1FXRmUzLTNobUJrc3FmcUROY1VDVkpjODQ?oc=5",
-   "src": "Reuters",
-   "ts": 1798482000
-  },
-  {
    "h": "TIM drops board review of Italy&#39;s bid for EU-backed AI gigafactory, sources say - Reuters",
    "hr": "TIM drops board review of Italy's bid for EU-backed AI gigafactory, sources say - Reuters",
    "s": 1,
@@ -285,6 +249,24 @@
    "ts": 1798478235
   },
   {
+   "h": "Israel central bank chief to step down nearly two years early - Reuters",
+   "hr": "Israel central bank chief to step down nearly two years early - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
+   },
+   "tg": [
+    "Taux d'intérêt"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTThmc2ZfRFFUeHhhR01pbnRjRTVDOGxyUkp0bmROUEJZWlBWaVczbTZhb3hUZ0txVnRIa2lQZHNfWVE5T2laNXFsNnhiU2x3WXNrdU1wbEZPcHZjLU1OS05Nem1MVHU1ZGNDRU5tdmdjZks0X2tGSGlOZkhCRG1VaDJhZWlJdHVhdVJEZ3JxX1ZNMVp5OWdpeVQ4cTBSMGt4MDlCT0Vuaw?oc=5",
+   "src": "Reuters",
+   "ts": 1798475712
+  },
+  {
    "h": "President Kiir launches campaign in South Sudan&#39;s first national election - Reuters",
    "hr": "President Kiir launches campaign in South Sudan's first national election - Reuters",
    "s": 2,
@@ -301,6 +283,24 @@
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSFY5Ymo3VmlOUGFoSGFWdEs5ekowVnQ4VjVBMWdSd0tacm1Sa1E5Z2ZyRGNNYzQ5cXdueEd6cFdmTlNSdFpOR1hfNmVkQjUxOHItaUlpUU9GWFFqUE5CWG5sbVo3QXJzdEllQmxLMkV4M3dVZ1UzSW1qZGdYcFZkeXdCc2N3UXdvaFZkYUlsaEZEdE1yV2hTWkt6WVR3S1R3NXNpUDYtbWFKNGpxV1FHWllnMDZ2c01acmhEOHlfaF9iVEVCVERR?oc=5",
    "src": "Reuters",
    "ts": 1798473823
+  },
+  {
+   "h": "Ivory Coast&#39;s trade body calls for ministry hearing over dispute with cocoa regulator - Reuters",
+   "hr": "Ivory Coast's trade body calls for ministry hearing over dispute with cocoa regulator - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
+   },
+   "tg": [
+    "Réglementation"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRlNRNy16dm5MekY0NUQyV3U1dnJBMktqLXFPeFp0TVZOUFVZbzAxMl9UalViV2VfNjdmOU91T1VjRjZmTUxWMFBsRkRZS3VyTkRkOGU4cEJpcnRRU0FWelR2cGltUnQzbmpZWFBNaks0eDl5ZTJ2dHFBNXYyVlphdTEzZ1I0SDVXMnRLT1NibjdQd1QyNWFwUlN0OHp6cFJEUUdEQ3RpaEhiZFpFUHRUT2czY0xEdXo0WVE3SU1qRHNIVGRDbVJGVA?oc=5",
+   "src": "Reuters",
+   "ts": 1798473103
   }
  ],
  "log": [
