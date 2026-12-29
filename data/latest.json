@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T22:36:47.677Z",
+ "updated": "2026-12-29T23:37:08.383Z",
  "quotes": {
   "AAPL": {
    "px": 343.4,
@@ -51,6 +51,24 @@
  },
  "feed": [
   {
+   "h": "Oil prices dip despite Gulf tanker attacks - Reuters",
+   "hr": "Oil prices dip despite Gulf tanker attacks - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
+   },
+   "tg": [
+    "Géopolitique"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5",
+   "src": "Reuters",
+   "ts": 1798583599
+  },
+  {
    "h": "Musk, Altman among AI bosses to face US Congress as Democrats seek regulation - Reuters",
    "hr": "Musk, Altman among AI bosses to face US Congress as Democrats seek regulation - Reuters",
    "s": 2,
@@ -67,24 +85,6 @@
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTEd1ZGJyaTBFdUxJMlFyZVBPWE9SNDAxWTAtbHlmdXF0X1FXVE5ZT0VDRllQS2FzXzRGMnFzYmpIdENnazlUSzFJdTg4NW1PQW0wRmNxWm5BaDZNa0tlYTNLQ3dUVVpWZ1JPbmpOMFpGQ0laNkVsc3RLbTRmN0FIbjhzY1lUZlZrOW9Dd3BKRWk0a3RUYnVTaDRjYjdNUDMtUzZYVXBkR3Y?oc=5",
    "src": "Reuters",
    "ts": 1798582443
-  },
-  {
-   "h": "Oil prices dip despite Gulf tanker attacks - Reuters",
-   "hr": "Oil prices dip despite Gulf tanker attacks - Reuters",
-   "s": 2,
-   "c": "US",
-   "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
-   },
-   "tg": [
-    "Géopolitique"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5",
-   "src": "Reuters",
-   "ts": 1798574077
   },
   {
    "h": "Strikes &#39;significantly reduced&#39; Russian military use of Crimea, Ukraine&#39;s drone forces chief says - Reuters",
