@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T23:41:02.910Z",
+ "updated": "2026-12-29T01:46:09.858Z",
  "quotes": {
   "AAPL": {
    "px": 343.76,
@@ -50,6 +50,24 @@
   }
  },
  "feed": [
+  {
+   "h": "Explainer: Is the US attack on Cuba legal? - Reuters",
+   "hr": "Explainer: Is the US attack on Cuba legal? - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": -2,
+    "semi": -2,
+    "auto": -2,
+    "lux": -2
+   },
+   "tg": [
+    "Géopolitique"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE04czV2eDNlSk9JRURDdGdtSVhFQ1YtQ1Zsd2tDVzRjQm01N3pYM3IyNTV5eTBRUTg4bzRZaHdoN0RRUmU4S3ozVUppbUg3Wk5DY0VlMTYyelN4bGliY2VuMTZwN19SSmJWQzZQRXlNN0lzenI4bUQ2aFpsckNUbE0?oc=5",
+   "src": "Reuters",
+   "ts": 1798498102
+  },
   {
    "h": "World stocks under pressure, dollar gains after US strike on Cuba - Reuters",
    "hr": "World stocks under pressure, dollar gains after US strike on Cuba - Reuters",
@@ -249,6 +267,24 @@
    "ts": 1798458374
   },
   {
+   "h": "Cuba&#39;s Diaz-Canel rejects US justification for strike, says military ready to respond - Reuters",
+   "hr": "Cuba's Diaz-Canel rejects US justification for strike, says military ready to respond - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
+   },
+   "tg": [
+    "Géopolitique"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSXVUNXNncHN3TVFaSUo2MWFzM0ZfT0RqbDVjaWRVVDUzTURGQ3o4R0dtV3B1RktOV01UQWxzLWx4MVQ2eERoT24yUnRCdktQaDhXX3B2ZnFscXFlRWNRck5oQVhNS3dRX3o5bElMcTk0VE9qSVNzZDFBSDAzbzlQUElyOHdzaE95MUlnRjRFQ05SeDhMTUNLUzZYMmlONGJTU01IcWhMUGpNWGZaaG44YUFmN0tCbzdvWlZ0aTdhaGNpVmFZekE?oc=5",
+   "src": "Reuters",
+   "ts": 1798458243
+  },
+  {
    "h": "Iran says no talks with US unless sanctions lifted, naval blockade ended - Reuters",
    "hr": "Iran says no talks with US unless sanctions lifted, naval blockade ended - Reuters",
    "s": 3,
@@ -265,42 +301,6 @@
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQV2NoR0FWcDU3VlM0RDZZTllLRmNYWHJpTnhzWTdOMXF0VlVhWS1IU2JXYXlFUm1kNU0zSnd5aTZ6VlFfTk9WUHBBZkdIeU05OE9GNFdncnY0ME1XTFVaVlRsWlFrYnlQYnZsbkVjMGZmdXFnUnhnWnlybmcwZmFKNjBJUmlXQWRoWE5uSVQ2WTIwOWpZV0h5T0tBTnd4QnBPUFQ5LVhKUmdRN1FXRmUzLTNobUJrc3FmcUROY1VDVkpjODQ?oc=5",
    "src": "Reuters",
    "ts": 1798456955
-  },
-  {
-   "h": "Cuban state media confirms US strikes on Havana port - Reuters",
-   "hr": "Cuban state media confirms US strikes on Havana port - Reuters",
-   "s": 1,
-   "c": "US",
-   "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
-   },
-   "tg": [
-    "Chaîne d'approvisionnement"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNN1N2LWVzRTdBejBwSVFWOFlZZHZXMTlsb2o0bjZ2TmRSLUZmUTdVbG10TzRQQS02WTdnekNHMjNqM1laUGdORDhjNmViaGhBaTduTnhINXBDU0xVN21RbjE4bXd2cDN4Rl9ZSExuaTFSNlpHZlhseGpFTDNBdVhfOVlqVERMZHhVa0ZvdGJiRHV3VHJ4YnFzWkhhOUd1dXFTWkE?oc=5",
-   "src": "Reuters",
-   "ts": 1798453543
-  },
-  {
-   "h": "Upbeat dollar drags rupee to one-month low, forward premiums slide - Reuters",
-   "hr": "Upbeat dollar drags rupee to one-month low, forward premiums slide - Reuters",
-   "s": 1,
-   "c": "IN",
-   "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
-   },
-   "tg": [
-    "Devises"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNemh3akRGSkUwdmFWZVhkQ3BCTGFJUEtpWDk2NFI3MDVETzFTV3dNU3lxdEhzWTBkLVQ2dGtxZEdmYTRwalBqeUJIQ0V3Zl85XzRQZFp3T0h3TmhQT2t2QndNOHU1Z2V1R3dxQmdmc2FVQ25XMS1BdE9KT0R4UXpQLXp1WGYyc3V2clVTb2VIRVNXNGo5bmUtcjNlc2J3cXM?oc=5",
-   "src": "Reuters",
-   "ts": 1798452394
   }
  ],
  "log": [
