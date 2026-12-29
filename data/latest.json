@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T04:02:49.072Z",
+ "updated": "2026-12-29T05:51:12.082Z",
  "quotes": {
   "AAPL": {
    "px": 343.76,
@@ -51,6 +51,60 @@
  },
  "feed": [
   {
+   "h": "Iran says no talks with US unless sanctions lifted, naval blockade ended - Reuters",
+   "hr": "Iran says no talks with US unless sanctions lifted, naval blockade ended - Reuters",
+   "s": 3,
+   "c": "US",
+   "i": {
+    "tech": -2,
+    "semi": -3,
+    "auto": -2,
+    "lux": -2
+   },
+   "tg": [
+    "Sanctions"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQV2NoR0FWcDU3VlM0RDZZTllLRmNYWHJpTnhzWTdOMXF0VlVhWS1IU2JXYXlFUm1kNU0zSnd5aTZ6VlFfTk9WUHBBZkdIeU05OE9GNFdncnY0ME1XTFVaVlRsWlFrYnlQYnZsbkVjMGZmdXFnUnhnWnlybmcwZmFKNjBJUmlXQWRoWE5uSVQ2WTIwOWpZV0h5T0tBTnd4QnBPUFQ5LVhKUmdRN1FXRmUzLTNobUJrc3FmcUROY1VDVkpjODQ?oc=5",
+   "src": "Reuters",
+   "ts": 1798518508
+  },
+  {
+   "h": "Indian shares see muted start as Hormuz attacks lift oil prices - Reuters",
+   "hr": "Indian shares see muted start as Hormuz attacks lift oil prices - Reuters",
+   "s": 2,
+   "c": "IN",
+   "i": {
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
+   },
+   "tg": [
+    "Géopolitique"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZFlhZEdTYTNhRTlxc1VoajRrb2JnZk9Uc1F4TmRTZzVoVzlzbVJfWS1PVzNEZmpkcFI5YXVzTUp5dGdOWUZEaEdvZkZ1UHdFZjNxbzRycF9UMVU3X3pFVjY5V21VRmQ2Qzd6RTVkeFE5Zm5nSnRCNl9UWENkRmNqUUs5UlhOcXRha0FBZi05SFpaZ2pSeGRTM01yQVJtOFZyd3l1U09OY3hRcWhPdF9QelV0eW4tOTA?oc=5",
+   "src": "Reuters",
+   "ts": 1798516163
+  },
+  {
+   "h": "Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups - Reuters",
+   "hr": "Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups - Reuters",
+   "s": 3,
+   "c": "US",
+   "i": {
+    "tech": -2,
+    "semi": -3,
+    "auto": -2,
+    "lux": -2
+   },
+   "tg": [
+    "Géopolitique"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeDBIR3BzcDJpdlFiMHN0dHdPUlRXU2VhTE5fWjEtQUtlUjBycjNIRnVGdTBIMUxCQU9KLVU5ZmdmaXJnVDh4TmIzU2pWVENLN3l1Nm8wTjM3RHN5U0V1bExKc2E3dUc3TWFackZRQ0JUMzdOX1c3SGNfMlpSUk1pb3JldUpuUkxvZnE0VGdnNzJYX3J0QXdtX0NJOWF1clNoMmtDa1prZmVnMDJaUWF5LWhQTWRPS2I3WmVnV3I2aDVudjVxbVNtdQ?oc=5",
+   "src": "Reuters",
+   "ts": 1798511025
+  },
+  {
    "h": "Oil edges up as Hormuz attacks stoke supply concern - Reuters",
    "hr": "Oil edges up as Hormuz attacks stoke supply concern - Reuters",
    "s": 2,
@@ -87,24 +141,6 @@
    "ts": 1798506308
   },
   {
-   "h": "Iran says no talks with US unless sanctions lifted, naval blockade ended - Reuters",
-   "hr": "Iran says no talks with US unless sanctions lifted, naval blockade ended - Reuters",
-   "s": 3,
-   "c": "US",
-   "i": {
-    "tech": -2,
-    "semi": -3,
-    "auto": -2,
-    "lux": -2
-   },
-   "tg": [
-    "Sanctions"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQV2NoR0FWcDU3VlM0RDZZTllLRmNYWHJpTnhzWTdOMXF0VlVhWS1IU2JXYXlFUm1kNU0zSnd5aTZ6VlFfTk9WUHBBZkdIeU05OE9GNFdncnY0ME1XTFVaVlRsWlFrYnlQYnZsbkVjMGZmdXFnUnhnWnlybmcwZmFKNjBJUmlXQWRoWE5uSVQ2WTIwOWpZV0h5T0tBTnd4QnBPUFQ5LVhKUmdRN1FXRmUzLTNobUJrc3FmcUROY1VDVkpjODQ?oc=5",
-   "src": "Reuters",
-   "ts": 1798501343
-  },
-  {
    "h": "Explainer: Is the US attack on Cuba legal? - Reuters",
    "hr": "Explainer: Is the US attack on Cuba legal? - Reuters",
    "s": 2,
@@ -121,24 +157,6 @@
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE04czV2eDNlSk9JRURDdGdtSVhFQ1YtQ1Zsd2tDVzRjQm01N3pYM3IyNTV5eTBRUTg4bzRZaHdoN0RRUmU4S3ozVUppbUg3Wk5DY0VlMTYyelN4bGliY2VuMTZwN19SSmJWQzZQRXlNN0lzenI4bUQ2aFpsckNUbE0?oc=5",
    "src": "Reuters",
    "ts": 1798498102
-  },
-  {
-   "h": "World stocks under pressure, dollar gains after US strike on Cuba - Reuters",
-   "hr": "World stocks under pressure, dollar gains after US strike on Cuba - Reuters",
-   "s": 1,
-   "c": "US",
-   "i": {
-    "tech": 1,
-    "semi": 1,
-    "auto": 1,
-    "lux": 1
-   },
-   "tg": [
-    "Devises"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5",
-   "src": "Reuters",
-   "ts": 1798495105
   },
   {
    "h": "Cuba strikes spur Democrats to seek limits on Trump&#39;s war powers - Reuters",
@@ -283,24 +301,6 @@
    "url": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html",
    "src": "CNBC",
    "ts": 1798462841
-  },
-  {
-   "h": "U.S. closes Cuba airspace to commercial flights after attack",
-   "hr": "U.S. closes Cuba airspace to commercial flights after attack",
-   "s": 2,
-   "c": "US",
-   "i": {
-    "tech": -2,
-    "semi": -2,
-    "auto": -2,
-    "lux": -2
-   },
-   "tg": [
-    "Géopolitique"
-   ],
-   "url": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
-   "src": "CNBC",
-   "ts": 1798460714
   }
  ],
  "log": [
