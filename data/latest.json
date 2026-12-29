@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-29T20:44:50.732Z",
+ "updated": "2026-12-29T21:41:30.310Z",
  "quotes": {
   "AAPL": {
-   "px": 343.41,
+   "px": 343.4,
    "ch": -0.1,
    "pc": 343.76
   },
   "TSLA": {
-   "px": 384.75,
-   "ch": -0.28,
+   "px": 384.24,
+   "ch": -0.41,
    "pc": 385.83
   },
   "NVDA": {
-   "px": 140.01,
-   "ch": -1.3,
+   "px": 140.11,
+   "ch": -1.23,
    "pc": 141.85
   },
   "TSM": {
-   "px": 343.09,
-   "ch": -1.42,
+   "px": 342.59,
+   "ch": -1.56,
    "pc": 348.03
   }
  },
@@ -50,6 +50,42 @@
   }
  },
  "feed": [
+  {
+   "h": "Oil prices dip despite Gulf tanker attacks - Reuters",
+   "hr": "Oil prices dip despite Gulf tanker attacks - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
+   },
+   "tg": [
+    "Géopolitique"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5",
+   "src": "Reuters",
+   "ts": 1798574077
+  },
+  {
+   "h": "Two LNG tankers change course away from Florida Straits after US strikes on Cuba, data shows - Reuters",
+   "hr": "Two LNG tankers change course away from Florida Straits after US strikes on Cuba, data shows - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
+   },
+   "tg": [
+    "Géopolitique"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNek9RREVzZ2FINFZMdVdZTzZYMmlvMno3NFRIM1docHZPZFM5Vk04SlV3NXJ6VS1mbm14MzJNbDFLZHJ3VFpPS3ExMEh4bmtUVjlkX0xwVjhvVWdsN1FzanJpbUlQcjAyT2VZUGZOREJDTEExVmhqQVJscDl1YnE5Mk5HcGo1VkFXTHRYTkNIdWxNZ19VbXY2QzhRVlRLQnB5N2VSaFl3SXI1VVY3RjRsQV9hV3BSU0EybWZ1ckhxeEpSN3lWckk1Uw?oc=5",
+   "src": "Reuters",
+   "ts": 1798570666
+  },
   {
    "h": "Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups - Reuters",
    "hr": "Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups - Reuters",
@@ -121,24 +157,6 @@
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE04czV2eDNlSk9JRURDdGdtSVhFQ1YtQ1Zsd2tDVzRjQm01N3pYM3IyNTV5eTBRUTg4bzRZaHdoN0RRUmU4S3ozVUppbUg3Wk5DY0VlMTYyelN4bGliY2VuMTZwN19SSmJWQzZQRXlNN0lzenI4bUQ2aFpsckNUbE0?oc=5",
    "src": "Reuters",
    "ts": 1798557606
-  },
-  {
-   "h": "Oil prices steady, though Hormuz tanker attacks revive supply concerns - Reuters",
-   "hr": "Oil prices steady, though Hormuz tanker attacks revive supply concerns - Reuters",
-   "s": 2,
-   "c": "US",
-   "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
-   },
-   "tg": [
-    "Géopolitique"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5",
-   "src": "Reuters",
-   "ts": 1798552477
   },
   {
    "h": "Most Gulf bourses rise despite U.S.-Iran tensions, shipping attacks - Reuters",
@@ -285,24 +303,6 @@
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaHlrcmhyTXVzdHV5cWRiQm5jaFR1NThtdFl2M20tdjBPRFJHbThUN0R3bFFGU2g2allGSjl2MTI0RkpXODhGUmRPNFplTTQzbkdCNzVOZm9wcy1mLVFSV2c1LXlUTVBYWUFSZWhQTDlaeWVDems2NngzbVBZWFZxeHI1VWg4UGlkcjNqVWEyamdMOFFaZkF2QURZOTBGWlBrVU9MTTFsajRSOWtmRjFyTUFFazNlZkM3?oc=5",
    "src": "Reuters",
    "ts": 1798523285
-  },
-  {
-   "h": "Indian shares see muted start as Hormuz attacks lift oil prices - Reuters",
-   "hr": "Indian shares see muted start as Hormuz attacks lift oil prices - Reuters",
-   "s": 2,
-   "c": "IN",
-   "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
-   },
-   "tg": [
-    "Géopolitique"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZFlhZEdTYTNhRTlxc1VoajRrb2JnZk9Uc1F4TmRTZzVoVzlzbVJfWS1PVzNEZmpkcFI5YXVzTUp5dGdOWUZEaEdvZkZ1UHdFZjNxbzRycF9UMVU3X3pFVjY5V21VRmQ2Qzd6RTVkeFE5Zm5nSnRCNl9UWENkRmNqUUs5UlhOcXRha0FBZi05SFpaZ2pSeGRTM01yQVJtOFZyd3l1U09OY3hRcWhPdF9QelV0eW4tOTA?oc=5",
-   "src": "Reuters",
-   "ts": 1798516163
   }
  ],
  "log": [
