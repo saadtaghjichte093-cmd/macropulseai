@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-29T16:49:35.726Z",
+ "updated": "2026-12-29T17:45:26.175Z",
  "quotes": {
   "AAPL": {
-   "px": 343.83,
-   "ch": 0.02,
+   "px": 342,
+   "ch": -0.51,
    "pc": 343.76
   },
   "TSLA": {
-   "px": 385.5,
-   "ch": -0.09,
+   "px": 385.57,
+   "ch": -0.07,
    "pc": 385.83
   },
   "NVDA": {
-   "px": 141.15,
-   "ch": -0.49,
+   "px": 140.33,
+   "ch": -1.07,
    "pc": 141.85
   },
   "TSM": {
-   "px": 344.03,
-   "ch": -1.15,
+   "px": 344.48,
+   "ch": -1.02,
    "pc": 348.03
   }
  },
@@ -51,6 +51,24 @@
  },
  "feed": [
   {
+   "h": "Google says attacker stole code of two Gemini AI models in data breach - Reuters",
+   "hr": "Google says attacker stole code of two Gemini AI models in data breach - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
+   },
+   "tg": [
+    "Géopolitique"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5",
+   "src": "Reuters",
+   "ts": 1798559899
+  },
+  {
    "h": "FAA extends Cuba airspace ban for US airlines after military strikes - Reuters",
    "hr": "FAA extends Cuba airspace ban for US airlines after military strikes - Reuters",
    "s": 2,
@@ -67,6 +85,24 @@
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPd0wtYlZfX2FqM3NyRG96M204YmtJY2pSTzFRZmF1M2t4YXpCVVVzdEJLWlZWUk5QdlRDX0JvZ2VMVEltWDNNZTd2R0tFMXhDUVJpU0wtM3otYmx5djdSYXVRQ0ZObmVJbzNLR2cySmotY2dOQ1dLUkNTdjJxU214bTNBTDh2X1ZsM25faUVjNVNWMnJ6ZVRqOXUtT3JPS21jS1VXUkd1R2dMWFhtTlRFaVMxUWtESXl0Ymc?oc=5",
    "src": "Reuters",
    "ts": 1798557696
+  },
+  {
+   "h": "Is the US attack on Cuba legal? - Reuters",
+   "hr": "Is the US attack on Cuba legal? - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": -2,
+    "semi": -2,
+    "auto": -2,
+    "lux": -2
+   },
+   "tg": [
+    "Géopolitique"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE04czV2eDNlSk9JRURDdGdtSVhFQ1YtQ1Zsd2tDVzRjQm01N3pYM3IyNTV5eTBRUTg4bzRZaHdoN0RRUmU4S3ozVUppbUg3Wk5DY0VlMTYyelN4bGliY2VuMTZwN19SSmJWQzZQRXlNN0lzenI4bUQ2aFpsckNUbE0?oc=5",
+   "src": "Reuters",
+   "ts": 1798557606
   },
   {
    "h": "Oil prices steady, though Hormuz tanker attacks revive supply concerns - Reuters",
@@ -196,24 +232,6 @@
    "ts": 1798542639
   },
   {
-   "h": "Is the US attack on Cuba legal? - Reuters",
-   "hr": "Is the US attack on Cuba legal? - Reuters",
-   "s": 2,
-   "c": "US",
-   "i": {
-    "tech": -2,
-    "semi": -2,
-    "auto": -2,
-    "lux": -2
-   },
-   "tg": [
-    "Géopolitique"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE04czV2eDNlSk9JRURDdGdtSVhFQ1YtQ1Zsd2tDVzRjQm01N3pYM3IyNTV5eTBRUTg4bzRZaHdoN0RRUmU4S3ozVUppbUg3Wk5DY0VlMTYyelN4bGliY2VuMTZwN19SSmJWQzZQRXlNN0lzenI4bUQ2aFpsckNUbE0?oc=5",
-   "src": "Reuters",
-   "ts": 1798540347
-  },
-  {
    "h": "Indonesian mining shares drop after new 60% government levy ruling - Reuters",
    "hr": "Indonesian mining shares drop after new 60% government levy ruling - Reuters",
    "s": 2,
@@ -284,24 +302,6 @@
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOeTJWUXd5b0dmRWFWZm1ISS02ZGtCTHM5SUwzcTNwX0dfbkJfNENCRHdTN1YwNG9SVVFLOWVCcjl3VmxKYU0zOUlpN0pFMWxDeE03RC1CQXdGSGZkT1RpeG9PdXk0S2J4RjNxd0w0TW1vRnJkbEVBeEVGdHhPclM3dUVRMGxseTY1Tzg0dGxVSHpBZ1FjWHRvM25YWFhqSmdZa1k5VzdIVkctYlY1Z3c?oc=5",
    "src": "Reuters",
    "ts": 1798512629
-  },
-  {
-   "h": "Cuba strikes spur Democrats to seek limits on Trump&#39;s war powers - Reuters",
-   "hr": "Cuba strikes spur Democrats to seek limits on Trump's war powers - Reuters",
-   "s": 3,
-   "c": "US",
-   "i": {
-    "tech": -2,
-    "semi": -3,
-    "auto": -2,
-    "lux": -2
-   },
-   "tg": [
-    "Géopolitique"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWVhvZzkyWkJwallFSUVBUFBfeTJsR2R1MUxOcWZweGhEZi1vNFo0c0NUeFNVVWpPeUNjMjZSQTcxSmJOckstRTZlQU1pZWhvaHNEUGhNZDNRTGVIRTlZSU55d2ljVkpkcEx4RTFBRmFMaTFKOVlVZi1pNGdNM25HTS1qbkFGRnhnRFllekpEenktaGtuNE5SenU2REtsVjBsQl8xZ29rUkE0M3hCWWNJ?oc=5",
-   "src": "Reuters",
-   "ts": 1798494061
   }
  ],
  "log": [
