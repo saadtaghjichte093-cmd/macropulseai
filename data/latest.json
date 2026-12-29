@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T12:54:46.566Z",
+ "updated": "2026-12-29T13:59:00.212Z",
  "quotes": {
   "AAPL": {
    "px": 343.76,
@@ -51,6 +51,24 @@
  },
  "feed": [
   {
+   "h": "Dollar pauses after rally as investors take Cuba strike in stride - Reuters",
+   "hr": "Dollar pauses after rally as investors take Cuba strike in stride - Reuters",
+   "s": 1,
+   "c": "US",
+   "i": {
+    "tech": 1,
+    "semi": 1,
+    "auto": 1,
+    "lux": 1
+   },
+   "tg": [
+    "Devises"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLUpxcXQyY1N1MjQ4TURQYm1IUndMR1pUUF8yWHBMNmVvcU9ueXAxV1VnOElfYmtlRW5maUdabndsZUZ4ZGNWMUNtazZ3TS1hbWRzUGtSaW5sc0ZvbnBwMGVvSUJSME1ZNmpaTFZlM2RQMUNfUFhvcHZGX2lyNGZza3FJNlMzZUw4YW5sWFFSUHVKeGVEVTZXbzFZejVkSm1sbjBFYkZlMV9oNHlrZU0xNDBFZjVyQ3Uy?oc=5",
+   "src": "Reuters",
+   "ts": 1798547634
+  },
+  {
    "h": "Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups - Reuters",
    "hr": "Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups - Reuters",
    "s": 3,
@@ -66,7 +84,7 @@
    ],
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeDBIR3BzcDJpdlFiMHN0dHdPUlRXU2VhTE5fWjEtQUtlUjBycjNIRnVGdTBIMUxCQU9KLVU5ZmdmaXJnVDh4TmIzU2pWVENLN3l1Nm8wTjM3RHN5U0V1bExKc2E3dUc3TWFackZRQ0JUMzdOX1c3SGNfMlpSUk1pb3JldUpuUkxvZnE0VGdnNzJYX3J0QXdtX0NJOWF1clNoMmtDa1prZmVnMDJaUWF5LWhQTWRPS2I3WmVnV3I2aDVudjVxbVNtdQ?oc=5",
    "src": "Reuters",
-   "ts": 1798545344
+   "ts": 1798545845
   },
   {
    "h": "Oil prices steady, though Hormuz tanker attacks revive some supply concerns - Reuters",
@@ -105,22 +123,22 @@
    "ts": 1798540347
   },
   {
-   "h": "Dollar pauses after rally as investors take Cuba strike in stride - Reuters",
-   "hr": "Dollar pauses after rally as investors take Cuba strike in stride - Reuters",
-   "s": 1,
+   "h": "Indonesian mining shares drop after new 60% government levy ruling - Reuters",
+   "hr": "Indonesian mining shares drop after new 60% government levy ruling - Reuters",
+   "s": 2,
    "c": "US",
    "i": {
-    "tech": 1,
-    "semi": 1,
-    "auto": 1,
-    "lux": 1
+    "tech": -2,
+    "semi": -2,
+    "auto": -2,
+    "lux": -1
    },
    "tg": [
-    "Devises"
+    "Réglementation"
    ],
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLUpxcXQyY1N1MjQ4TURQYm1IUndMR1pUUF8yWHBMNmVvcU9ueXAxV1VnOElfYmtlRW5maUdabndsZUZ4ZGNWMUNtazZ3TS1hbWRzUGtSaW5sc0ZvbnBwMGVvSUJSME1ZNmpaTFZlM2RQMUNfUFhvcHZGX2lyNGZza3FJNlMzZUw4YW5sWFFSUHVKeGVEVTZXbzFZejVkSm1sbjBFYkZlMV9oNHlrZU0xNDBFZjVyQ3Uy?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaVFZT0EyanRXZ2Npd3Z4bTlNY0ppUzdmc0duYjVDU01pTmFmU0lNR2RUTFZia25DTzlScXFEajF0UVZ2R2JWQ2drRU1kbm5wY3VxaFhBd2gzMjExYWRZTndiT3JqVXRFUWs5amNSYmhyaGM5Z05nWUhLbFVqaGtxYUlxdk9XT1duckZoYndackZYeUJNLV9rcmUxajN0WHJmcjNFTGZ2NGIzY3hOMHlfNGJsSDM?oc=5",
    "src": "Reuters",
-   "ts": 1798537963
+   "ts": 1798538549
   },
   {
    "h": "South Korea December exports seen rising 87.9% as chip boom endures: Reuters poll - Reuters",
@@ -139,24 +157,6 @@
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaHlrcmhyTXVzdHV5cWRiQm5jaFR1NThtdFl2M20tdjBPRFJHbThUN0R3bFFGU2g2allGSjl2MTI0RkpXODhGUmRPNFplTTQzbkdCNzVOZm9wcy1mLVFSV2c1LXlUTVBYWUFSZWhQTDlaeWVDems2NngzbVBZWFZxeHI1VWg4UGlkcjNqVWEyamdMOFFaZkF2QURZOTBGWlBrVU9MTTFsajRSOWtmRjFyTUFFazNlZkM3?oc=5",
    "src": "Reuters",
    "ts": 1798523285
-  },
-  {
-   "h": "Indonesian mining shares drop after new 60% government levy ruling - Reuters",
-   "hr": "Indonesian mining shares drop after new 60% government levy ruling - Reuters",
-   "s": 2,
-   "c": "US",
-   "i": {
-    "tech": -2,
-    "semi": -2,
-    "auto": -2,
-    "lux": -1
-   },
-   "tg": [
-    "Réglementation"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaVFZT0EyanRXZ2Npd3Z4bTlNY0ppUzdmc0duYjVDU01pTmFmU0lNR2RUTFZia25DTzlScXFEajF0UVZ2R2JWQ2drRU1kbm5wY3VxaFhBd2gzMjExYWRZTndiT3JqVXRFUWs5amNSYmhyaGM5Z05nWUhLbFVqaGtxYUlxdk9XT1duckZoYndackZYeUJNLV9rcmUxajN0WHJmcjNFTGZ2NGIzY3hOMHlfNGJsSDM?oc=5",
-   "src": "Reuters",
-   "ts": 1798517444
   },
   {
    "h": "Indian shares see muted start as Hormuz attacks lift oil prices - Reuters",
