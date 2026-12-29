@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-29T17:45:26.175Z",
+ "updated": "2026-12-29T18:51:59.547Z",
  "quotes": {
   "AAPL": {
-   "px": 342,
-   "ch": -0.51,
+   "px": 342.99,
+   "ch": -0.22,
    "pc": 343.76
   },
   "TSLA": {
-   "px": 385.57,
-   "ch": -0.07,
+   "px": 383.94,
+   "ch": -0.49,
    "pc": 385.83
   },
   "NVDA": {
-   "px": 140.33,
-   "ch": -1.07,
+   "px": 139.73,
+   "ch": -1.49,
    "pc": 141.85
   },
   "TSM": {
-   "px": 344.48,
-   "ch": -1.02,
+   "px": 343.37,
+   "ch": -1.34,
    "pc": 348.03
   }
  },
@@ -50,6 +50,24 @@
   }
  },
  "feed": [
+  {
+   "h": "Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups - Reuters",
+   "hr": "Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups - Reuters",
+   "s": 3,
+   "c": "US",
+   "i": {
+    "tech": -2,
+    "semi": -3,
+    "auto": -2,
+    "lux": -2
+   },
+   "tg": [
+    "Géopolitique"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeDBIR3BzcDJpdlFiMHN0dHdPUlRXU2VhTE5fWjEtQUtlUjBycjNIRnVGdTBIMUxCQU9KLVU5ZmdmaXJnVDh4TmIzU2pWVENLN3l1Nm8wTjM3RHN5U0V1bExKc2E3dUc3TWFackZRQ0JUMzdOX1c3SGNfMlpSUk1pb3JldUpuUkxvZnE0VGdnNzJYX3J0QXdtX0NJOWF1clNoMmtDa1prZmVnMDJaUWF5LWhQTWRPS2I3WmVnV3I2aDVudjVxbVNtdQ?oc=5",
+   "src": "Reuters",
+   "ts": 1798562002
+  },
   {
    "h": "Google says attacker stole code of two Gemini AI models in data breach - Reuters",
    "hr": "Google says attacker stole code of two Gemini AI models in data breach - Reuters",
@@ -194,24 +212,6 @@
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaWxFbU9ocTRoTXMtQklSTHAtLTRyRnRuSlRubGJXc2NWVmI5SHo1RmZNVkxJVlcxR00wWGFCM3VkVk42MzN0RWxOY19ObjVsdmNuTE9iTlJGU2lPUGF0UzJiRXVtWEx6VGVIdEtrNElMUFRUTTcybFNidU5xandhLWFvTFQtVXpzU3RqMV9NbGhfQi1ubFVmd0NQYjFKSWY2YnY0MGxPMExXVm5VbzJVUzFSSQ?oc=5",
    "src": "Reuters",
    "ts": 1798547340
-  },
-  {
-   "h": "Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups - Reuters",
-   "hr": "Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups - Reuters",
-   "s": 3,
-   "c": "US",
-   "i": {
-    "tech": -2,
-    "semi": -3,
-    "auto": -2,
-    "lux": -2
-   },
-   "tg": [
-    "Géopolitique"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeDBIR3BzcDJpdlFiMHN0dHdPUlRXU2VhTE5fWjEtQUtlUjBycjNIRnVGdTBIMUxCQU9KLVU5ZmdmaXJnVDh4TmIzU2pWVENLN3l1Nm8wTjM3RHN5U0V1bExKc2E3dUc3TWFackZRQ0JUMzdOX1c3SGNfMlpSUk1pb3JldUpuUkxvZnE0VGdnNzJYX3J0QXdtX0NJOWF1clNoMmtDa1prZmVnMDJaUWF5LWhQTWRPS2I3WmVnV3I2aDVudjVxbVNtdQ?oc=5",
-   "src": "Reuters",
-   "ts": 1798545845
   },
   {
    "h": "Airlines suspend flights to Cuba following US military strikes - Reuters",
