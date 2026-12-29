@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-29T18:51:59.547Z",
+ "updated": "2026-12-29T19:51:30.939Z",
  "quotes": {
   "AAPL": {
-   "px": 342.99,
-   "ch": -0.22,
+   "px": 343.27,
+   "ch": -0.14,
    "pc": 343.76
   },
   "TSLA": {
-   "px": 383.94,
-   "ch": -0.49,
+   "px": 383.46,
+   "ch": -0.61,
    "pc": 385.83
   },
   "NVDA": {
-   "px": 139.73,
-   "ch": -1.49,
+   "px": 139.83,
+   "ch": -1.42,
    "pc": 141.85
   },
   "TSM": {
-   "px": 343.37,
-   "ch": -1.34,
+   "px": 343.08,
+   "ch": -1.42,
    "pc": 348.03
   }
  },
@@ -178,6 +178,25 @@
    "ts": 1798550570
   },
   {
+   "h": "Italy to hold off on military aid to Ukraine until after 2027 elections - Reuters",
+   "hr": "Italy to hold off on military aid to Ukraine until after 2027 elections - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
+   },
+   "tg": [
+    "Géopolitique",
+    "Élections"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdFpsYmhWTVYzV1JTUEQ5aVZpOHlQblFCaktIZG01SEpJamtxVjg4Q2xYak9mR2c0bXJ4cWRKSzI5U2pxQVdFOE5lc2d0c2NLV0ppV25vVHJSamtjXzFJQUgtV290WDNDZVk1M2hDdjFnX2Vob1BMU2RwSHpkSTBsY2J1cGxNZVFCQzNfZ0xZZkREU0NCYzlRRXhUaU1GdkZsN1g5a3JhZw?oc=5",
+   "src": "Reuters",
+   "ts": 1798550554
+  },
+  {
    "h": "Dollar pauses after rally as investors take Cuba strike in stride - Reuters",
    "hr": "Dollar pauses after rally as investors take Cuba strike in stride - Reuters",
    "s": 1,
@@ -284,24 +303,6 @@
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZFlhZEdTYTNhRTlxc1VoajRrb2JnZk9Uc1F4TmRTZzVoVzlzbVJfWS1PVzNEZmpkcFI5YXVzTUp5dGdOWUZEaEdvZkZ1UHdFZjNxbzRycF9UMVU3X3pFVjY5V21VRmQ2Qzd6RTVkeFE5Zm5nSnRCNl9UWENkRmNqUUs5UlhOcXRha0FBZi05SFpaZ2pSeGRTM01yQVJtOFZyd3l1U09OY3hRcWhPdF9QelV0eW4tOTA?oc=5",
    "src": "Reuters",
    "ts": 1798516163
-  },
-  {
-   "h": "Probe of fatal mass stabbing in Florida reveals history of domestic violence - Reuters",
-   "hr": "Probe of fatal mass stabbing in Florida reveals history of domestic violence - Reuters",
-   "s": 2,
-   "c": "US",
-   "i": {
-    "tech": -2,
-    "semi": -2,
-    "auto": -2,
-    "lux": -1
-   },
-   "tg": [
-    "Réglementation"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOeTJWUXd5b0dmRWFWZm1ISS02ZGtCTHM5SUwzcTNwX0dfbkJfNENCRHdTN1YwNG9SVVFLOWVCcjl3VmxKYU0zOUlpN0pFMWxDeE03RC1CQXdGSGZkT1RpeG9PdXk0S2J4RjNxd0w0TW1vRnJkbEVBeEVGdHhPclM3dUVRMGxseTY1Tzg0dGxVSHpBZ1FjWHRvM25YWFhqSmdZa1k5VzdIVkctYlY1Z3c?oc=5",
-   "src": "Reuters",
-   "ts": 1798512629
   }
  ],
  "log": [
