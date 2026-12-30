@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-30T20:44:18.432Z",
+ "updated": "2026-12-30T21:40:52.930Z",
  "quotes": {
   "AAPL": {
-   "px": 339.16,
-   "ch": -1.23,
+   "px": 339.98,
+   "ch": -1,
    "pc": 343.4
   },
   "TSLA": {
-   "px": 386.33,
-   "ch": 0.54,
+   "px": 387.54,
+   "ch": 0.86,
    "pc": 384.24
   },
   "NVDA": {
-   "px": 136.41,
-   "ch": -2.64,
+   "px": 136.67,
+   "ch": -2.46,
    "pc": 140.11
   },
   "TSM": {
-   "px": 341.99,
-   "ch": -0.18,
+   "px": 341.38,
+   "ch": -0.35,
    "pc": 342.59
   }
  },
@@ -121,6 +121,24 @@
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZmc5LS1HejRWeUxTbkF5VXdtMnNUVHJCOFRKbXJseFM3N01JQmVzN2kxTGFKd0lHQUh6U19GcTBsc2F4YmFRWFVMUE9rZHhaUDRNc0lHaHNlUXZMcm11Tmplb1ZhMGxkVE9odDM5NUR4bEFpMERhQ1hHdXM2M0tQaWplc01Xa1hOQ0cwMFVyX1M5TGcyeERMSUdDOWRkNWE1YnNVY1dwS1dLZEZCTURiU2tqNk5ZVGRxRGFldV9kZHdyZ3M?oc=5",
    "src": "Reuters",
    "ts": 1798653703
+  },
+  {
+   "h": "Meta drops appeal against €25 million fine for Italy election data collection - Reuters",
+   "hr": "Meta drops appeal against €25 million fine for Italy election data collection - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": -3,
+    "semi": -3,
+    "auto": -4,
+    "lux": -3
+   },
+   "tg": [
+    "Élections"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSHE5Si0xWjM5SnJpNWpMT2YyX1lHVjZRbFhoVkI1X2JpeHAzVThmYWo2R3lRcnAzNU5nak9NMnhwYmZYZTI3UGNIZXIxT01OcVItYVcyOFp4bmZjREtsb2NpZ3B3MHdlSS1jV0ZpWjdlb1dwaUtyX3ExUW0zd0dfbFRhRDVCamk5ODVXcFE0cTJpSWlQWmhmN2NCY1d1S3JkaDBiWC1wa055dXI2dk5Xb3lhR016Y2NBWVBZ?oc=5",
+   "src": "Reuters",
+   "ts": 1798651374
   },
   {
    "h": "Ukrainian drone attack kills 15 in Russia&#39;s border Kursk region, governor says - Reuters",
@@ -285,24 +303,6 @@
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQnNxSmpVUXJyMmh2MHZlanRpM2VMSWVySlM2WTVwSnhzSjMyUGRtcUU5UUlaUE1vSThkbkQ1QnZaM0psallsWUowc3l4RnR5bGJyckpEMHBxVXM4Z2xtX3NJdS00ZXVvemZCOVZZVm1iRGVHdldyU0hTWnZFZF9SVjhCcnA3aEZkU0FpWmdrWDNrZm1BSVc0MU5HcDc5czJpUUE?oc=5",
    "src": "Reuters",
    "ts": 1798626414
-  },
-  {
-   "h": "Delayed IMF programme could undermine Ugandan shilling stability, central bank says - Reuters",
-   "hr": "Delayed IMF programme could undermine Ugandan shilling stability, central bank says - Reuters",
-   "s": 2,
-   "c": "US",
-   "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
-   },
-   "tg": [
-    "Taux d'intérêt"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYUNfbVphUDg4OEdJaW04QlF0UnBQWjEwdTVpazRfT3A5TnJRcDZUcjFWX3FWTXY5dUVrM3VfQmNDNkpZa3RuQXREM2VoOUU4dUZtNUp5SnRUUld2a1RjOUNiT1RYMmtsTXhvdDhWY1BoNlNuRzFQN1Mxc29CQl9qeTJNczRkMkZfLWl4cTB4c3Iwb2ZxTGpHOUVSV3kwQk9BV3ZBTk9DbnhfRzZmQm9YRTdQNDdOcE5YcHFCRlRDWlZabDA2?oc=5",
-   "src": "Reuters",
-   "ts": 1798624801
   }
  ],
  "log": [
