@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T03:53:37.473Z",
+ "updated": "2026-12-30T04:55:49.632Z",
  "quotes": {
   "AAPL": {
    "px": 343.4,
@@ -50,6 +50,25 @@
   }
  },
  "feed": [
+  {
+   "h": "Over 100 international law experts say US attack on Cuba was &#39;manifestly unlawful&#39; - Reuters",
+   "hr": "Over 100 international law experts say US attack on Cuba was 'manifestly unlawful' - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": -2,
+    "semi": -2,
+    "auto": -2,
+    "lux": -1
+   },
+   "tg": [
+    "Géopolitique",
+    "Réglementation"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMHVNU3hrelRXS1RfWXFBOWF4UWtQaXZKVllYWkxWbkt5aGlnYXRZSVRsSkdXS0ZETHplMUlwaWRiWmlDbnlKZkExSUFHWE00QW54YWY2WngwOHY0U1lHV1FxU194UDdvUDhNUkdFLUtUMEZCd050SktxZG1hMTJybUtxUlUxUFlzVWVvbHJ1M3M1MmoweDd4bVFZUDh2UHdPbmFHbC0zcFo5U214TEU4c1BWUnpSRFUyYWUtWVAzVS1jRTJ5UjRZ?oc=5",
+   "src": "Reuters",
+   "ts": 1798600659
+  },
   {
    "h": "FAA eases Cuba airspace restrictions for US airlines after military strikes - Reuters",
    "hr": "FAA eases Cuba airspace restrictions for US airlines after military strikes - Reuters",
@@ -141,23 +160,22 @@
    "ts": 1798583599
   },
   {
-   "h": "More than 100 law experts say in letter US attack on Cuba was &#39;manifestly unlawful&#39; - Reuters",
-   "hr": "More than 100 law experts say in letter US attack on Cuba was 'manifestly unlawful' - Reuters",
+   "h": "Slovak government office hit by cyberattack, basic services unaffected - Reuters",
+   "hr": "Slovak government office hit by cyberattack, basic services unaffected - Reuters",
    "s": 2,
    "c": "US",
    "i": {
-    "tech": -2,
-    "semi": -2,
-    "auto": -2,
-    "lux": -1
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
    },
    "tg": [
-    "Géopolitique",
-    "Réglementation"
+    "Géopolitique"
    ],
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMHVNU3hrelRXS1RfWXFBOWF4UWtQaXZKVllYWkxWbkt5aGlnYXRZSVRsSkdXS0ZETHplMUlwaWRiWmlDbnlKZkExSUFHWE00QW54YWY2WngwOHY0U1lHV1FxU194UDdvUDhNUkdFLUtUMEZCd050SktxZG1hMTJybUtxUlUxUFlzVWVvbHJ1M3M1MmoweDd4bVFZUDh2UHdPbmFHbC0zcFo5U214TEU4c1BWUnpSRFUyYWUtWVAzVS1jRTJ5UjRZ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQOFhQdGM0ZW9yajhRNG9wbnpkTUZobjB1M01vOFFmT2ZGTUZWUldHMlFpeGJmdHJGOHFLOTc2Sm5acC1WVXBGdE91TVN1TnNNTjdpeGx4bjg0WDRfZGtxamstNUpHTE0xdV9sVUg3OU1TRU1UeU4xMER1NUZUT1lEMVRoQU93MThkMmZoeEkwRmU4MzRFbndobE5jNGtiZmRvd2UtUmxDS3R5YWlkdk0xYTNwY3FSS00?oc=5",
    "src": "Reuters",
-   "ts": 1798582918
+   "ts": 1798573543
   },
   {
    "h": "Strikes &#39;significantly reduced&#39; Russian military use of Crimea, Ukraine&#39;s drone forces chief says - Reuters",
@@ -285,25 +303,6 @@
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOElRUjVVUnhMYUE4MG43dXpBRnNsYkwxelJ2dkVlZXlnM1B6Rk9zOG5SWUhRaG1QVUhsd2hnOEZJYjlxNEEtWXNpWktKRmtZVEc4eXJtSmhoX3V5Y2x6cXA0LXlPU3RQQko3Y05YV2NyNnk1M1ExSUp6NGU0RXZIOHdhTV9VM25ELS05TUc3TTBrV2xiQkhFYzVGUEV4elJlTVN2ZzVuRQ?oc=5",
    "src": "Reuters",
    "ts": 1798550570
-  },
-  {
-   "h": "Italy to hold off on military aid to Ukraine until after 2027 elections - Reuters",
-   "hr": "Italy to hold off on military aid to Ukraine until after 2027 elections - Reuters",
-   "s": 2,
-   "c": "US",
-   "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
-   },
-   "tg": [
-    "Géopolitique",
-    "Élections"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdFpsYmhWTVYzV1JTUEQ5aVZpOHlQblFCaktIZG01SEpJamtxVjg4Q2xYak9mR2c0bXJ4cWRKSzI5U2pxQVdFOE5lc2d0c2NLV0ppV25vVHJSamtjXzFJQUgtV290WDNDZVk1M2hDdjFnX2Vob1BMU2RwSHpkSTBsY2J1cGxNZVFCQzNfZ0xZZkREU0NCYzlRRXhUaU1GdkZsN1g5a3JhZw?oc=5",
-   "src": "Reuters",
-   "ts": 1798550554
   }
  ],
  "log": [
