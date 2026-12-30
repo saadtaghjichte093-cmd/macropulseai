@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-30T18:50:23.927Z",
+ "updated": "2026-12-30T19:51:05.068Z",
  "quotes": {
   "AAPL": {
-   "px": 338.67,
+   "px": 338.65,
    "ch": -1.38,
    "pc": 343.4
   },
   "TSLA": {
-   "px": 383.82,
-   "ch": -0.11,
+   "px": 383.94,
+   "ch": -0.08,
    "pc": 384.24
   },
   "NVDA": {
-   "px": 136.52,
-   "ch": -2.56,
+   "px": 136.03,
+   "ch": -2.91,
    "pc": 140.11
   },
   "TSM": {
-   "px": 341.61,
-   "ch": -0.29,
+   "px": 340.74,
+   "ch": -0.54,
    "pc": 342.59
   }
  },
@@ -51,22 +51,22 @@
  },
  "feed": [
   {
-   "h": "American commercial jets fly over Cuba en route to Jamaica, first since military strikes - Reuters",
-   "hr": "American commercial jets fly over Cuba en route to Jamaica, first since military strikes - Reuters",
+   "h": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+   "hr": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
    "s": 2,
    "c": "US",
    "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
+    "tech": -4,
+    "semi": -4,
+    "auto": -4,
+    "lux": -3
    },
    "tg": [
-    "Géopolitique"
+    "Taux d'intérêt"
    ],
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQV3RLNGd2cmJVYjVVSTVqemxDWjVNSV94Y1lLY296Q1E0OGxWelZVTFdWN3JFdkwwTkhCb3owOFFVR3Q3UkFFTG9pSU1EZlNNWUdHRHVJbjBYajNfTFJjcnc4RFdHUW02SkdUeUVSRVZPbVhIR1d3VlFHNHBiQlJwVTRYU0pKZHVvUEVCUWU1MmoxcFpKcjdkdHV1T1djNTg5UURMMm5LQURNMzZoVUZ5dTRTaXk0N0ZubnJQVkFNazlKRnAxT3ExeU0xWmlSUmtLZEswTURR?oc=5",
-   "src": "Reuters",
-   "ts": 1798647572
+   "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+   "src": "CNBC",
+   "ts": 1798658000
   },
   {
    "h": "Israeli military says it struck weapons shipment in Lebanon intended for Hezbollah - Reuters",
@@ -84,7 +84,61 @@
    ],
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVy1JWWhOeGJIdk82by12RmlrWTd6NXZrS084Z1FsWjJPOVlVSi1MMExRWFdKTkc4M1NzY3hMZmNsbm5NeTNVNnJLVTlIcjJFc1FtVW9BNUs5ekFBTTFuTGZTV2w0VGMwaGUzclZjTFFWbHZWZ0Q0QThMTloxVVVEY3hHdVhKdGdJTzgxT2xkWDViQ3kwbWdvT1JacU0wd3JjSFV3SzlpOEFpVTBYOE1pQXowcklVdzc3M2k2cWJqdm04MU01dENMQw?oc=5",
    "src": "Reuters",
-   "ts": 1798645926
+   "ts": 1798657134
+  },
+  {
+   "h": "Malta&#39;s biggest bank partially resumes services after suspected cyber attack - Reuters",
+   "hr": "Malta's biggest bank partially resumes services after suspected cyber attack - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": -2,
+    "semi": -2,
+    "auto": -2,
+    "lux": -2
+   },
+   "tg": [
+    "Géopolitique"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZmc5LS1HejRWeUxTbkF5VXdtMnNUVHJCOFRKbXJseFM3N01JQmVzN2kxTGFKd0lHQUh6U19GcTBsc2F4YmFRWFVMUE9rZHhaUDRNc0lHaHNlUXZMcm11Tmplb1ZhMGxkVE9odDM5NUR4bEFpMERhQ1hHdXM2M0tQaWplc01Xa1hOQ0cwMFVyX1M5TGcyeERMSUdDOWRkNWE1YnNVY1dwS1dLZEZCTURiU2tqNk5ZVGRxRGFldV9kZHdyZ3M?oc=5",
+   "src": "Reuters",
+   "ts": 1798653703
+  },
+  {
+   "h": "Ukrainian drone attack kills 15 in Russia&#39;s border Kursk region, governor says - Reuters",
+   "hr": "Ukrainian drone attack kills 15 in Russia's border Kursk region, governor says - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": -2,
+    "semi": -2,
+    "auto": -2,
+    "lux": -2
+   },
+   "tg": [
+    "Géopolitique"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNalJaRGM2bTVBSTJDdTZxYWd6TTVBMWkwaDJnVkp3RXhZQ3dZR1FGbU5BRmw1Y19IdGM3c0NKOXhjZFFVNS0wV1JDX1I0NEhqaXVER29CR0JheWt3UVVWUm1KUUduZ1ZZZzRiTElMNEhpZE9Xeld1RDNlNXdxOE94WENpaXk1akhHRjhRX1d0ZUlieThSaThYV09LcF9IRXFRcXcyaGVhUzAwWjNsVkVBXw?oc=5",
+   "src": "Reuters",
+   "ts": 1798651210
+  },
+  {
+   "h": "American commercial jets fly over Cuba en route to Jamaica, first since military strikes - Reuters",
+   "hr": "American commercial jets fly over Cuba en route to Jamaica, first since military strikes - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
+   },
+   "tg": [
+    "Géopolitique"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQV3RLNGd2cmJVYjVVSTVqemxDWjVNSV94Y1lLY296Q1E0OGxWelZVTFdWN3JFdkwwTkhCb3owOFFVR3Q3UkFFTG9pSU1EZlNNWUdHRHVJbjBYajNfTFJjcnc4RFdHUW02SkdUeUVSRVZPbVhIR1d3VlFHNHBiQlJwVTRYU0pKZHVvUEVCUWU1MmoxcFpKcjdkdHV1T1djNTg5UURMMm5LQURNMzZoVUZ5dTRTaXk0N0ZubnJQVkFNazlKRnAxT3ExeU0xWmlSUmtLZEswTURR?oc=5",
+   "src": "Reuters",
+   "ts": 1798647572
   },
   {
    "h": "Gold nears one-month low as dollar firms ahead of Fed minutes - Reuters",
@@ -104,6 +158,24 @@
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkRPS2diRjlvVkpKdlBydDFvbkxaSDEta00xOFJqa2tMVHM0TC1vMFJHX3FsLTJ6RlF5RzZrLVNxNFlERGlRZVY5VWtraWFwSXlzS0RiRjVyenVXU1R0UmhTY1p6WGtTczdrTS1Ga0txQUNsUzNUZXBXUTdSWFhPYnNHM3BOZWRLM216RjJnVUJDbDZfSnZtRER5bllxanhodWllcg?oc=5",
    "src": "Reuters",
    "ts": 1798644484
+  },
+  {
+   "h": "Spain arrests man suspected of AI-powered cyberattack on traffic authority - Reuters",
+   "hr": "Spain arrests man suspected of AI-powered cyberattack on traffic authority - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
+   },
+   "tg": [
+    "Géopolitique"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSUNzMklHNWJyVVlWSDlTbFdhYXpCSUdsOEd2M0dzRzdWQ2Y5WkFLWGNYc3o2VENDQzdKVUI3R3BjYWtYeldFVk14c01OdU9UTWdHV05MRnVvSDV3WW1vLXM2ZTJ1bUk3d0xuUWExZGtLRFRWZE5OSjlLTi1FUkVicUx1ZXBVWkJUaWVLbHZac0w2bkxBR05ZdmkwUVZpNkUxcW5XTkpOVXJTdzRkd1o5M18zVzIxQQ?oc=5",
+   "src": "Reuters",
+   "ts": 1798643630
   },
   {
    "h": "France facing wave of cyberattacks of &quot;unprecedented&quot; intensity, PM Lecornu says - Reuters",
@@ -142,42 +214,6 @@
    "ts": 1798630363
   },
   {
-   "h": "Spain arrests man suspected of AI-powered cyberattack on traffic authority - Reuters",
-   "hr": "Spain arrests man suspected of AI-powered cyberattack on traffic authority - Reuters",
-   "s": 2,
-   "c": "US",
-   "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
-   },
-   "tg": [
-    "Géopolitique"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSUNzMklHNWJyVVlWSDlTbFdhYXpCSUdsOEd2M0dzRzdWQ2Y5WkFLWGNYc3o2VENDQzdKVUI3R3BjYWtYeldFVk14c01OdU9UTWdHV05MRnVvSDV3WW1vLXM2ZTJ1bUk3d0xuUWExZGtLRFRWZE5OSjlLTi1FUkVicUx1ZXBVWkJUaWVLbHZac0w2bkxBR05ZdmkwUVZpNkUxcW5XTkpOVXJTdzRkd1o5M18zVzIxQQ?oc=5",
-   "src": "Reuters",
-   "ts": 1798629829
-  },
-  {
-   "h": "Ten people killed in Ukrainian attack on Russia&#39;s Kursk region, governor says - Reuters",
-   "hr": "Ten people killed in Ukrainian attack on Russia's Kursk region, governor says - Reuters",
-   "s": 2,
-   "c": "US",
-   "i": {
-    "tech": -2,
-    "semi": -2,
-    "auto": -2,
-    "lux": -2
-   },
-   "tg": [
-    "Géopolitique"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNalJaRGM2bTVBSTJDdTZxYWd6TTVBMWkwaDJnVkp3RXhZQ3dZR1FGbU5BRmw1Y19IdGM3c0NKOXhjZFFVNS0wV1JDX1I0NEhqaXVER29CR0JheWt3UVVWUm1KUUduZ1ZZZzRiTElMNEhpZE9Xeld1RDNlNXdxOE94WENpaXk1akhHRjhRX1d0ZUlieThSaThYV09LcF9IRXFRcXcyaGVhUzAwWjNsVkVBXw?oc=5",
-   "src": "Reuters",
-   "ts": 1798629020
-  },
-  {
    "h": "German prosecutors intensify probe into suspected Russia-led arson plot - Reuters",
    "hr": "German prosecutors intensify probe into suspected Russia-led arson plot - Reuters",
    "s": 2,
@@ -194,24 +230,6 @@
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPeHdOMTJnQ204bEt5WTc0XzRGUXRoaV93NjBOckMtMGlwcFcxOTFJWmw1c3lpSjRkejRCamloa3FiRkZ1MzhJbDdwUkZRZWNGZEdTOUZjcldFNkY2WGNWX1dDblYxQTZORE9WVkJJRDFvTDBHSEpZSzJwSW5oRXgtWm9VVlRwblVFSVNFOEM0X2VQZF85cVpDWE5qWFcwaE1KQml1ZjUyYVJ5ejZsckxERGIyaXFEQmxyY05fMlNVSi1DLWxzZVo2WnU4MHBaOW8?oc=5",
    "src": "Reuters",
    "ts": 1798627920
-  },
-  {
-   "h": "Malta&#39;s biggest bank partially resumes services after suspected cyber attack - Reuters",
-   "hr": "Malta's biggest bank partially resumes services after suspected cyber attack - Reuters",
-   "s": 2,
-   "c": "US",
-   "i": {
-    "tech": -2,
-    "semi": -2,
-    "auto": -2,
-    "lux": -2
-   },
-   "tg": [
-    "Géopolitique"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZmc5LS1HejRWeUxTbkF5VXdtMnNUVHJCOFRKbXJseFM3N01JQmVzN2kxTGFKd0lHQUh6U19GcTBsc2F4YmFRWFVMUE9rZHhaUDRNc0lHaHNlUXZMcm11Tmplb1ZhMGxkVE9odDM5NUR4bEFpMERhQ1hHdXM2M0tQaWplc01Xa1hOQ0cwMFVyX1M5TGcyeERMSUdDOWRkNWE1YnNVY1dwS1dLZEZCTURiU2tqNk5ZVGRxRGFldV9kZHdyZ3M?oc=5",
-   "src": "Reuters",
-   "ts": 1798627445
   },
   {
    "h": "EXCLUSIVE: India asks banks to simulate cyberattacks as AI-powered threats mount, sources say - Reuters",
@@ -285,24 +303,6 @@
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYklwaWxHUVphY3k2MWZqMFRQekRVQ2dUSmlKUG40Z3UzT0xERGc5bW44R1hJZ05LQ0dIdEdqSUNUNnBlYkFpaEx6aGhHNDlPVl9ZNW1FZmNCOHF5THM4bnFpcTQ3ejJHejNlTWdRMXhNbWNqUkY5c2lNZ25IczQyX2hXMzRTejRNSExEWEU0bzRSN0NyNzNmbUNPRG41aUp2U1ZWU3dpdXpTNU5XdU5HWQ?oc=5",
    "src": "Reuters",
    "ts": 1798618640
-  },
-  {
-   "h": "China blames Taiwan for betraying its own interests over US chip bill - Reuters",
-   "hr": "China blames Taiwan for betraying its own interests over US chip bill - Reuters",
-   "s": 2,
-   "c": "CN",
-   "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
-   },
-   "tg": [
-    "Réglementation"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR200ZXh0TmVaWmZxbW9nbE5FcXN1bEJyUUhIS2tETW5rY05jYk1WZkNjNjV1aXNyRGhZUmY3Vl9XbHc2T3N2T0Y3TTNENXUtMUNKU1BiZmt3X1hXUzVsbWVfbUN5d2dmeEdqemtib1RlSjF0Y0o0dE92emZVYUp4MEdCQjY5aWk4UGttUi1lTkl3eldrblN4V2VPcldOZE1rMHFNaXJWXzltcklXUzNSekM2TQ?oc=5",
-   "src": "Reuters",
-   "ts": 1798606112
   }
  ],
  "log": [
