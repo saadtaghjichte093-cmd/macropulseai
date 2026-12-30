@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-30T13:59:01.017Z",
+ "updated": "2026-12-30T14:53:42.137Z",
  "quotes": {
   "AAPL": {
-   "px": 343.4,
-   "ch": -0.1,
-   "pc": 343.76
+   "px": 342.89,
+   "ch": -0.15,
+   "pc": 343.4
   },
   "TSLA": {
-   "px": 384.24,
-   "ch": -0.41,
-   "pc": 385.83
+   "px": 386.82,
+   "ch": 0.67,
+   "pc": 384.24
   },
   "NVDA": {
-   "px": 140.11,
-   "ch": -1.23,
-   "pc": 141.85
+   "px": 138.3,
+   "ch": -1.29,
+   "pc": 140.11
   },
   "TSM": {
-   "px": 342.59,
-   "ch": -1.56,
-   "pc": 348.03
+   "px": 346.77,
+   "ch": 1.22,
+   "pc": 342.59
   }
  },
  "macro": {
@@ -50,6 +50,43 @@
   }
  },
  "feed": [
+  {
+   "h": "Morning Kickstart: US dollar mostly higher as markets await the Fed minutes",
+   "hr": "Morning Kickstart: US dollar mostly higher as markets await the Fed minutes",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
+   },
+   "tg": [
+    "Taux d'intérêt",
+    "Devises"
+   ],
+   "url": "https://investinglive.com/news/morning-kickstart-us-dollar-mostly-higher-as-markets-await-the-fed-minutes/",
+   "src": "Forexlive",
+   "ts": 1798636951
+  },
+  {
+   "h": "France facing wave of cyberattacks of &quot;unprecedented&quot; intensity, PM Lecornu says - Reuters",
+   "hr": "France facing wave of cyberattacks of \"unprecedented\" intensity, PM Lecornu says - Reuters",
+   "s": 2,
+   "c": "EU",
+   "i": {
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
+   },
+   "tg": [
+    "Géopolitique"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQb0h6WnBGN21VcUttZGc3QzdWSUVnSlZZR3VaTThBUEt5Y284U2hidzNoblh2cGE1YzdXY09JaHljOGxGLTc5U0tmX3VFUG5FUVJZUG00aVd5dkFRZ2NYR0JfN3BNOUd3VUJENGhEeWpuWnIzcHBHWFpDSHFWTHVidXM4MlhXYVF1X3ZpVVp5cDlscTA3WHVYc09rWlA4STVXNnJaVEx2bzdmRHNTQ3VsZ2hhMGNZd2dXdU5Id2xXRU1vZw?oc=5",
+   "src": "Reuters",
+   "ts": 1798631541
+  },
   {
    "h": "Gold steadies as firm dollar limits upside - Reuters",
    "hr": "Gold steadies as firm dollar limits upside - Reuters",
@@ -85,6 +122,24 @@
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSUNzMklHNWJyVVlWSDlTbFdhYXpCSUdsOEd2M0dzRzdWQ2Y5WkFLWGNYc3o2VENDQzdKVUI3R3BjYWtYeldFVk14c01OdU9UTWdHV05MRnVvSDV3WW1vLXM2ZTJ1bUk3d0xuUWExZGtLRFRWZE5OSjlLTi1FUkVicUx1ZXBVWkJUaWVLbHZac0w2bkxBR05ZdmkwUVZpNkUxcW5XTkpOVXJTdzRkd1o5M18zVzIxQQ?oc=5",
    "src": "Reuters",
    "ts": 1798629829
+  },
+  {
+   "h": "Ten people killed in Ukrainian attack on Russia&#39;s Kursk region, governor says - Reuters",
+   "hr": "Ten people killed in Ukrainian attack on Russia's Kursk region, governor says - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": -2,
+    "semi": -2,
+    "auto": -2,
+    "lux": -2
+   },
+   "tg": [
+    "Géopolitique"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNalJaRGM2bTVBSTJDdTZxYWd6TTVBMWkwaDJnVkp3RXhZQ3dZR1FGbU5BRmw1Y19IdGM3c0NKOXhjZFFVNS0wV1JDX1I0NEhqaXVER29CR0JheWt3UVVWUm1KUUduZ1ZZZzRiTElMNEhpZE9Xeld1RDNlNXdxOE94WENpaXk1akhHRjhRX1d0ZUlieThSaThYV09LcF9IRXFRcXcyaGVhUzAwWjNsVkVBXw?oc=5",
+   "src": "Reuters",
+   "ts": 1798629020
   },
   {
    "h": "German prosecutors intensify probe into suspected Russia-led arson plot - Reuters",
@@ -198,6 +253,24 @@
    "ts": 1798590940
   },
   {
+   "h": "GENIUS Act Broad-Based Principles for Determining Whether a State-Level Regulatory Regime Is Substantially Similar to the Federal Regulatory Framework; Limited Transitional Safe Harbor for Certain Existing State-Approved Issuers",
+   "hr": "GENIUS Act Broad-Based Principles for Determining Whether a State-Level Regulatory Regime Is Substantially Similar to the Federal Regulatory Framework; Limited Transitional Safe Harbor for Certain Existing State-Approved Issuers",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": 2,
+    "semi": 2,
+    "auto": 2,
+    "lux": 1
+   },
+   "tg": [
+    "Réglementation"
+   ],
+   "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26548/genius-act-broad-based-principles-for-determining-whether-a-state-level-regulatory-regime-is",
+   "src": "Federal Register",
+   "ts": 1798588800
+  },
+  {
    "h": "Yemen&#39;s Houthis say they attacked energy facilities across Saudi Arabia - Reuters",
    "hr": "Yemen's Houthis say they attacked energy facilities across Saudi Arabia - Reuters",
    "s": 2,
@@ -232,78 +305,6 @@
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQM0syYWZpV2VyNFJiQ0p6bWRDbzhrQ0tsb2ZxbGJMZXdRWmEzQ0lDTFVqenJoXzhqZnVZck1oaERUVFByLXdCeEJMOUMzTU15dVdORUtoSUlkcDhWT0dzaDAyaEJQbGZyd2poT3NIM2kzeEM1SGpSTTJiaHRLZFlSUTdJc3hoOWVSWDNyY2hlX3YtY243cTV5ckdmcXl5Y1BRdzB3d3k4VGk4UG9TNDZILTNvNkd6MG13LURUYWNGWTlxVjFhSFMtUkR1dw?oc=5",
    "src": "Reuters",
    "ts": 1798587025
-  },
-  {
-   "h": "Musk, Altman among AI bosses to face US Congress as Democrats seek regulation - Reuters",
-   "hr": "Musk, Altman among AI bosses to face US Congress as Democrats seek regulation - Reuters",
-   "s": 2,
-   "c": "US",
-   "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
-   },
-   "tg": [
-    "Réglementation"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTEd1ZGJyaTBFdUxJMlFyZVBPWE9SNDAxWTAtbHlmdXF0X1FXVE5ZT0VDRllQS2FzXzRGMnFzYmpIdENnazlUSzFJdTg4NW1PQW0wRmNxWm5BaDZNa0tlYTNLQ3dUVVpWZ1JPbmpOMFpGQ0laNkVsc3RLbTRmN0FIbjhzY1lUZlZrOW9Dd3BKRWk0a3RUYnVTaDRjYjdNUDMtUzZYVXBkR3Y?oc=5",
-   "src": "Reuters",
-   "ts": 1798584613
-  },
-  {
-   "h": "Cuba arrests dissident hours after US attack, activist group says - Reuters",
-   "hr": "Cuba arrests dissident hours after US attack, activist group says - Reuters",
-   "s": 2,
-   "c": "US",
-   "i": {
-    "tech": -2,
-    "semi": -2,
-    "auto": -2,
-    "lux": -2
-   },
-   "tg": [
-    "Géopolitique"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNVhuRkVvc0tXT0dtY0pPT1ZhX21fbkd4cnp0ZzhnWG1nd0ZNMEpEcXJ3T1NhSFExODlVWHdIYjBvbTdvb010c2NWa0ZpM2VxbzQ0NEF6b1BOWjVsNnVOdjhIWGVYYmFiODN5R2xhdUZ1bnJuTV8xeTNCN0RXYmh0VjhlYWsxdFNjV0ptamotbV91UTdSWmpNRWJ4VDdGV2JpZ0JoYWFmUG5HZVFVMTRvc0FVXy1jdw?oc=5",
-   "src": "Reuters",
-   "ts": 1798583877
-  },
-  {
-   "h": "Slovak government office hit by cyberattack, basic services unaffected - Reuters",
-   "hr": "Slovak government office hit by cyberattack, basic services unaffected - Reuters",
-   "s": 2,
-   "c": "US",
-   "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
-   },
-   "tg": [
-    "Géopolitique"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQOFhQdGM0ZW9yajhRNG9wbnpkTUZobjB1M01vOFFmT2ZGTUZWUldHMlFpeGJmdHJGOHFLOTc2Sm5acC1WVXBGdE91TVN1TnNNTjdpeGx4bjg0WDRfZGtxamstNUpHTE0xdV9sVUg3OU1TRU1UeU4xMER1NUZUT1lEMVRoQU93MThkMmZoeEkwRmU4MzRFbndobE5jNGtiZmRvd2UtUmxDS3R5YWlkdk0xYTNwY3FSS00?oc=5",
-   "src": "Reuters",
-   "ts": 1798573543
-  },
-  {
-   "h": "Strikes &#39;significantly reduced&#39; Russian military use of Crimea, Ukraine&#39;s drone forces chief says - Reuters",
-   "hr": "Strikes 'significantly reduced' Russian military use of Crimea, Ukraine's drone forces chief says - Reuters",
-   "s": 2,
-   "c": "US",
-   "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
-   },
-   "tg": [
-    "Géopolitique"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUVUzakRmSmtOY3I5T0lSU2NBd2VQMm5lY3FwSWJTQ09mdFdUX3hmSkpDZWk4QUtDMEZuMTFhUkktMGhkaS1ramxWdGIzT2VadjlSQTlGQzVHWlpSSUZTYnc5Wmt5ZV83TWN4Rm5wMFVUbG1yRWZ4RENLWHZiVDlMV2NwY2h4bEI4SGN0dWVId2trLTRrSXBkV2VicHF2LTg1cW4xejBPVmFSRHptb1U0ZWJjSF9BbTQ?oc=5",
-   "src": "Reuters",
-   "ts": 1798570746
   }
  ],
  "log": [
