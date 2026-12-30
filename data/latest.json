@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T21:40:52.930Z",
+ "updated": "2026-12-30T22:41:16.992Z",
  "quotes": {
   "AAPL": {
    "px": 339.98,
@@ -50,6 +50,24 @@
   }
  },
  "feed": [
+  {
+   "h": "investingLive Americas FX news wrap 30 Dec: It&#39;s a Wrap: Hawkish Fed minutes add to stock market woes",
+   "hr": "investingLive Americas FX news wrap 30 Dec: It's a Wrap: Hawkish Fed minutes add to stock market woes",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
+   },
+   "tg": [
+    "Taux d'intérêt"
+   ],
+   "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-30-dec-it-s-a-wrap-hawkish-fed-minutes-add-to-stock-market-woes/",
+   "src": "Forexlive",
+   "ts": 1798665707
+  },
   {
    "h": "World shares stay down after Fed minutes, oil drops as US inventories rise - Reuters",
    "hr": "World shares stay down after Fed minutes, oil drops as US inventories rise - Reuters",
@@ -284,25 +302,6 @@
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRHJfTTlVbzFzRXJhN1dWVm1UVGd3enN4MVpFWlE0SUVjTmZCQTFfMDhfWlktUW9wT3R5MjNFTVRldVc5LXVfQnV5NVlZTjljRTE3b1Q1QXo3QkhBTXlNeWZCSkZGSEg4WTY2SWNrX3gwTFVkQ3I1aHBobWxsNmdpXzhFa2ZkcksydmkycHJ1RENWbkhkRldnS0JySHotT3JNcTFIbExPT09pVnktSktGZ0NSWG84Vmd3ZmJBa3FtNC0?oc=5",
    "src": "Reuters",
    "ts": 1798626803
-  },
-  {
-   "h": "Dollar climbs, hovers near 22-month high ahead of Fed minutes; yen firms - Reuters",
-   "hr": "Dollar climbs, hovers near 22-month high ahead of Fed minutes; yen firms - Reuters",
-   "s": 2,
-   "c": "US",
-   "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
-   },
-   "tg": [
-    "Taux d'intérêt",
-    "Devises"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQnNxSmpVUXJyMmh2MHZlanRpM2VMSWVySlM2WTVwSnhzSjMyUGRtcUU5UUlaUE1vSThkbkQ1QnZaM0psallsWUowc3l4RnR5bGJyckpEMHBxVXM4Z2xtX3NJdS00ZXVvemZCOVZZVm1iRGVHdldyU0hTWnZFZF9SVjhCcnA3aEZkU0FpWmdrWDNrZm1BSVc0MU5HcDc5czJpUUE?oc=5",
-   "src": "Reuters",
-   "ts": 1798626414
   }
  ],
  "log": [
