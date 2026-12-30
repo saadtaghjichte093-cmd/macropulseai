@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-30T16:47:46.854Z",
+ "updated": "2026-12-30T17:43:54.959Z",
  "quotes": {
   "AAPL": {
-   "px": 340.13,
-   "ch": -0.95,
+   "px": 339.93,
+   "ch": -1.01,
    "pc": 343.4
   },
   "TSLA": {
-   "px": 384.32,
-   "ch": 0.02,
+   "px": 384.24,
+   "ch": 0,
    "pc": 384.24
   },
   "NVDA": {
-   "px": 136.84,
-   "ch": -2.33,
+   "px": 137.01,
+   "ch": -2.21,
    "pc": 140.11
   },
   "TSM": {
-   "px": 342.02,
-   "ch": -0.17,
+   "px": 341.83,
+   "ch": -0.22,
    "pc": 342.59
   }
  },
@@ -50,6 +50,24 @@
   }
  },
  "feed": [
+  {
+   "h": "Israeli military says it struck weapons shipment in Lebanon intended for Hezbollah - Reuters",
+   "hr": "Israeli military says it struck weapons shipment in Lebanon intended for Hezbollah - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
+   },
+   "tg": [
+    "Géopolitique"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVy1JWWhOeGJIdk82by12RmlrWTd6NXZrS084Z1FsWjJPOVlVSi1MMExRWFdKTkc4M1NzY3hMZmNsbm5NeTNVNnJLVTlIcjJFc1FtVW9BNUs5ekFBTTFuTGZTV2w0VGMwaGUzclZjTFFWbHZWZ0Q0QThMTloxVVVEY3hHdVhKdGdJTzgxT2xkWDViQ3kwbWdvT1JacU0wd3JjSFV3SzlpOEFpVTBYOE1pQXowcklVdzc3M2k2cWJqdm04MU01dENMQw?oc=5",
+   "src": "Reuters",
+   "ts": 1798645926
+  },
   {
    "h": "Gold nears one-month low as dollar firms ahead of Fed minutes - Reuters",
    "hr": "Gold nears one-month low as dollar firms ahead of Fed minutes - Reuters",
@@ -196,25 +214,6 @@
    "ts": 1798626803
   },
   {
-   "h": "World stocks, dollar steady ahead of Fed minutes - Reuters",
-   "hr": "World stocks, dollar steady ahead of Fed minutes - Reuters",
-   "s": 2,
-   "c": "US",
-   "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
-   },
-   "tg": [
-    "Taux d'intérêt",
-    "Devises"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5",
-   "src": "Reuters",
-   "ts": 1798626489
-  },
-  {
    "h": "Dollar climbs, hovers near 22-month high ahead of Fed minutes; yen firms - Reuters",
    "hr": "Dollar climbs, hovers near 22-month high ahead of Fed minutes; yen firms - Reuters",
    "s": 2,
@@ -270,24 +269,6 @@
    "ts": 1798618640
   },
   {
-   "h": "Trump pressured to justify Cuba attack as US vows to drive out communism - Reuters",
-   "hr": "Trump pressured to justify Cuba attack as US vows to drive out communism - Reuters",
-   "s": 2,
-   "c": "US",
-   "i": {
-    "tech": -2,
-    "semi": -2,
-    "auto": -2,
-    "lux": -2
-   },
-   "tg": [
-    "Géopolitique"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZHBqYWV3SklKbU53TC10N1R2RU5pYldDVTRHUHpiVl9MSllwRWRSa0Roa190WVA5ZTROQUYySHE0TmxoemVadVhsQ19kWnFteDhmclNtX05mQ3h1a0Z6NUo5N3Y5ZkhJM1VubDZOMWpLR2dXSFowU0paQ3JSMDVFVzNjYmlybVEyX1JiUDRRcVhzOGppRWdzVnV0Sm9Pb1k2M0JKV0h1TlhsLXhrSEtsNHNYek56cEk0NnBoRGF1Zw?oc=5",
-   "src": "Reuters",
-   "ts": 1798610758
-  },
-  {
    "h": "Over 100 international law experts say US attack on Cuba was &#39;manifestly unlawful&#39; - Reuters",
    "hr": "Over 100 international law experts say US attack on Cuba was 'manifestly unlawful' - Reuters",
    "s": 2,
@@ -305,6 +286,24 @@
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMHVNU3hrelRXS1RfWXFBOWF4UWtQaXZKVllYWkxWbkt5aGlnYXRZSVRsSkdXS0ZETHplMUlwaWRiWmlDbnlKZkExSUFHWE00QW54YWY2WngwOHY0U1lHV1FxU194UDdvUDhNUkdFLUtUMEZCd050SktxZG1hMTJybUtxUlUxUFlzVWVvbHJ1M3M1MmoweDd4bVFZUDh2UHdPbmFHbC0zcFo5U214TEU4c1BWUnpSRFUyYWUtWVAzVS1jRTJ5UjRZ?oc=5",
    "src": "Reuters",
    "ts": 1798600659
+  },
+  {
+   "h": "FAA eases Cuba airspace restrictions for US airlines after military strikes - Reuters",
+   "hr": "FAA eases Cuba airspace restrictions for US airlines after military strikes - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": 2,
+    "semi": 2,
+    "auto": 2,
+    "lux": 2
+   },
+   "tg": [
+    "Géopolitique"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPd0wtYlZfX2FqM3NyRG96M204YmtJY2pSTzFRZmF1M2t4YXpCVVVzdEJLWlZWUk5QdlRDX0JvZ2VMVEltWDNNZTd2R0tFMXhDUVJpU0wtM3otYmx5djdSYXVRQ0ZObmVJbzNLR2cySmotY2dOQ1dLUkNTdjJxU214bTNBTDh2X1ZsM25faUVjNVNWMnJ6ZVRqOXUtT3JPS21jS1VXUkd1R2dMWFhtTlRFaVMxUWtESXl0Ymc?oc=5",
+   "src": "Reuters",
+   "ts": 1798590940
   }
  ],
  "log": [
@@ -320,7 +319,7 @@
   "OK   EU inflation (IPCH)",
   "OK   EU PIB (sur un an)",
   "OK   actualités general",
-  "ERR  actualités forex : 504 https://finnhub.io/api/v1/news",
+  "OK   actualités forex",
   "OK   Federal Register : export controls",
   "OK   Federal Register : tariff",
   "OK   Federal Register : sanctions",
