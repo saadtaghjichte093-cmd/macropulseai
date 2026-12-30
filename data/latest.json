@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T02:51:46.548Z",
+ "updated": "2026-12-30T03:53:37.473Z",
  "quotes": {
   "AAPL": {
    "px": 343.4,
@@ -123,6 +123,24 @@
    "ts": 1798583877
   },
   {
+   "h": "Oil prices dip despite Gulf tanker attacks - Reuters",
+   "hr": "Oil prices dip despite Gulf tanker attacks - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
+   },
+   "tg": [
+    "Géopolitique"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5",
+   "src": "Reuters",
+   "ts": 1798583599
+  },
+  {
    "h": "More than 100 law experts say in letter US attack on Cuba was &#39;manifestly unlawful&#39; - Reuters",
    "hr": "More than 100 law experts say in letter US attack on Cuba was 'manifestly unlawful' - Reuters",
    "s": 2,
@@ -178,22 +196,22 @@
    "ts": 1798570666
   },
   {
-   "h": "Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups - Reuters",
-   "hr": "Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups - Reuters",
-   "s": 3,
+   "h": "Airlines suspend flights to Cuba following US military strikes - Reuters",
+   "hr": "Airlines suspend flights to Cuba following US military strikes - Reuters",
+   "s": 2,
    "c": "US",
    "i": {
-    "tech": -2,
-    "semi": -3,
-    "auto": -2,
-    "lux": -2
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
    },
    "tg": [
     "Géopolitique"
    ],
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeDBIR3BzcDJpdlFiMHN0dHdPUlRXU2VhTE5fWjEtQUtlUjBycjNIRnVGdTBIMUxCQU9KLVU5ZmdmaXJnVDh4TmIzU2pWVENLN3l1Nm8wTjM3RHN5U0V1bExKc2E3dUc3TWFackZRQ0JUMzdOX1c3SGNfMlpSUk1pb3JldUpuUkxvZnE0VGdnNzJYX3J0QXdtX0NJOWF1clNoMmtDa1prZmVnMDJaUWF5LWhQTWRPS2I3WmVnV3I2aDVudjVxbVNtdQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNlJyMzdRZERIOExSak1XOExyT0dvQUwwUDloSGw2SVphUVpITmRHMXF3Tm15VUZBY0F2aXg5QWw2R2UySm1zb1Q4Wmx5Z1REaHdwcVdNTlp3VG5OdjA5Z1NFdU5aaDROcFphLVZNSnpXWjYtZ2hzcnJYS0RTSk9LeTdWNGxwMkR1N09aeGRGS3ZVd3JKR2l0UzFOT0tuQUk3ZjltY2MwanpfTGZ4eTZr?oc=5",
    "src": "Reuters",
-   "ts": 1798562002
+   "ts": 1798568893
   },
   {
    "h": "Google says attacker stole code of two Gemini AI models in data breach - Reuters",
@@ -286,24 +304,6 @@
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdFpsYmhWTVYzV1JTUEQ5aVZpOHlQblFCaktIZG01SEpJamtxVjg4Q2xYak9mR2c0bXJ4cWRKSzI5U2pxQVdFOE5lc2d0c2NLV0ppV25vVHJSamtjXzFJQUgtV290WDNDZVk1M2hDdjFnX2Vob1BMU2RwSHpkSTBsY2J1cGxNZVFCQzNfZ0xZZkREU0NCYzlRRXhUaU1GdkZsN1g5a3JhZw?oc=5",
    "src": "Reuters",
    "ts": 1798550554
-  },
-  {
-   "h": "Dollar pauses after rally as investors take Cuba strike in stride - Reuters",
-   "hr": "Dollar pauses after rally as investors take Cuba strike in stride - Reuters",
-   "s": 1,
-   "c": "US",
-   "i": {
-    "tech": 1,
-    "semi": 1,
-    "auto": 1,
-    "lux": 1
-   },
-   "tg": [
-    "Devises"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLUpxcXQyY1N1MjQ4TURQYm1IUndMR1pUUF8yWHBMNmVvcU9ueXAxV1VnOElfYmtlRW5maUdabndsZUZ4ZGNWMUNtazZ3TS1hbWRzUGtSaW5sc0ZvbnBwMGVvSUJSME1ZNmpaTFZlM2RQMUNfUFhvcHZGX2lyNGZza3FJNlMzZUw4YW5sWFFSUHVKeGVEVTZXbzFZejVkSm1sbjBFYkZlMV9oNHlrZU0xNDBFZjVyQ3Uy?oc=5",
-   "src": "Reuters",
-   "ts": 1798547634
   }
  ],
  "log": [
