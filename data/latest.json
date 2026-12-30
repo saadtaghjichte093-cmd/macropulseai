@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T23:37:08.383Z",
+ "updated": "2026-12-30T00:57:01.233Z",
  "quotes": {
   "AAPL": {
    "px": 343.4,
@@ -51,6 +51,24 @@
  },
  "feed": [
   {
+   "h": "Cuba arrests dissident hours after US attack, activist group says - Reuters",
+   "hr": "Cuba arrests dissident hours after US attack, activist group says - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": -2,
+    "semi": -2,
+    "auto": -2,
+    "lux": -2
+   },
+   "tg": [
+    "Géopolitique"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNVhuRkVvc0tXT0dtY0pPT1ZhX21fbkd4cnp0ZzhnWG1nd0ZNMEpEcXJ3T1NhSFExODlVWHdIYjBvbTdvb010c2NWa0ZpM2VxbzQ0NEF6b1BOWjVsNnVOdjhIWGVYYmFiODN5R2xhdUZ1bnJuTV8xeTNCN0RXYmh0VjhlYWsxdFNjV0ptamotbV91UTdSWmpNRWJ4VDdGV2JpZ0JoYWFmUG5HZVFVMTRvc0FVXy1jdw?oc=5",
+   "src": "Reuters",
+   "ts": 1798583877
+  },
+  {
    "h": "Oil prices dip despite Gulf tanker attacks - Reuters",
    "hr": "Oil prices dip despite Gulf tanker attacks - Reuters",
    "s": 2,
@@ -67,6 +85,25 @@
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5",
    "src": "Reuters",
    "ts": 1798583599
+  },
+  {
+   "h": "More than 100 law experts say in letter US attack on Cuba was &#39;manifestly unlawful&#39; - Reuters",
+   "hr": "More than 100 law experts say in letter US attack on Cuba was 'manifestly unlawful' - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": -2,
+    "semi": -2,
+    "auto": -2,
+    "lux": -1
+   },
+   "tg": [
+    "Géopolitique",
+    "Réglementation"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMHVNU3hrelRXS1RfWXFBOWF4UWtQaXZKVllYWkxWbkt5aGlnYXRZSVRsSkdXS0ZETHplMUlwaWRiWmlDbnlKZkExSUFHWE00QW54YWY2WngwOHY0U1lHV1FxU194UDdvUDhNUkdFLUtUMEZCd050SktxZG1hMTJybUtxUlUxUFlzVWVvbHJ1M3M1MmoweDd4bVFZUDh2UHdPbmFHbC0zcFo5U214TEU4c1BWUnpSRFUyYWUtWVAzVS1jRTJ5UjRZ?oc=5",
+   "src": "Reuters",
+   "ts": 1798582918
   },
   {
    "h": "Musk, Altman among AI bosses to face US Congress as Democrats seek regulation - Reuters",
@@ -177,24 +214,6 @@
    "ts": 1798557696
   },
   {
-   "h": "Is the US attack on Cuba legal? - Reuters",
-   "hr": "Is the US attack on Cuba legal? - Reuters",
-   "s": 2,
-   "c": "US",
-   "i": {
-    "tech": -2,
-    "semi": -2,
-    "auto": -2,
-    "lux": -2
-   },
-   "tg": [
-    "Géopolitique"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE04czV2eDNlSk9JRURDdGdtSVhFQ1YtQ1Zsd2tDVzRjQm01N3pYM3IyNTV5eTBRUTg4bzRZaHdoN0RRUmU4S3ozVUppbUg3Wk5DY0VlMTYyelN4bGliY2VuMTZwN19SSmJWQzZQRXlNN0lzenI4bUQ2aFpsckNUbE0?oc=5",
-   "src": "Reuters",
-   "ts": 1798557606
-  },
-  {
    "h": "Most Gulf bourses rise despite U.S.-Iran tensions, shipping attacks - Reuters",
    "hr": "Most Gulf bourses rise despite U.S.-Iran tensions, shipping attacks - Reuters",
    "s": 2,
@@ -285,24 +304,6 @@
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLUpxcXQyY1N1MjQ4TURQYm1IUndMR1pUUF8yWHBMNmVvcU9ueXAxV1VnOElfYmtlRW5maUdabndsZUZ4ZGNWMUNtazZ3TS1hbWRzUGtSaW5sc0ZvbnBwMGVvSUJSME1ZNmpaTFZlM2RQMUNfUFhvcHZGX2lyNGZza3FJNlMzZUw4YW5sWFFSUHVKeGVEVTZXbzFZejVkSm1sbjBFYkZlMV9oNHlrZU0xNDBFZjVyQ3Uy?oc=5",
    "src": "Reuters",
    "ts": 1798547634
-  },
-  {
-   "h": "Serbia&#39;s incoming PM open to Russian help in blast probe, he tells Times of London - Reuters",
-   "hr": "Serbia's incoming PM open to Russian help in blast probe, he tells Times of London - Reuters",
-   "s": 2,
-   "c": "US",
-   "i": {
-    "tech": -2,
-    "semi": -2,
-    "auto": -2,
-    "lux": -1
-   },
-   "tg": [
-    "Réglementation"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaWxFbU9ocTRoTXMtQklSTHAtLTRyRnRuSlRubGJXc2NWVmI5SHo1RmZNVkxJVlcxR00wWGFCM3VkVk42MzN0RWxOY19ObjVsdmNuTE9iTlJGU2lPUGF0UzJiRXVtWEx6VGVIdEtrNElMUFRUTTcybFNidU5xandhLWFvTFQtVXpzU3RqMV9NbGhfQi1ubFVmd0NQYjFKSWY2YnY0MGxPMExXVm5VbzJVUzFSSQ?oc=5",
-   "src": "Reuters",
-   "ts": 1798547340
   }
  ],
  "log": [
