@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-31T14:52:42.491Z",
+ "updated": "2026-12-31T15:47:41.071Z",
  "quotes": {
   "AAPL": {
-   "px": 337.76,
-   "ch": -0.65,
+   "px": 337.68,
+   "ch": -0.68,
    "pc": 339.98
   },
   "TSLA": {
-   "px": 386.82,
-   "ch": -0.19,
+   "px": 385.62,
+   "ch": -0.5,
    "pc": 387.54
   },
   "NVDA": {
-   "px": 135.62,
-   "ch": -0.77,
+   "px": 135.07,
+   "ch": -1.17,
    "pc": 136.67
   },
   "TSM": {
-   "px": 339.73,
-   "ch": -0.48,
+   "px": 339.41,
+   "ch": -0.58,
    "pc": 341.38
   }
  },
@@ -51,6 +51,24 @@
  },
  "feed": [
   {
+   "h": "Wall St headed for weakest year since 2022 as AI jitters, rate hikes dent appetite - Reuters",
+   "hr": "Wall St headed for weakest year since 2022 as AI jitters, rate hikes dent appetite - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": -4,
+    "semi": -4,
+    "auto": -4,
+    "lux": -3
+   },
+   "tg": [
+    "Taux d'intérêt"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5",
+   "src": "Reuters",
+   "ts": 1798729324
+  },
+  {
    "h": "Iran warns it is ready for return to war as Trump said to mull resuming strikes - Reuters",
    "hr": "Iran warns it is ready for return to war as Trump said to mull resuming strikes - Reuters",
    "s": 3,
@@ -66,7 +84,25 @@
    ],
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
    "src": "Reuters",
-   "ts": 1798722197
+   "ts": 1798728876
+  },
+  {
+   "h": "Oil and copper jump as Trump imposes tariffs and Iran speculation grows - Reuters",
+   "hr": "Oil and copper jump as Trump imposes tariffs and Iran speculation grows - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
+   },
+   "tg": [
+    "Guerre commerciale"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWlWNlRCQmtCM2ZVcUh1UXFremZKQUFPVk5DUHBBOTVWVnp6QkR3TEpsdmFmc1JNR3N1UEZWV0hPcnRYQlhKVTYyTUI1ZXNFVEVETXdrZnhXcEpONWJtUVJrSnlnZ3FsaVB1eVR4YVJrUmNPSEhVU3BValJTOVB4ZlQ4bw?oc=5",
+   "src": "Reuters",
+   "ts": 1798726525
   },
   {
    "h": "New York increases Times Square New Year&#39;s Eve security amid overseas conflicts - Reuters",
@@ -105,40 +141,22 @@
    "ts": 1798720996
   },
   {
-   "h": "Oil and copper jump as Trump imposes new tariffs and speculation grows over Iran - Reuters",
-   "hr": "Oil and copper jump as Trump imposes new tariffs and speculation grows over Iran - Reuters",
+   "h": "PODCAST: Luxury gaffes, copper tariffs, Epstein and Dune III - Reuters",
+   "hr": "PODCAST: Luxury gaffes, copper tariffs, Epstein and Dune III - Reuters",
    "s": 2,
    "c": "US",
    "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
+    "tech": -2,
+    "semi": -3,
+    "auto": -2,
+    "lux": -1
    },
    "tg": [
     "Guerre commerciale"
    ],
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWlWNlRCQmtCM2ZVcUh1UXFremZKQUFPVk5DUHBBOTVWVnp6QkR3TEpsdmFmc1JNR3N1UEZWV0hPcnRYQlhKVTYyTUI1ZXNFVEVETXdrZnhXcEpONWJtUVJrSnlnZ3FsaVB1eVR4YVJrUmNPSEhVU3BValJTOVB4ZlQ4bw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYVlLLTgtYlpCMDhHdUUwUmJuTElDcnM2NXhaTlpfbnlmQU01NnZFMWd5b3J6YV9FSm14UzlwMnJWNTJKMUFaRVJwcW1VZ0tFcjd1M3dQRFlqSGh1cXZvdHVHbThkV083UUNrTVQyekNqQ2tzR0lYdUxqd0xrMTZXaEtSMTNXc01DZ3ZIbFV5aVJ5RFpV?oc=5",
    "src": "Reuters",
-   "ts": 1798719391
-  },
-  {
-   "h": "Yemen&#39;s Houthis threaten Riyadh commercial tower as Saudi Arabia intercepts missile - Reuters",
-   "hr": "Yemen's Houthis threaten Riyadh commercial tower as Saudi Arabia intercepts missile - Reuters",
-   "s": 2,
-   "c": "US",
-   "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
-   },
-   "tg": [
-    "Géopolitique"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQelY3ekpEWW5ONGNwVEZyalMzcEJRVVJveXhOSXJKZV96VC1aTm82a3cydGdSZ0NJV182SEt0LURKR0haRm9GVzJNeTNqUVV3TkZoYmNiNlNuZm84U01kWFpvdHptUnFSek9qNEd0VTdvaHhBMHRaLUVTeGZJLW5PeWdZRk5GLTZESFAxeDNPemxHTGFlSjhmMVRyTFZRWElPNFQtTVRCUi1LMjhZZHFhd1VMTUZTcnpwcXUxazBZTWFjWVE?oc=5",
-   "src": "Reuters",
-   "ts": 1798716247
+   "ts": 1798720664
   },
   {
    "h": "Copper miners rise as Trump announces tariffs on refined copper imports - Reuters",
@@ -283,24 +301,6 @@
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNDZ4SUZuNVJpdktKR3BHbEFOc3Y4dWFMeGJ4cFFKWVp3dWpVbGdGdlEyenpKSkZleTFMcDBCdWY3REtqNXByMjg4MF9CalAxejYxZUVaV1d2cXQzaVFSeDBFYzJZMy1rc2hhZmNtWDR3bFRkVDduMm11Tmx5TUR1UUpxTGw0SVFfbGJOMnoxb1o1X0FCUGUyZV9KMU8wTWVUbzY3Nm9yRkFveFo1NG5VOEV1LVRvd0VKR2c?oc=5",
    "src": "Reuters",
    "ts": 1798687104
-  },
-  {
-   "h": "Houthis say they attacked four Saudi sites after tanker struck at Aramco refinery - Reuters",
-   "hr": "Houthis say they attacked four Saudi sites after tanker struck at Aramco refinery - Reuters",
-   "s": 2,
-   "c": "US",
-   "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
-   },
-   "tg": [
-    "Géopolitique"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOVF1VjB6Skp6NGtCUVhWZ0NkQ3NqZmxVYkNpYUVXb1dGNGUxM1MwcnllcXc1cHRFSkpIbkcyWGtpMkRjc2x2NDh0bEE3NVFYQ1BhYmZ1cVl1LU00cjFjQ1hqS1FRbUxZZTc5NTdvQTlxalRYOEpBdlVLZHdMXzVTUmtCQ2hoaXQtMVlQVGo4Y1lpdEpMR08yeWNfYkNZVnBsa1pWTXpkVHNhWHFzYVQwYmhWZ2JoTFBNcFUyZjln?oc=5",
-   "src": "Reuters",
-   "ts": 1798675519
   }
  ],
  "log": [
