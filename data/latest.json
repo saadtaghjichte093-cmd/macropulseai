@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T00:55:41.005Z",
+ "updated": "2026-12-31T01:58:17.997Z",
  "quotes": {
   "AAPL": {
    "px": 339.98,
@@ -50,6 +50,24 @@
   }
  },
  "feed": [
+  {
+   "h": "Houthis say they attacked four Saudi sites after tanker struck at Aramco refinery - Reuters",
+   "hr": "Houthis say they attacked four Saudi sites after tanker struck at Aramco refinery - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
+   },
+   "tg": [
+    "Géopolitique"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOVF1VjB6Skp6NGtCUVhWZ0NkQ3NqZmxVYkNpYUVXb1dGNGUxM1MwcnllcXc1cHRFSkpIbkcyWGtpMkRjc2x2NDh0bEE3NVFYQ1BhYmZ1cVl1LU00cjFjQ1hqS1FRbUxZZTc5NTdvQTlxalRYOEpBdlVLZHdMXzVTUmtCQ2hoaXQtMVlQVGo4Y1lpdEpMR08yeWNfYkNZVnBsa1pWTXpkVHNhWHFzYVQwYmhWZ2JoTFBNcFUyZjln?oc=5",
+   "src": "Reuters",
+   "ts": 1798675519
+  },
   {
    "h": "Ukrainian drone attack kills 18 in Russia&#39;s border Kursk region, governor says - Reuters",
    "hr": "Ukrainian drone attack kills 18 in Russia's border Kursk region, governor says - Reuters",
@@ -105,24 +123,6 @@
    "ts": 1798668296
   },
   {
-   "h": "Houthis say they attacked four Saudi sites after tanker struck at Aramco refinery - Reuters",
-   "hr": "Houthis say they attacked four Saudi sites after tanker struck at Aramco refinery - Reuters",
-   "s": 2,
-   "c": "US",
-   "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
-   },
-   "tg": [
-    "Géopolitique"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOVF1VjB6Skp6NGtCUVhWZ0NkQ3NqZmxVYkNpYUVXb1dGNGUxM1MwcnllcXc1cHRFSkpIbkcyWGtpMkRjc2x2NDh0bEE3NVFYQ1BhYmZ1cVl1LU00cjFjQ1hqS1FRbUxZZTc5NTdvQTlxalRYOEpBdlVLZHdMXzVTUmtCQ2hoaXQtMVlQVGo4Y1lpdEpMR08yeWNfYkNZVnBsa1pWTXpkVHNhWHFzYVQwYmhWZ2JoTFBNcFUyZjln?oc=5",
-   "src": "Reuters",
-   "ts": 1798667735
-  },
-  {
    "h": "investingLive Americas FX news wrap 30 Dec: It&#39;s a Wrap: Hawkish Fed minutes add to stock market woes",
    "hr": "investingLive Americas FX news wrap 30 Dec: It's a Wrap: Hawkish Fed minutes add to stock market woes",
    "s": 2,
@@ -158,6 +158,25 @@
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkRPS2diRjlvVkpKdlBydDFvbkxaSDEta00xOFJqa2tMVHM0TC1vMFJHX3FsLTJ6RlF5RzZrLVNxNFlERGlRZVY5VWtraWFwSXlzS0RiRjVyenVXU1R0UmhTY1p6WGtTczdrTS1Ga0txQUNsUzNUZXBXUTdSWFhPYnNHM3BOZWRLM216RjJnVUJDbDZfSnZtRER5bllxanhodWllcg?oc=5",
    "src": "Reuters",
    "ts": 1798661026
+  },
+  {
+   "h": "Dollar holds gains after Fed meeting minutes - Reuters",
+   "hr": "Dollar holds gains after Fed meeting minutes - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": 2,
+    "semi": 2,
+    "auto": 2,
+    "lux": 2
+   },
+   "tg": [
+    "Taux d'intérêt",
+    "Devises"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQnNxSmpVUXJyMmh2MHZlanRpM2VMSWVySlM2WTVwSnhzSjMyUGRtcUU5UUlaUE1vSThkbkQ1QnZaM0psallsWUowc3l4RnR5bGJyckpEMHBxVXM4Z2xtX3NJdS00ZXVvemZCOVZZVm1iRGVHdldyU0hTWnZFZF9SVjhCcnA3aEZkU0FpWmdrWDNrZm1BSVc0MU5HcDc5czJpUUE?oc=5",
+   "src": "Reuters",
+   "ts": 1798660944
   },
   {
    "h": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
@@ -284,24 +303,6 @@
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaXBnV0p0UkFRUEJSeURsZm0yYlFQeXRJbHdkWmVPWnYxbWw3dU0zOXZyUEhwZXg4aTA1Q2NrWjdwcW5iRERKRGlubjVzNkhVTkdXajRRQ1ZQYnlSQTFFQ21Kazk3T0ZZYkZmUC1nd2dndDdGVWc0bVVBNjJpOFJqQnVsQm1XYUljMXhuYkkxNzFPajdzSjdvd3NLRGRHUEZ4U0ZfcEE1STNRWTV0M2tv?oc=5",
    "src": "Reuters",
    "ts": 1798642677
-  },
-  {
-   "h": "France facing wave of cyberattacks of &quot;unprecedented&quot; intensity, PM Lecornu says - Reuters",
-   "hr": "France facing wave of cyberattacks of \"unprecedented\" intensity, PM Lecornu says - Reuters",
-   "s": 2,
-   "c": "EU",
-   "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
-   },
-   "tg": [
-    "Géopolitique"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQb0h6WnBGN21VcUttZGc3QzdWSUVnSlZZR3VaTThBUEt5Y284U2hidzNoblh2cGE1YzdXY09JaHljOGxGLTc5U0tmX3VFUG5FUVJZUG00aVd5dkFRZ2NYR0JfN3BNOUd3VUJENGhEeWpuWnIzcHBHWFpDSHFWTHVidXM4MlhXYVF1X3ZpVVp5cDlscTA3WHVYc09rWlA4STVXNnJaVEx2bzdmRHNTQ3VsZ2hhMGNZd2dXdU5Id2xXRU1vZw?oc=5",
-   "src": "Reuters",
-   "ts": 1798631541
   }
  ],
  "log": [
