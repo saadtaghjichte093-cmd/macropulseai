@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T09:51:26.127Z",
+ "updated": "2026-12-31T10:49:56.487Z",
  "quotes": {
   "AAPL": {
    "px": 339.98,
@@ -51,6 +51,42 @@
  },
  "feed": [
   {
+   "h": "Fed tightening sets gold for worst year since 2013 - Reuters",
+   "hr": "Fed tightening sets gold for worst year since 2013 - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
+   },
+   "tg": [
+    "Taux d'intérêt"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaEI0Tk9iTHJVeGZyYlF6UUVmMkMyTWV0cWxDM1BGOHNiajQ2ZDVCbkdCenBya3dJME54Wkx1T2VkQzQzSk43UEJGbEY5XzFaLXlNWEwxNHloOC0tNDFrTDRrY1pZMkF0T1FEb19tSk13S201TTh1T1VlcmdUYzloYnNqUGxwMGZvOWtzVmdzLVFmUy1SWlBuT3FWOWJxLUFhaEJDcFpFSHJFTzNsVnc?oc=5",
+   "src": "Reuters",
+   "ts": 1798708935
+  },
+  {
+   "h": "New York increases Times Square New Year&#39;s Eve security amid overseas conflicts - Reuters",
+   "hr": "New York increases Times Square New Year's Eve security amid overseas conflicts - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
+   },
+   "tg": [
+    "Géopolitique"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQM1U0VXU3U2pqTXdpRWVsQjZ1NjlEWkx1OVRrcDhOeExIaEJOa3RvdW91eEY0dl9CNlZReE9rMjdOZzdoWUs4X1RiTUR3dnlVQ21wbW4tckZOVG9QUGZzX2FaYmZNTWktcEdfV3BOQThXdUU3SkItejViMy0wYzJFMnJoNG1oRHF3UHVpOUhxUTdyN0hKWGQ3RDV1czJNLVFJc3hFak9OZWZmaW9tUTJrckExSTAybjlwY3RTXzZBc0ljSm1mWXkxOA?oc=5",
+   "src": "Reuters",
+   "ts": 1798705394
+  },
+  {
    "h": "Wars, hacks and the AI race top investors&#39; 2027 geopolitical risk watchlist - Reuters",
    "hr": "Wars, hacks and the AI race top investors' 2027 geopolitical risk watchlist - Reuters",
    "s": 2,
@@ -69,40 +105,22 @@
    "ts": 1798705389
   },
   {
-   "h": "New York increases Times Square New Year&#39;s Eve security amid overseas conflicts - Reuters",
-   "hr": "New York increases Times Square New Year's Eve security amid overseas conflicts - Reuters",
+   "h": "Reaction to US imposing import tariffs on refined copper - Reuters",
+   "hr": "Reaction to US imposing import tariffs on refined copper - Reuters",
    "s": 2,
    "c": "US",
    "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
+    "tech": -2,
+    "semi": -3,
+    "auto": -2,
+    "lux": -1
    },
    "tg": [
-    "Géopolitique"
+    "Guerre commerciale"
    ],
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQM1U0VXU3U2pqTXdpRWVsQjZ1NjlEWkx1OVRrcDhOeExIaEJOa3RvdW91eEY0dl9CNlZReE9rMjdOZzdoWUs4X1RiTUR3dnlVQ21wbW4tckZOVG9QUGZzX2FaYmZNTWktcEdfV3BOQThXdUU3SkItejViMy0wYzJFMnJoNG1oRHF3UHVpOUhxUTdyN0hKWGQ3RDV1czJNLVFJc3hFak9OZWZmaW9tUTJrckExSTAybjlwY3RTXzZBc0ljSm1mWXkxOA?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYXZ1OV8tQXdCVlppMldZTXpOc2UwQWFWMnI3TlcwWEhTOE9pRXpTWWNMa1hhWlJSaUJNT2Jtd0VFY1VLbXE1QUpvaTlQWG1pc0RLQXNYeGRUX1pQa193RlI5VEZaUThDeDV0QlhxUElKUzRMYVo4a2xRQnZ0d3lVOUdFSUtBZkZ4ak5EUUFKMnk5V3NFdUZhOWwtRGpURURSMUJv?oc=5",
    "src": "Reuters",
-   "ts": 1798703104
-  },
-  {
-   "h": "Gold heads for worst year since 2013 as rate hikes dim shine - Reuters",
-   "hr": "Gold heads for worst year since 2013 as rate hikes dim shine - Reuters",
-   "s": 2,
-   "c": "US",
-   "i": {
-    "tech": -4,
-    "semi": -4,
-    "auto": -4,
-    "lux": -3
-   },
-   "tg": [
-    "Taux d'intérêt"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaEI0Tk9iTHJVeGZyYlF6UUVmMkMyTWV0cWxDM1BGOHNiajQ2ZDVCbkdCenBya3dJME54Wkx1T2VkQzQzSk43UEJGbEY5XzFaLXlNWEwxNHloOC0tNDFrTDRrY1pZMkF0T1FEb19tSk13S201TTh1T1VlcmdUYzloYnNqUGxwMGZvOWtzVmdzLVFmUy1SWlBuT3FWOWJxLUFhaEJDcFpFSHJFTzNsVnc?oc=5",
-   "src": "Reuters",
-   "ts": 1798701967
+   "ts": 1798704791
   },
   {
    "h": "Indian rupee set for worst month since March as dollar, oil harden - Reuters",
@@ -283,24 +301,6 @@
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbWRHd0hjWlFKMHJtMVVlVl9QSUZtd29iX3BDSFZDYk9DWWt3TXNFZ1JKODA2NmdhQ0hxb21ITWhWYlktcW1LdjM5T19PQ2V5SmI5aGJ0Y2FOUlV5c2pOOW8yYVRxV0lEc2hDakJ2QnA0VVpuV1FyMjMzTU1welAtdXJGTWNwTWNuWGZwc2RSbEY1MmY0MkY1cnBJcDhfd3UtWHlZUUhYRkU0Znd0S3NjcVhmMjF6Vm8?oc=5",
    "src": "Reuters",
    "ts": 1798668525
-  },
-  {
-   "h": "World shares stay down after hawkish Fed minutes, oil drops - Reuters",
-   "hr": "World shares stay down after hawkish Fed minutes, oil drops - Reuters",
-   "s": 2,
-   "c": "US",
-   "i": {
-    "tech": -2,
-    "semi": -2,
-    "auto": -2,
-    "lux": -1
-   },
-   "tg": [
-    "Taux d'intérêt"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5",
-   "src": "Reuters",
-   "ts": 1798668296
   }
  ],
  "log": [
