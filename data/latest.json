@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T01:58:17.997Z",
+ "updated": "2026-12-31T02:51:53.232Z",
  "quotes": {
   "AAPL": {
    "px": 339.98,
@@ -121,24 +121,6 @@
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5",
    "src": "Reuters",
    "ts": 1798668296
-  },
-  {
-   "h": "investingLive Americas FX news wrap 30 Dec: It&#39;s a Wrap: Hawkish Fed minutes add to stock market woes",
-   "hr": "investingLive Americas FX news wrap 30 Dec: It's a Wrap: Hawkish Fed minutes add to stock market woes",
-   "s": 2,
-   "c": "US",
-   "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
-   },
-   "tg": [
-    "Taux d'intérêt"
-   ],
-   "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-30-dec-it-s-a-wrap-hawkish-fed-minutes-add-to-stock-market-woes/",
-   "src": "Forexlive",
-   "ts": 1798665707
   },
   {
    "h": "Gold wallows at five-week low on Fed&#39;s hawkish tilt, dollar strength - Reuters",
@@ -303,6 +285,24 @@
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaXBnV0p0UkFRUEJSeURsZm0yYlFQeXRJbHdkWmVPWnYxbWw3dU0zOXZyUEhwZXg4aTA1Q2NrWjdwcW5iRERKRGlubjVzNkhVTkdXajRRQ1ZQYnlSQTFFQ21Kazk3T0ZZYkZmUC1nd2dndDdGVWc0bVVBNjJpOFJqQnVsQm1XYUljMXhuYkkxNzFPajdzSjdvd3NLRGRHUEZ4U0ZfcEE1STNRWTV0M2tv?oc=5",
    "src": "Reuters",
    "ts": 1798642677
+  },
+  {
+   "h": "France facing wave of cyberattacks of &quot;unprecedented&quot; intensity, PM Lecornu says - Reuters",
+   "hr": "France facing wave of cyberattacks of \"unprecedented\" intensity, PM Lecornu says - Reuters",
+   "s": 2,
+   "c": "EU",
+   "i": {
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
+   },
+   "tg": [
+    "Géopolitique"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQb0h6WnBGN21VcUttZGc3QzdWSUVnSlZZR3VaTThBUEt5Y284U2hidzNoblh2cGE1YzdXY09JaHljOGxGLTc5U0tmX3VFUG5FUVJZUG00aVd5dkFRZ2NYR0JfN3BNOUd3VUJENGhEeWpuWnIzcHBHWFpDSHFWTHVidXM4MlhXYVF1X3ZpVVp5cDlscTA3WHVYc09rWlA4STVXNnJaVEx2bzdmRHNTQ3VsZ2hhMGNZd2dXdU5Id2xXRU1vZw?oc=5",
+   "src": "Reuters",
+   "ts": 1798631541
   }
  ],
  "log": [
