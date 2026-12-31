@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T02:51:53.232Z",
+ "updated": "2026-12-31T03:52:08.221Z",
  "quotes": {
   "AAPL": {
    "px": 339.98,
@@ -50,6 +50,42 @@
   }
  },
  "feed": [
+  {
+   "h": "investingLive Asia-Pacific market: US to put 15% tariff on refined copper from January 1",
+   "hr": "investingLive Asia-Pacific market: US to put 15% tariff on refined copper from January 1",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": -2,
+    "semi": -3,
+    "auto": -2,
+    "lux": -1
+   },
+   "tg": [
+    "Guerre commerciale"
+   ],
+   "url": "https://investinglive.com/news/investinglive-asia-pacific-market-us-to-put-15-tariff-on-refined-copper-from-january-1/",
+   "src": "Forexlive",
+   "ts": 1798685628
+  },
+  {
+   "h": "Yemen&#39;s Houthis threaten Riyadh commercial tower as Saudi Arabia intercepts missile - Reuters",
+   "hr": "Yemen's Houthis threaten Riyadh commercial tower as Saudi Arabia intercepts missile - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
+   },
+   "tg": [
+    "Géopolitique"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQelY3ekpEWW5ONGNwVEZyalMzcEJRVVJveXhOSXJKZV96VC1aTm82a3cydGdSZ0NJV182SEt0LURKR0haRm9GVzJNeTNqUVV3TkZoYmNiNlNuZm84U01kWFpvdHptUnFSek9qNEd0VTdvaHhBMHRaLUVTeGZJLW5PeWdZRk5GLTZESFAxeDNPemxHTGFlSjhmMVRyTFZRWElPNFQtTVRCUi1LMjhZZHFhd1VMTUZTcnpwcXUxazBZTWFjWVE?oc=5",
+   "src": "Reuters",
+   "ts": 1798684609
+  },
   {
    "h": "Houthis say they attacked four Saudi sites after tanker struck at Aramco refinery - Reuters",
    "hr": "Houthis say they attacked four Saudi sites after tanker struck at Aramco refinery - Reuters",
@@ -103,24 +139,6 @@
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbWRHd0hjWlFKMHJtMVVlVl9QSUZtd29iX3BDSFZDYk9DWWt3TXNFZ1JKODA2NmdhQ0hxb21ITWhWYlktcW1LdjM5T19PQ2V5SmI5aGJ0Y2FOUlV5c2pOOW8yYVRxV0lEc2hDakJ2QnA0VVpuV1FyMjMzTU1welAtdXJGTWNwTWNuWGZwc2RSbEY1MmY0MkY1cnBJcDhfd3UtWHlZUUhYRkU0Znd0S3NjcVhmMjF6Vm8?oc=5",
    "src": "Reuters",
    "ts": 1798668525
-  },
-  {
-   "h": "World shares stay down after hawkish Fed minutes, oil drops - Reuters",
-   "hr": "World shares stay down after hawkish Fed minutes, oil drops - Reuters",
-   "s": 2,
-   "c": "US",
-   "i": {
-    "tech": -2,
-    "semi": -2,
-    "auto": -2,
-    "lux": -1
-   },
-   "tg": [
-    "Taux d'intérêt"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5",
-   "src": "Reuters",
-   "ts": 1798668296
   },
   {
    "h": "Gold wallows at five-week low on Fed&#39;s hawkish tilt, dollar strength - Reuters",
@@ -285,24 +303,6 @@
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaXBnV0p0UkFRUEJSeURsZm0yYlFQeXRJbHdkWmVPWnYxbWw3dU0zOXZyUEhwZXg4aTA1Q2NrWjdwcW5iRERKRGlubjVzNkhVTkdXajRRQ1ZQYnlSQTFFQ21Kazk3T0ZZYkZmUC1nd2dndDdGVWc0bVVBNjJpOFJqQnVsQm1XYUljMXhuYkkxNzFPajdzSjdvd3NLRGRHUEZ4U0ZfcEE1STNRWTV0M2tv?oc=5",
    "src": "Reuters",
    "ts": 1798642677
-  },
-  {
-   "h": "France facing wave of cyberattacks of &quot;unprecedented&quot; intensity, PM Lecornu says - Reuters",
-   "hr": "France facing wave of cyberattacks of \"unprecedented\" intensity, PM Lecornu says - Reuters",
-   "s": 2,
-   "c": "EU",
-   "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
-   },
-   "tg": [
-    "Géopolitique"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQb0h6WnBGN21VcUttZGc3QzdWSUVnSlZZR3VaTThBUEt5Y284U2hidzNoblh2cGE1YzdXY09JaHljOGxGLTc5U0tmX3VFUG5FUVJZUG00aVd5dkFRZ2NYR0JfN3BNOUd3VUJENGhEeWpuWnIzcHBHWFpDSHFWTHVidXM4MlhXYVF1X3ZpVVp5cDlscTA3WHVYc09rWlA4STVXNnJaVEx2bzdmRHNTQ3VsZ2hhMGNZd2dXdU5Id2xXRU1vZw?oc=5",
-   "src": "Reuters",
-   "ts": 1798631541
   }
  ],
  "log": [
