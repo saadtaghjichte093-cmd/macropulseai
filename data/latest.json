@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-31T19:44:25.533Z",
+ "updated": "2026-12-31T20:39:40.661Z",
  "quotes": {
   "AAPL": {
-   "px": 336.66,
-   "ch": -0.98,
+   "px": 337.32,
+   "ch": -0.78,
    "pc": 339.98
   },
   "TSLA": {
-   "px": 388.09,
-   "ch": 0.14,
+   "px": 391.76,
+   "ch": 1.09,
    "pc": 387.54
   },
   "NVDA": {
-   "px": 134.2,
-   "ch": -1.81,
+   "px": 134.79,
+   "ch": -1.38,
    "pc": 136.67
   },
   "TSM": {
-   "px": 337.26,
-   "ch": -1.21,
+   "px": 339.65,
+   "ch": -0.51,
    "pc": 341.38
   }
  },
@@ -51,6 +51,24 @@
  },
  "feed": [
   {
+   "h": "New York increases Times Square New Year&#39;s Eve security amid overseas conflicts - Reuters",
+   "hr": "New York increases Times Square New Year's Eve security amid overseas conflicts - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
+   },
+   "tg": [
+    "Géopolitique"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQM1U0VXU3U2pqTXdpRWVsQjZ1NjlEWkx1OVRrcDhOeExIaEJOa3RvdW91eEY0dl9CNlZReE9rMjdOZzdoWUs4X1RiTUR3dnlVQ21wbW4tckZOVG9QUGZzX2FaYmZNTWktcEdfV3BOQThXdUU3SkItejViMy0wYzJFMnJoNG1oRHF3UHVpOUhxUTdyN0hKWGQ3RDV1czJNLVFJc3hFak9OZWZmaW9tUTJrckExSTAybjlwY3RTXzZBc0ljSm1mWXkxOA?oc=5",
+   "src": "Reuters",
+   "ts": 1798748115
+  },
+  {
    "h": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say - Reuters",
    "hr": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say - Reuters",
    "s": 2,
@@ -69,6 +87,24 @@
    "ts": 1798744795
   },
   {
+   "h": "US yields surge in 2026 as the Fed/Markets gets it wrong",
+   "hr": "US yields surge in 2026 as the Fed/Markets gets it wrong",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": 2,
+    "semi": 2,
+    "auto": 2,
+    "lux": 1
+   },
+   "tg": [
+    "Taux d'intérêt"
+   ],
+   "url": "https://investinglive.com/news/us-yields-surge-in-2026-as-the-fed-markets-gets-it-wrong/",
+   "src": "Forexlive",
+   "ts": 1798744253
+  },
+  {
    "h": "Iran says it is ready for renewed war as Trump weighs resuming strikes - Reuters",
    "hr": "Iran says it is ready for renewed war as Trump weighs resuming strikes - Reuters",
    "s": 3,
@@ -85,6 +121,24 @@
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
    "src": "Reuters",
    "ts": 1798742951
+  },
+  {
+   "h": "UN rights chief urges probe of strike in Sudan that killed Al Jazeera cameraman - Reuters",
+   "hr": "UN rights chief urges probe of strike in Sudan that killed Al Jazeera cameraman - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": -2,
+    "semi": -2,
+    "auto": -2,
+    "lux": -1
+   },
+   "tg": [
+    "Réglementation"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbzVuc1JieGJKbnh1bDRyU0M4blUtSG1GcFNuN0JXak1fRDZUTTJLUjhqUHJ4bGZmTVB6NGVDbUdIOFlfLTZuSTRUakIyYU9zNEthWTRKTUs4THlkcmlmTk9BT1N2OEt3WnA3VVRITFpHTklqVThISTdPRmtBZ1d2N0NIRENKMUNuVTBLU09wTHpSMFNIb0lPYWZBQ3F4THVWZUZTM0ZESnFoUEl0Z1pCU0lrdU9ORTEweGF0RnpjRTc?oc=5",
+   "src": "Reuters",
+   "ts": 1798738936
   },
   {
    "h": "Wars, hacks and the AI race top investors&#39; 2027 geopolitical risk watchlist - Reuters",
@@ -123,26 +177,8 @@
    "ts": 1798738699
   },
   {
-   "h": "UN rights chief urges probe of strike in Sudan that killed Al Jazeera cameraman - Reuters",
-   "hr": "UN rights chief urges probe of strike in Sudan that killed Al Jazeera cameraman - Reuters",
-   "s": 2,
-   "c": "US",
-   "i": {
-    "tech": -2,
-    "semi": -2,
-    "auto": -2,
-    "lux": -1
-   },
-   "tg": [
-    "Réglementation"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbzVuc1JieGJKbnh1bDRyU0M4blUtSG1GcFNuN0JXak1fRDZUTTJLUjhqUHJ4bGZmTVB6NGVDbUdIOFlfLTZuSTRUakIyYU9zNEthWTRKTUs4THlkcmlmTk9BT1N2OEt3WnA3VVRITFpHTklqVThISTdPRmtBZ1d2N0NIRENKMUNuVTBLU09wTHpSMFNIb0lPYWZBQ3F4THVWZUZTM0ZESnFoUEl0Z1pCU0lrdU9ORTEweGF0RnpjRTc?oc=5",
-   "src": "Reuters",
-   "ts": 1798730870
-  },
-  {
-   "h": "Wall St headed for weakest year since 2022 as AI jitters, rate hikes dent appetite - Reuters",
-   "hr": "Wall St headed for weakest year since 2022 as AI jitters, rate hikes dent appetite - Reuters",
+   "h": "Wall St set for weakest year since 2022 as AI jitters, rate hikes weigh - Reuters",
+   "hr": "Wall St set for weakest year since 2022 as AI jitters, rate hikes weigh - Reuters",
    "s": 2,
    "c": "US",
    "i": {
@@ -156,43 +192,7 @@
    ],
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5",
    "src": "Reuters",
-   "ts": 1798729324
-  },
-  {
-   "h": "Fed rate hike fears drag gold towards worst annual loss since 2013 - Reuters",
-   "hr": "Fed rate hike fears drag gold towards worst annual loss since 2013 - Reuters",
-   "s": 3,
-   "c": "US",
-   "i": {
-    "tech": -8,
-    "semi": -8,
-    "auto": -9,
-    "lux": -6
-   },
-   "tg": [
-    "Taux d'intérêt"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaEI0Tk9iTHJVeGZyYlF6UUVmMkMyTWV0cWxDM1BGOHNiajQ2ZDVCbkdCenBya3dJME54Wkx1T2VkQzQzSk43UEJGbEY5XzFaLXlNWEwxNHloOC0tNDFrTDRrY1pZMkF0T1FEb19tSk13S201TTh1T1VlcmdUYzloYnNqUGxwMGZvOWtzVmdzLVFmUy1SWlBuT3FWOWJxLUFhaEJDcFpFSHJFTzNsVnc?oc=5",
-   "src": "Reuters",
-   "ts": 1798724703
-  },
-  {
-   "h": "New York increases Times Square New Year&#39;s Eve security amid overseas conflicts - Reuters",
-   "hr": "New York increases Times Square New Year's Eve security amid overseas conflicts - Reuters",
-   "s": 2,
-   "c": "US",
-   "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
-   },
-   "tg": [
-    "Géopolitique"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQM1U0VXU3U2pqTXdpRWVsQjZ1NjlEWkx1OVRrcDhOeExIaEJOa3RvdW91eEY0dl9CNlZReE9rMjdOZzdoWUs4X1RiTUR3dnlVQ21wbW4tckZOVG9QUGZzX2FaYmZNTWktcEdfV3BOQThXdUU3SkItejViMy0wYzJFMnJoNG1oRHF3UHVpOUhxUTdyN0hKWGQ3RDV1czJNLVFJc3hFak9OZWZmaW9tUTJrckExSTAybjlwY3RTXzZBc0ljSm1mWXkxOA?oc=5",
-   "src": "Reuters",
-   "ts": 1798721648
+   "ts": 1798737283
   },
   {
    "h": "PODCAST: Luxury gaffes, copper tariffs, Epstein and Dune III - Reuters",
@@ -211,6 +211,24 @@
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYVlLLTgtYlpCMDhHdUUwUmJuTElDcnM2NXhaTlpfbnlmQU01NnZFMWd5b3J6YV9FSm14UzlwMnJWNTJKMUFaRVJwcW1VZ0tFcjd1M3dQRFlqSGh1cXZvdHVHbThkV083UUNrTVQyekNqQ2tzR0lYdUxqd0xrMTZXaEtSMTNXc01DZ3ZIbFV5aVJ5RFpV?oc=5",
    "src": "Reuters",
    "ts": 1798720664
+  },
+  {
+   "h": "Outflows, Iran war end Indian shares&#39; 11-year winning streak; earnings brighten 2027 outlook - Reuters",
+   "hr": "Outflows, Iran war end Indian shares' 11-year winning streak; earnings brighten 2027 outlook - Reuters",
+   "s": 3,
+   "c": "IN",
+   "i": {
+    "tech": -2,
+    "semi": -3,
+    "auto": -2,
+    "lux": -2
+   },
+   "tg": [
+    "Géopolitique"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNjkwVjR1WlJ1UHBoMVhwRldHbjRaY1hSbDNRMFZ3TlZUSk1xa29QVUd0ZUZ6UVhZNURsbFJIVmMzUDhCc2dxQlp2SnFyMFd1Tnh3VkYySWtRZjNSM2JaV3pabFRfSTVxTUR2bFR2US05WWZxcVVlektGcTJSdGFWLWhGYkRfdHA3SW1PSTQ3UFJZQVdCaVBzUG1TZ0gtWkZrN3czM0RFQlREUEVPMEZfUS1xWk84VlFOSEFQZDZnT3Vwdw?oc=5",
+   "src": "Reuters",
+   "ts": 1798714604
   },
   {
    "h": "Copper miners rise as Trump announces tariffs on refined copper imports - Reuters",
@@ -283,24 +301,6 @@
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeUcxMm1BNy13RDBOaWJrMlhQQ0F2RXc2MlJHTjBrRU9ud25OTkc1SzJJdFNKTFZmdHh3bTBfdkpSVURReGNZZmlsWjlUbkpka2FzNEk2NXhPX3JoVzhVTFRGV3VmTXd3WGk3cnBuei12RndCZF92THNzVUQ4R3pqbVJURjRsVUZ5N3RNU3VITklpaUVnWWRDbFhPWDZiZHFpZ2oxSHIzV2ZtTHc5YWdySmdIcFU0c3EzMTBXV2twdm96dw?oc=5",
    "src": "Reuters",
    "ts": 1798692681
-  },
-  {
-   "h": "China&#39;s factory slump persists in December as demand sags - Reuters",
-   "hr": "China's factory slump persists in December as demand sags - Reuters",
-   "s": 1,
-   "c": "CN",
-   "i": {
-    "tech": -1,
-    "semi": -2,
-    "auto": -1,
-    "lux": -1
-   },
-   "tg": [
-    "Chaîne d'approvisionnement"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQXpiUkVPdXBINDdHM2VMMEE5YzEyMVpUd1FGN2J0Q183OXBxS2ZrZE1pSmZ3akN1cFFGVHFTOVAySmkwMVVCb2tRcU9leGZLYmd6UmxOZnFZVEgteU5FODk4Ql9JSUNVaVB3dGd0VkhJR0tESHV2YmpmOXNDd29kME5mMG4wS2RaUGV2UVBSbHNqVXJhT0I4YWtVVmpHRFAyWk41dQ?oc=5",
-   "src": "Reuters",
-   "ts": 1798687445
   }
  ],
  "log": [
