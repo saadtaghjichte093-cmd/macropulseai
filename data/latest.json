@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T10:49:56.487Z",
+ "updated": "2026-12-31T11:44:34.447Z",
  "quotes": {
   "AAPL": {
    "px": 339.98,
@@ -66,7 +66,43 @@
    ],
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaEI0Tk9iTHJVeGZyYlF6UUVmMkMyTWV0cWxDM1BGOHNiajQ2ZDVCbkdCenBya3dJME54Wkx1T2VkQzQzSk43UEJGbEY5XzFaLXlNWEwxNHloOC0tNDFrTDRrY1pZMkF0T1FEb19tSk13S201TTh1T1VlcmdUYzloYnNqUGxwMGZvOWtzVmdzLVFmUy1SWlBuT3FWOWJxLUFhaEJDcFpFSHJFTzNsVnc?oc=5",
    "src": "Reuters",
-   "ts": 1798708935
+   "ts": 1798715296
+  },
+  {
+   "h": "Iran warns it is ready for return to war as Trump said to mull resuming strikes - Reuters",
+   "hr": "Iran warns it is ready for return to war as Trump said to mull resuming strikes - Reuters",
+   "s": 3,
+   "c": "US",
+   "i": {
+    "tech": -2,
+    "semi": -3,
+    "auto": -2,
+    "lux": -2
+   },
+   "tg": [
+    "Géopolitique"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
+   "src": "Reuters",
+   "ts": 1798713750
+  },
+  {
+   "h": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say - Reuters",
+   "hr": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
+   },
+   "tg": [
+    "Géopolitique"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOUktZmdQSmhkaWVwa2NCY3hCYzFGaGhlNnYwSW1TN0hISGduRjBIRzNkLTVyNGU0NWNkWlAydGRsVEFYTG9SbjdoMjJsOUg5QTRqdHVZS0lRYXFjUnl5VG1PYWJ3WW5Ga0dMaFlLanFPdXRzOUduWXl6cjhIS0JIck8wOWVSdEpRZEhvcUdadEFVdHVXOGt6Zms0c2VGcWtQS3dEWXdJY3FMTzRRR29GNTk1T0RGQVkybWtaRERFcmtnR1RiVDdkNUlFajh5RU82eEtxWXJzTQ?oc=5",
+   "src": "Reuters",
+   "ts": 1798706067
   },
   {
    "h": "New York increases Times Square New Year&#39;s Eve security amid overseas conflicts - Reuters",
@@ -139,24 +175,6 @@
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTWNsTFhoeVpwdmp0NGNITjRzM2thOE9aUWtsTDdYREJsaW1yQm13NzlNX2JqTmVHMHkxVnB5RFdVV2cwQWUxNzVMTUFpMXlKa3JuSUVkWUVVUVo3cWFEcXhXaThpcWhUM04wdS1sZU5pVWVldk85MnNsLUdGUEMtb2xWMXlsNkZyQ01QUTlxc2ExRnl5UWRxUFZhdWRRR0FUaGZMN2RmZw?oc=5",
    "src": "Reuters",
    "ts": 1798698622
-  },
-  {
-   "h": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say - Reuters",
-   "hr": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say - Reuters",
-   "s": 2,
-   "c": "US",
-   "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
-   },
-   "tg": [
-    "Géopolitique"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOUktZmdQSmhkaWVwa2NCY3hCYzFGaGhlNnYwSW1TN0hISGduRjBIRzNkLTVyNGU0NWNkWlAydGRsVEFYTG9SbjdoMjJsOUg5QTRqdHVZS0lRYXFjUnl5VG1PYWJ3WW5Ga0dMaFlLanFPdXRzOUduWXl6cjhIS0JIck8wOWVSdEpRZEhvcUdadEFVdHVXOGt6Zms0c2VGcWtQS3dEWXdJY3FMTzRRR29GNTk1T0RGQVkybWtaRERFcmtnR1RiVDdkNUlFajh5RU82eEtxWXJzTQ?oc=5",
-   "src": "Reuters",
-   "ts": 1798696177
   },
   {
    "h": "Cambodia detains North Korean on $1.2 billion cryptocurrency fraud charges - Reuters",
@@ -249,58 +267,42 @@
    "ts": 1798675519
   },
   {
-   "h": "Ukrainian prisoner of war proposes to girlfriend on camera after release - Reuters",
-   "hr": "Ukrainian prisoner of war proposes to girlfriend on camera after release - Reuters",
-   "s": 3,
-   "c": "US",
-   "i": {
-    "tech": -2,
-    "semi": -3,
-    "auto": -2,
-    "lux": -2
-   },
-   "tg": [
-    "Géopolitique"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTjFndF9DcGZpNXBVNk9tRFF4cE1zaUM4VXVHVnJ2dmUzTDExOWdhcFBrbElxYnZmQ3ZjRG5jWnRWV1J2ci11NFlZQWl3aEp2SlRRXy1lT3gxQkM0RlZnUjE2a280ZF94dU9yVHhZMUt1THdIdG90Q0ZUS2RCQ0NOZmV6T1NNTkJQeV9NaDJwQjRidXRnanRJWkdZTzBJYjVvUFY0Qi1WV1I?oc=5",
-   "src": "Reuters",
-   "ts": 1798668604
-  },
-  {
-   "h": "Ukrainian drone attack kills 18 in Russia&#39;s border Kursk region, governor says - Reuters",
-   "hr": "Ukrainian drone attack kills 18 in Russia's border Kursk region, governor says - Reuters",
+   "h": "Agency Information Collection Activities; Proposed eCollection eComments Requested; Extension Without Change of a Previously Approved Collection; Title-Application for Permit To Export Controlled Substances, Application for Permit To Export Controlled Substances for Subsequent Reexport; DEA Form 161, 161R, 161R-EEA",
+   "hr": "Agency Information Collection Activities; Proposed eCollection eComments Requested; Extension Without Change of a Previously Approved Collection; Title-Application for Permit To Export Controlled Substances, Application for Permit To Export Controlled Substances for Subsequent Reexport; DEA Form 161, 161R, 161R-EEA",
    "s": 2,
    "c": "US",
    "i": {
-    "tech": -2,
-    "semi": -2,
-    "auto": -2,
-    "lux": -2
+    "tech": 2,
+    "semi": 2,
+    "auto": 2,
+    "lux": 2
    },
    "tg": [
+    "Guerre commerciale",
     "Géopolitique"
    ],
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNalJaRGM2bTVBSTJDdTZxYWd6TTVBMWkwaDJnVkp3RXhZQ3dZR1FGbU5BRmw1Y19IdGM3c0NKOXhjZFFVNS0wV1JDX1I0NEhqaXVER29CR0JheWt3UVVWUm1KUUduZ1ZZZzRiTElMNEhpZE9Xeld1RDNlNXdxOE94WENpaXk1akhHRjhRX1d0ZUlieThSaThYV09LcF9IRXFRcXcyaGVhUzAwWjNsVkVBXw?oc=5",
-   "src": "Reuters",
-   "ts": 1798668588
+   "url": "https://www.federalregister.gov/documents/2026/12/31/2026-26639/agency-information-collection-activities-proposed-ecollection-ecomments-requested-extension-without",
+   "src": "Federal Register",
+   "ts": 1798675200
   },
   {
-   "h": "EXCLUSIVE: Cyberattack on IT provider affects dozens of Italian financial firms, sources say - Reuters",
-   "hr": "EXCLUSIVE: Cyberattack on IT provider affects dozens of Italian financial firms, sources say - Reuters",
+   "h": "Agency Information Collection Activities; Proposed eCollection eComments Requested; Extension of a Previously Approved Collection; Title-Regulated Transactions in Tableting/Encapsulating Machines",
+   "hr": "Agency Information Collection Activities; Proposed eCollection eComments Requested; Extension of a Previously Approved Collection; Title-Regulated Transactions in Tableting/Encapsulating Machines",
    "s": 2,
    "c": "US",
    "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
+    "tech": 2,
+    "semi": 2,
+    "auto": 2,
+    "lux": 1
    },
    "tg": [
-    "Géopolitique"
+    "Géopolitique",
+    "Réglementation"
    ],
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbWRHd0hjWlFKMHJtMVVlVl9QSUZtd29iX3BDSFZDYk9DWWt3TXNFZ1JKODA2NmdhQ0hxb21ITWhWYlktcW1LdjM5T19PQ2V5SmI5aGJ0Y2FOUlV5c2pOOW8yYVRxV0lEc2hDakJ2QnA0VVpuV1FyMjMzTU1welAtdXJGTWNwTWNuWGZwc2RSbEY1MmY0MkY1cnBJcDhfd3UtWHlZUUhYRkU0Znd0S3NjcVhmMjF6Vm8?oc=5",
-   "src": "Reuters",
-   "ts": 1798668525
+   "url": "https://www.federalregister.gov/documents/2026/12/31/2026-26637/agency-information-collection-activities-proposed-ecollection-ecomments-requested-extension-of-a",
+   "src": "Federal Register",
+   "ts": 1798675200
   }
  ],
  "log": [
