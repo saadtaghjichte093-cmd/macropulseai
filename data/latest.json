@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-31T13:59:02.601Z",
+ "updated": "2026-12-31T14:52:42.491Z",
  "quotes": {
   "AAPL": {
-   "px": 339.98,
-   "ch": -1,
-   "pc": 343.4
+   "px": 337.76,
+   "ch": -0.65,
+   "pc": 339.98
   },
   "TSLA": {
-   "px": 387.54,
-   "ch": 0.86,
-   "pc": 384.24
+   "px": 386.82,
+   "ch": -0.19,
+   "pc": 387.54
   },
   "NVDA": {
-   "px": 136.67,
-   "ch": -2.46,
-   "pc": 140.11
+   "px": 135.62,
+   "ch": -0.77,
+   "pc": 136.67
   },
   "TSM": {
-   "px": 341.38,
-   "ch": -0.35,
-   "pc": 342.59
+   "px": 339.73,
+   "ch": -0.48,
+   "pc": 341.38
   }
  },
  "macro": {
@@ -51,24 +51,6 @@
  },
  "feed": [
   {
-   "h": "investingLive European session wrap: Oil surges as Middle East tensions flare up again",
-   "hr": "investingLive European session wrap: Oil surges as Middle East tensions flare up again",
-   "s": 2,
-   "c": "EU",
-   "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
-   },
-   "tg": [
-    "Géopolitique"
-   ],
-   "url": "https://investinglive.com/news/investinglive-european-session-wrap-oil-surges-as-middle-east-tensions-flare-up-again/",
-   "src": "Forexlive",
-   "ts": 1798720388
-  },
-  {
    "h": "Iran warns it is ready for return to war as Trump said to mull resuming strikes - Reuters",
    "hr": "Iran warns it is ready for return to war as Trump said to mull resuming strikes - Reuters",
    "s": 3,
@@ -84,7 +66,43 @@
    ],
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
    "src": "Reuters",
-   "ts": 1798719638
+   "ts": 1798722197
+  },
+  {
+   "h": "New York increases Times Square New Year&#39;s Eve security amid overseas conflicts - Reuters",
+   "hr": "New York increases Times Square New Year's Eve security amid overseas conflicts - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
+   },
+   "tg": [
+    "Géopolitique"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQM1U0VXU3U2pqTXdpRWVsQjZ1NjlEWkx1OVRrcDhOeExIaEJOa3RvdW91eEY0dl9CNlZReE9rMjdOZzdoWUs4X1RiTUR3dnlVQ21wbW4tckZOVG9QUGZzX2FaYmZNTWktcEdfV3BOQThXdUU3SkItejViMy0wYzJFMnJoNG1oRHF3UHVpOUhxUTdyN0hKWGQ3RDV1czJNLVFJc3hFak9OZWZmaW9tUTJrckExSTAybjlwY3RTXzZBc0ljSm1mWXkxOA?oc=5",
+   "src": "Reuters",
+   "ts": 1798721648
+  },
+  {
+   "h": "Fed tightening sets gold for worst year since 2013 - Reuters",
+   "hr": "Fed tightening sets gold for worst year since 2013 - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
+   },
+   "tg": [
+    "Taux d'intérêt"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaEI0Tk9iTHJVeGZyYlF6UUVmMkMyTWV0cWxDM1BGOHNiajQ2ZDVCbkdCenBya3dJME54Wkx1T2VkQzQzSk43UEJGbEY5XzFaLXlNWEwxNHloOC0tNDFrTDRrY1pZMkF0T1FEb19tSk13S201TTh1T1VlcmdUYzloYnNqUGxwMGZvOWtzVmdzLVFmUy1SWlBuT3FWOWJxLUFhaEJDcFpFSHJFTzNsVnc?oc=5",
+   "src": "Reuters",
+   "ts": 1798720996
   },
   {
    "h": "Oil and copper jump as Trump imposes new tariffs and speculation grows over Iran - Reuters",
@@ -105,8 +123,8 @@
    "ts": 1798719391
   },
   {
-   "h": "Fed tightening sets gold for worst year since 2013 - Reuters",
-   "hr": "Fed tightening sets gold for worst year since 2013 - Reuters",
+   "h": "Yemen&#39;s Houthis threaten Riyadh commercial tower as Saudi Arabia intercepts missile - Reuters",
+   "hr": "Yemen's Houthis threaten Riyadh commercial tower as Saudi Arabia intercepts missile - Reuters",
    "s": 2,
    "c": "US",
    "i": {
@@ -116,11 +134,11 @@
     "lux": 0
    },
    "tg": [
-    "Taux d'intérêt"
+    "Géopolitique"
    ],
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaEI0Tk9iTHJVeGZyYlF6UUVmMkMyTWV0cWxDM1BGOHNiajQ2ZDVCbkdCenBya3dJME54Wkx1T2VkQzQzSk43UEJGbEY5XzFaLXlNWEwxNHloOC0tNDFrTDRrY1pZMkF0T1FEb19tSk13S201TTh1T1VlcmdUYzloYnNqUGxwMGZvOWtzVmdzLVFmUy1SWlBuT3FWOWJxLUFhaEJDcFpFSHJFTzNsVnc?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQelY3ekpEWW5ONGNwVEZyalMzcEJRVVJveXhOSXJKZV96VC1aTm82a3cydGdSZ0NJV182SEt0LURKR0haRm9GVzJNeTNqUVV3TkZoYmNiNlNuZm84U01kWFpvdHptUnFSek9qNEd0VTdvaHhBMHRaLUVTeGZJLW5PeWdZRk5GLTZESFAxeDNPemxHTGFlSjhmMVRyTFZRWElPNFQtTVRCUi1LMjhZZHFhd1VMTUZTcnpwcXUxazBZTWFjWVE?oc=5",
    "src": "Reuters",
-   "ts": 1798715296
+   "ts": 1798716247
   },
   {
    "h": "Copper miners rise as Trump announces tariffs on refined copper imports - Reuters",
@@ -157,24 +175,6 @@
    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOUktZmdQSmhkaWVwa2NCY3hCYzFGaGhlNnYwSW1TN0hISGduRjBIRzNkLTVyNGU0NWNkWlAydGRsVEFYTG9SbjdoMjJsOUg5QTRqdHVZS0lRYXFjUnl5VG1PYWJ3WW5Ga0dMaFlLanFPdXRzOUduWXl6cjhIS0JIck8wOWVSdEpRZEhvcUdadEFVdHVXOGt6Zms0c2VGcWtQS3dEWXdJY3FMTzRRR29GNTk1T0RGQVkybWtaRERFcmtnR1RiVDdkNUlFajh5RU82eEtxWXJzTQ?oc=5",
    "src": "Reuters",
    "ts": 1798706067
-  },
-  {
-   "h": "New York increases Times Square New Year&#39;s Eve security amid overseas conflicts - Reuters",
-   "hr": "New York increases Times Square New Year's Eve security amid overseas conflicts - Reuters",
-   "s": 2,
-   "c": "US",
-   "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
-   },
-   "tg": [
-    "Géopolitique"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQM1U0VXU3U2pqTXdpRWVsQjZ1NjlEWkx1OVRrcDhOeExIaEJOa3RvdW91eEY0dl9CNlZReE9rMjdOZzdoWUs4X1RiTUR3dnlVQ21wbW4tckZOVG9QUGZzX2FaYmZNTWktcEdfV3BOQThXdUU3SkItejViMy0wYzJFMnJoNG1oRHF3UHVpOUhxUTdyN0hKWGQ3RDV1czJNLVFJc3hFak9OZWZmaW9tUTJrckExSTAybjlwY3RTXzZBc0ljSm1mWXkxOA?oc=5",
-   "src": "Reuters",
-   "ts": 1798705394
   },
   {
    "h": "Wars, hacks and the AI race top investors&#39; 2027 geopolitical risk watchlist - Reuters",
@@ -285,8 +285,8 @@
    "ts": 1798687104
   },
   {
-   "h": "Yemen&#39;s Houthis threaten Riyadh commercial tower as Saudi Arabia intercepts missile - Reuters",
-   "hr": "Yemen's Houthis threaten Riyadh commercial tower as Saudi Arabia intercepts missile - Reuters",
+   "h": "Houthis say they attacked four Saudi sites after tanker struck at Aramco refinery - Reuters",
+   "hr": "Houthis say they attacked four Saudi sites after tanker struck at Aramco refinery - Reuters",
    "s": 2,
    "c": "US",
    "i": {
@@ -298,9 +298,9 @@
    "tg": [
     "Géopolitique"
    ],
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQelY3ekpEWW5ONGNwVEZyalMzcEJRVVJveXhOSXJKZV96VC1aTm82a3cydGdSZ0NJV182SEt0LURKR0haRm9GVzJNeTNqUVV3TkZoYmNiNlNuZm84U01kWFpvdHptUnFSek9qNEd0VTdvaHhBMHRaLUVTeGZJLW5PeWdZRk5GLTZESFAxeDNPemxHTGFlSjhmMVRyTFZRWElPNFQtTVRCUi1LMjhZZHFhd1VMTUZTcnpwcXUxazBZTWFjWVE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOVF1VjB6Skp6NGtCUVhWZ0NkQ3NqZmxVYkNpYUVXb1dGNGUxM1MwcnllcXc1cHRFSkpIbkcyWGtpMkRjc2x2NDh0bEE3NVFYQ1BhYmZ1cVl1LU00cjFjQ1hqS1FRbUxZZTc5NTdvQTlxalRYOEpBdlVLZHdMXzVTUmtCQ2hoaXQtMVlQVGo4Y1lpdEpMR08yeWNfYkNZVnBsa1pWTXpkVHNhWHFzYVQwYmhWZ2JoTFBNcFUyZjln?oc=5",
    "src": "Reuters",
-   "ts": 1798684609
+   "ts": 1798675519
   }
  ],
  "log": [
