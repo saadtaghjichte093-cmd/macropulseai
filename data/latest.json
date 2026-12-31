@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T05:53:33.453Z",
+ "updated": "2026-12-31T07:06:18.182Z",
  "quotes": {
   "AAPL": {
    "px": 339.98,
@@ -66,7 +66,25 @@
    ],
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaEI0Tk9iTHJVeGZyYlF6UUVmMkMyTWV0cWxDM1BGOHNiajQ2ZDVCbkdCenBya3dJME54Wkx1T2VkQzQzSk43UEJGbEY5XzFaLXlNWEwxNHloOC0tNDFrTDRrY1pZMkF0T1FEb19tSk13S201TTh1T1VlcmdUYzloYnNqUGxwMGZvOWtzVmdzLVFmUy1SWlBuT3FWOWJxLUFhaEJDcFpFSHJFTzNsVnc?oc=5",
    "src": "Reuters",
-   "ts": 1798688635
+   "ts": 1798696450
+  },
+  {
+   "h": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say - Reuters",
+   "hr": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
+   },
+   "tg": [
+    "Géopolitique"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOUktZmdQSmhkaWVwa2NCY3hCYzFGaGhlNnYwSW1TN0hISGduRjBIRzNkLTVyNGU0NWNkWlAydGRsVEFYTG9SbjdoMjJsOUg5QTRqdHVZS0lRYXFjUnl5VG1PYWJ3WW5Ga0dMaFlLanFPdXRzOUduWXl6cjhIS0JIck8wOWVSdEpRZEhvcUdadEFVdHVXOGt6Zms0c2VGcWtQS3dEWXdJY3FMTzRRR29GNTk1T0RGQVkybWtaRERFcmtnR1RiVDdkNUlFajh5RU82eEtxWXJzTQ?oc=5",
+   "src": "Reuters",
+   "ts": 1798696177
   },
   {
    "h": "investingLive Asia-Pacific market: US to put 15% tariff on refined copper from January 1",
@@ -269,40 +287,22 @@
    "ts": 1798651374
   },
   {
-   "h": "American commercial jets fly over Cuba en route to Jamaica, first since military strikes - Reuters",
-   "hr": "American commercial jets fly over Cuba en route to Jamaica, first since military strikes - Reuters",
+   "h": "Emerging market investor mood at 2-year low as Fed, AI fears mount, HSBC survey shows - Reuters",
+   "hr": "Emerging market investor mood at 2-year low as Fed, AI fears mount, HSBC survey shows - Reuters",
    "s": 2,
    "c": "US",
    "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
+    "tech": -2,
+    "semi": -2,
+    "auto": -2,
+    "lux": -1
    },
    "tg": [
-    "Géopolitique"
+    "Taux d'intérêt"
    ],
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQV3RLNGd2cmJVYjVVSTVqemxDWjVNSV94Y1lLY296Q1E0OGxWelZVTFdWN3JFdkwwTkhCb3owOFFVR3Q3UkFFTG9pSU1EZlNNWUdHRHVJbjBYajNfTFJjcnc4RFdHUW02SkdUeUVSRVZPbVhIR1d3VlFHNHBiQlJwVTRYU0pKZHVvUEVCUWU1MmoxcFpKcjdkdHV1T1djNTg5UURMMm5LQURNMzZoVUZ5dTRTaXk0N0ZubnJQVkFNazlKRnAxT3ExeU0xWmlSUmtLZEswTURR?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRGJhdGY1NlZXMFpDb2Y1M2R4aG04TmxmRExPeENMUGVGcGZaSWVrZ1U1aU1CblRNWktfUzBYSEJVS2pMdUphazhybjdNUHg1anZ3NURzUXNxbnh5SjhBMXdMRHdVWXRzQmxVS1dpU2NkTWlxeWRrWVJZR0lqU1RHQ0lnRGN4ZUJJMWY0Z0xqNDZsb1NFaDBQTDVEd3V2SlRsUUlVSGg1ODM3bUpnb3pxQ3hzSVVqTEJUUkRRZnRWMHEzenhzcFFr?oc=5",
    "src": "Reuters",
-   "ts": 1798647572
-  },
-  {
-   "h": "Spain arrests man suspected of AI-powered cyberattack on traffic authority - Reuters",
-   "hr": "Spain arrests man suspected of AI-powered cyberattack on traffic authority - Reuters",
-   "s": 2,
-   "c": "US",
-   "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
-   },
-   "tg": [
-    "Géopolitique"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSUNzMklHNWJyVVlWSDlTbFdhYXpCSUdsOEd2M0dzRzdWQ2Y5WkFLWGNYc3o2VENDQzdKVUI3R3BjYWtYeldFVk14c01OdU9UTWdHV05MRnVvSDV3WW1vLXM2ZTJ1bUk3d0xuUWExZGtLRFRWZE5OSjlLTi1FUkVicUx1ZXBVWkJUaWVLbHZac0w2bkxBR05ZdmkwUVZpNkUxcW5XTkpOVXJTdzRkd1o5M18zVzIxQQ?oc=5",
-   "src": "Reuters",
-   "ts": 1798643630
+   "ts": 1798649146
   }
  ],
  "log": [
