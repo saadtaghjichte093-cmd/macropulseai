@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T22:39:08.538Z",
+ "updated": "2026-12-31T23:36:20.675Z",
  "quotes": {
   "AAPL": {
    "px": 337.33,
@@ -67,6 +67,24 @@
    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOUktZmdQSmhkaWVwa2NCY3hCYzFGaGhlNnYwSW1TN0hISGduRjBIRzNkLTVyNGU0NWNkWlAydGRsVEFYTG9SbjdoMjJsOUg5QTRqdHVZS0lRYXFjUnl5VG1PYWJ3WW5Ga0dMaFlLanFPdXRzOUduWXl6cjhIS0JIck8wOWVSdEpRZEhvcUdadEFVdHVXOGt6Zms0c2VGcWtQS3dEWXdJY3FMTzRRR29GNTk1T0RGQVkybWtaRERFcmtnR1RiVDdkNUlFajh5RU82eEtxWXJzTQ?oc=5",
    "src": "Reuters",
    "ts": 1798754972
+  },
+  {
+   "h": "It&#39;s a Wrap: 2026 — The year inflation returned, yields surged and the AI trade lost its momentum",
+   "hr": "It's a Wrap: 2026 — The year inflation returned, yields surged and the AI trade lost its momentum",
+   "s": 1,
+   "c": "US",
+   "i": {
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
+   },
+   "tg": [
+    "Inflation"
+   ],
+   "url": "https://investinglive.com/news/it-s-a-wrap-2026-the-year-inflation-returned-yields-surged-and-the-ai-trade-lost-its-momentum/",
+   "src": "Forexlive",
+   "ts": 1798754537
   },
   {
    "h": "Iran says it is ready for renewed war as Trump weighs resuming strikes - Reuters",
@@ -140,24 +158,6 @@
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTFRvOTJDZmJIemJfN0M3OHNkaWNsZmExUklvWUxuRGN2RmNnNmpTVzVjQUVORE54UnNkN0tsZHRoejhkYjdGWnJjT2ZvRFlJZDJ3Z1Y1S1lNS3F1OElTX3Qzc0pmcmttMmF5NHhkand4MHFlR1UxOWwwcXdtbzRqV0ljMVctYlRES2Q2ZEttMnVpdmVWTXBqd2JwalFtN2RuY1JnbXd4cUhZWGpYVFE?oc=5",
    "src": "Reuters",
    "ts": 1798744848
-  },
-  {
-   "h": "US yields surge in 2026 as the Fed/Markets gets it wrong",
-   "hr": "US yields surge in 2026 as the Fed/Markets gets it wrong",
-   "s": 2,
-   "c": "US",
-   "i": {
-    "tech": 2,
-    "semi": 2,
-    "auto": 2,
-    "lux": 1
-   },
-   "tg": [
-    "Taux d'intérêt"
-   ],
-   "url": "https://investinglive.com/news/us-yields-surge-in-2026-as-the-fed-markets-gets-it-wrong/",
-   "src": "Forexlive",
-   "ts": 1798744253
   },
   {
    "h": "UN rights chief urges probe of strike in Sudan that killed Al Jazeera cameraman - Reuters",
