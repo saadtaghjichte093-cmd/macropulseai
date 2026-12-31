@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T11:44:34.447Z",
+ "updated": "2026-12-31T12:53:53.549Z",
  "quotes": {
   "AAPL": {
    "px": 339.98,
@@ -84,7 +84,7 @@
    ],
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
    "src": "Reuters",
-   "ts": 1798713750
+   "ts": 1798714562
   },
   {
    "h": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say - Reuters",
@@ -177,6 +177,24 @@
    "ts": 1798698622
   },
   {
+   "h": "Stocks drift, dollar stands tall as AI worries loom over 2027 - Reuters",
+   "hr": "Stocks drift, dollar stands tall as AI worries loom over 2027 - Reuters",
+   "s": 1,
+   "c": "US",
+   "i": {
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
+   },
+   "tg": [
+    "Devises"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWlWNlRCQmtCM2ZVcUh1UXFremZKQUFPVk5DUHBBOTVWVnp6QkR3TEpsdmFmc1JNR3N1UEZWV0hPcnRYQlhKVTYyTUI1ZXNFVEVETXdrZnhXcEpONWJtUVJrSnlnZ3FsaVB1eVR4YVJrUmNPSEhVU3BValJTOVB4ZlQ4bw?oc=5",
+   "src": "Reuters",
+   "ts": 1798693861
+  },
+  {
    "h": "Cambodia detains North Korean on $1.2 billion cryptocurrency fraud charges - Reuters",
    "hr": "Cambodia detains North Korean on $1.2 billion cryptocurrency fraud charges - Reuters",
    "s": 1,
@@ -193,6 +211,24 @@
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeUcxMm1BNy13RDBOaWJrMlhQQ0F2RXc2MlJHTjBrRU9ud25OTkc1SzJJdFNKTFZmdHh3bTBfdkpSVURReGNZZmlsWjlUbkpka2FzNEk2NXhPX3JoVzhVTFRGV3VmTXd3WGk3cnBuei12RndCZF92THNzVUQ4R3pqbVJURjRsVUZ5N3RNU3VITklpaUVnWWRDbFhPWDZiZHFpZ2oxSHIzV2ZtTHc5YWdySmdIcFU0c3EzMTBXV2twdm96dw?oc=5",
    "src": "Reuters",
    "ts": 1798692681
+  },
+  {
+   "h": "Al Jazeera says cameraman killed in drone attack on hotel in eastern Sudan - Reuters",
+   "hr": "Al Jazeera says cameraman killed in drone attack on hotel in eastern Sudan - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": -2,
+    "semi": -2,
+    "auto": -2,
+    "lux": -2
+   },
+   "tg": [
+    "Géopolitique"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbzVuc1JieGJKbnh1bDRyU0M4blUtSG1GcFNuN0JXak1fRDZUTTJLUjhqUHJ4bGZmTVB6NGVDbUdIOFlfLTZuSTRUakIyYU9zNEthWTRKTUs4THlkcmlmTk9BT1N2OEt3WnA3VVRITFpHTklqVThISTdPRmtBZ1d2N0NIRENKMUNuVTBLU09wTHpSMFNIb0lPYWZBQ3F4THVWZUZTM0ZESnFoUEl0Z1pCU0lrdU9ORTEweGF0RnpjRTc?oc=5",
+   "src": "Reuters",
+   "ts": 1798689885
   },
   {
    "h": "China&#39;s factory slump persists in December as demand sags - Reuters",
@@ -265,44 +301,6 @@
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOVF1VjB6Skp6NGtCUVhWZ0NkQ3NqZmxVYkNpYUVXb1dGNGUxM1MwcnllcXc1cHRFSkpIbkcyWGtpMkRjc2x2NDh0bEE3NVFYQ1BhYmZ1cVl1LU00cjFjQ1hqS1FRbUxZZTc5NTdvQTlxalRYOEpBdlVLZHdMXzVTUmtCQ2hoaXQtMVlQVGo4Y1lpdEpMR08yeWNfYkNZVnBsa1pWTXpkVHNhWHFzYVQwYmhWZ2JoTFBNcFUyZjln?oc=5",
    "src": "Reuters",
    "ts": 1798675519
-  },
-  {
-   "h": "Agency Information Collection Activities; Proposed eCollection eComments Requested; Extension Without Change of a Previously Approved Collection; Title-Application for Permit To Export Controlled Substances, Application for Permit To Export Controlled Substances for Subsequent Reexport; DEA Form 161, 161R, 161R-EEA",
-   "hr": "Agency Information Collection Activities; Proposed eCollection eComments Requested; Extension Without Change of a Previously Approved Collection; Title-Application for Permit To Export Controlled Substances, Application for Permit To Export Controlled Substances for Subsequent Reexport; DEA Form 161, 161R, 161R-EEA",
-   "s": 2,
-   "c": "US",
-   "i": {
-    "tech": 2,
-    "semi": 2,
-    "auto": 2,
-    "lux": 2
-   },
-   "tg": [
-    "Guerre commerciale",
-    "Géopolitique"
-   ],
-   "url": "https://www.federalregister.gov/documents/2026/12/31/2026-26639/agency-information-collection-activities-proposed-ecollection-ecomments-requested-extension-without",
-   "src": "Federal Register",
-   "ts": 1798675200
-  },
-  {
-   "h": "Agency Information Collection Activities; Proposed eCollection eComments Requested; Extension of a Previously Approved Collection; Title-Regulated Transactions in Tableting/Encapsulating Machines",
-   "hr": "Agency Information Collection Activities; Proposed eCollection eComments Requested; Extension of a Previously Approved Collection; Title-Regulated Transactions in Tableting/Encapsulating Machines",
-   "s": 2,
-   "c": "US",
-   "i": {
-    "tech": 2,
-    "semi": 2,
-    "auto": 2,
-    "lux": 1
-   },
-   "tg": [
-    "Géopolitique",
-    "Réglementation"
-   ],
-   "url": "https://www.federalregister.gov/documents/2026/12/31/2026-26637/agency-information-collection-activities-proposed-ecollection-ecomments-requested-extension-of-a",
-   "src": "Federal Register",
-   "ts": 1798675200
   }
  ],
  "log": [
