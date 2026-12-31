@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-31T18:46:21.830Z",
+ "updated": "2026-12-31T19:44:25.533Z",
  "quotes": {
   "AAPL": {
-   "px": 336.6,
-   "ch": -0.99,
+   "px": 336.66,
+   "ch": -0.98,
    "pc": 339.98
   },
   "TSLA": {
-   "px": 385.9,
-   "ch": -0.42,
+   "px": 388.09,
+   "ch": 0.14,
    "pc": 387.54
   },
   "NVDA": {
-   "px": 134.39,
-   "ch": -1.67,
+   "px": 134.2,
+   "ch": -1.81,
    "pc": 136.67
   },
   "TSM": {
-   "px": 337.73,
-   "ch": -1.07,
+   "px": 337.26,
+   "ch": -1.21,
    "pc": 341.38
   }
  },
@@ -51,6 +51,24 @@
  },
  "feed": [
   {
+   "h": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say - Reuters",
+   "hr": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
+   },
+   "tg": [
+    "Géopolitique"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOUktZmdQSmhkaWVwa2NCY3hCYzFGaGhlNnYwSW1TN0hISGduRjBIRzNkLTVyNGU0NWNkWlAydGRsVEFYTG9SbjdoMjJsOUg5QTRqdHVZS0lRYXFjUnl5VG1PYWJ3WW5Ga0dMaFlLanFPdXRzOUduWXl6cjhIS0JIck8wOWVSdEpRZEhvcUdadEFVdHVXOGt6Zms0c2VGcWtQS3dEWXdJY3FMTzRRR29GNTk1T0RGQVkybWtaRERFcmtnR1RiVDdkNUlFajh5RU82eEtxWXJzTQ?oc=5",
+   "src": "Reuters",
+   "ts": 1798744795
+  },
+  {
    "h": "Iran says it is ready for renewed war as Trump weighs resuming strikes - Reuters",
    "hr": "Iran says it is ready for renewed war as Trump weighs resuming strikes - Reuters",
    "s": 3,
@@ -66,7 +84,7 @@
    ],
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
    "src": "Reuters",
-   "ts": 1798738917
+   "ts": 1798742951
   },
   {
    "h": "Wars, hacks and the AI race top investors&#39; 2027 geopolitical risk watchlist - Reuters",
@@ -87,8 +105,8 @@
    "ts": 1798738849
   },
   {
-   "h": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say - Reuters",
-   "hr": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say - Reuters",
+   "h": "Oil and copper jump as Trump imposes tariffs, US stocks pull back - Reuters",
+   "hr": "Oil and copper jump as Trump imposes tariffs, US stocks pull back - Reuters",
    "s": 2,
    "c": "US",
    "i": {
@@ -98,11 +116,11 @@
     "lux": 0
    },
    "tg": [
-    "Géopolitique"
+    "Guerre commerciale"
    ],
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOUktZmdQSmhkaWVwa2NCY3hCYzFGaGhlNnYwSW1TN0hISGduRjBIRzNkLTVyNGU0NWNkWlAydGRsVEFYTG9SbjdoMjJsOUg5QTRqdHVZS0lRYXFjUnl5VG1PYWJ3WW5Ga0dMaFlLanFPdXRzOUduWXl6cjhIS0JIck8wOWVSdEpRZEhvcUdadEFVdHVXOGt6Zms0c2VGcWtQS3dEWXdJY3FMTzRRR29GNTk1T0RGQVkybWtaRERFcmtnR1RiVDdkNUlFajh5RU82eEtxWXJzTQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWlWNlRCQmtCM2ZVcUh1UXFremZKQUFPVk5DUHBBOTVWVnp6QkR3TEpsdmFmc1JNR3N1UEZWV0hPcnRYQlhKVTYyTUI1ZXNFVEVETXdrZnhXcEpONWJtUVJrSnlnZ3FsaVB1eVR4YVJrUmNPSEhVU3BValJTOVB4ZlQ4bw?oc=5",
    "src": "Reuters",
-   "ts": 1798738814
+   "ts": 1798738699
   },
   {
    "h": "UN rights chief urges probe of strike in Sudan that killed Al Jazeera cameraman - Reuters",
@@ -139,24 +157,6 @@
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5",
    "src": "Reuters",
    "ts": 1798729324
-  },
-  {
-   "h": "Oil and copper jump as Trump imposes tariffs and Iran speculation grows - Reuters",
-   "hr": "Oil and copper jump as Trump imposes tariffs and Iran speculation grows - Reuters",
-   "s": 2,
-   "c": "US",
-   "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
-   },
-   "tg": [
-    "Guerre commerciale"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWlWNlRCQmtCM2ZVcUh1UXFremZKQUFPVk5DUHBBOTVWVnp6QkR3TEpsdmFmc1JNR3N1UEZWV0hPcnRYQlhKVTYyTUI1ZXNFVEVETXdrZnhXcEpONWJtUVJrSnlnZ3FsaVB1eVR4YVJrUmNPSEhVU3BValJTOVB4ZlQ4bw?oc=5",
-   "src": "Reuters",
-   "ts": 1798726525
   },
   {
    "h": "Fed rate hike fears drag gold towards worst annual loss since 2013 - Reuters",
