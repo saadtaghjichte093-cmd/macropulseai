@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-31T20:39:40.661Z",
+ "updated": "2026-12-31T21:37:48.466Z",
  "quotes": {
   "AAPL": {
-   "px": 337.32,
+   "px": 337.33,
    "ch": -0.78,
    "pc": 339.98
   },
   "TSLA": {
-   "px": 391.76,
-   "ch": 1.09,
+   "px": 389.99,
+   "ch": 0.63,
    "pc": 387.54
   },
   "NVDA": {
-   "px": 134.79,
-   "ch": -1.38,
+   "px": 134.85,
+   "ch": -1.33,
    "pc": 136.67
   },
   "TSM": {
-   "px": 339.65,
-   "ch": -0.51,
+   "px": 339.09,
+   "ch": -0.67,
    "pc": 341.38
   }
  },
@@ -69,6 +69,61 @@
    "ts": 1798748115
   },
   {
+   "h": "Dollar posts best year in a decade - Reuters",
+   "hr": "Dollar posts best year in a decade - Reuters",
+   "s": 1,
+   "c": "US",
+   "i": {
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
+   },
+   "tg": [
+    "Devises"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9xYkRGMk0zUFF1WFROX2QxZzVQeWRtSmtIMnoyRkRVU2FQWHBwVnU1MG5TMm0ybkdfM05aM3R4VlRienJzNWMwRnE1ZV9vbVJGVFMxZjdaWDM1LTJ0elI0VDJ3NVFQTU9zSDdNV2ctazNPeDBRbFBRRVJB?oc=5",
+   "src": "Reuters",
+   "ts": 1798746761
+  },
+  {
+   "h": "Iran says it is ready for renewed war as Trump weighs resuming strikes - Reuters",
+   "hr": "Iran says it is ready for renewed war as Trump weighs resuming strikes - Reuters",
+   "s": 3,
+   "c": "US",
+   "i": {
+    "tech": -2,
+    "semi": -3,
+    "auto": -2,
+    "lux": -2
+   },
+   "tg": [
+    "Géopolitique"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
+   "src": "Reuters",
+   "ts": 1798746219
+  },
+  {
+   "h": "Traders expect three Fed rate hikes by June as inflation risks rise - Reuters",
+   "hr": "Traders expect three Fed rate hikes by June as inflation risks rise - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": -2,
+    "semi": -2,
+    "auto": -2,
+    "lux": -2
+   },
+   "tg": [
+    "Taux d'intérêt",
+    "Inflation"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTFRvOTJDZmJIemJfN0M3OHNkaWNsZmExUklvWUxuRGN2RmNnNmpTVzVjQUVORE54UnNkN0tsZHRoejhkYjdGWnJjT2ZvRFlJZDJ3Z1Y1S1lNS3F1OElTX3Qzc0pmcmttMmF5NHhkand4MHFlR1UxOWwwcXdtbzRqV0ljMVctYlRES2Q2ZEttMnVpdmVWTXBqd2JwalFtN2RuY1JnbXd4cUhZWGpYVFE?oc=5",
+   "src": "Reuters",
+   "ts": 1798744848
+  },
+  {
    "h": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say - Reuters",
    "hr": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say - Reuters",
    "s": 2,
@@ -103,24 +158,6 @@
    "url": "https://investinglive.com/news/us-yields-surge-in-2026-as-the-fed-markets-gets-it-wrong/",
    "src": "Forexlive",
    "ts": 1798744253
-  },
-  {
-   "h": "Iran says it is ready for renewed war as Trump weighs resuming strikes - Reuters",
-   "hr": "Iran says it is ready for renewed war as Trump weighs resuming strikes - Reuters",
-   "s": 3,
-   "c": "US",
-   "i": {
-    "tech": -2,
-    "semi": -3,
-    "auto": -2,
-    "lux": -2
-   },
-   "tg": [
-    "Géopolitique"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
-   "src": "Reuters",
-   "ts": 1798742951
   },
   {
    "h": "UN rights chief urges probe of strike in Sudan that killed Al Jazeera cameraman - Reuters",
@@ -175,24 +212,6 @@
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWlWNlRCQmtCM2ZVcUh1UXFremZKQUFPVk5DUHBBOTVWVnp6QkR3TEpsdmFmc1JNR3N1UEZWV0hPcnRYQlhKVTYyTUI1ZXNFVEVETXdrZnhXcEpONWJtUVJrSnlnZ3FsaVB1eVR4YVJrUmNPSEhVU3BValJTOVB4ZlQ4bw?oc=5",
    "src": "Reuters",
    "ts": 1798738699
-  },
-  {
-   "h": "Wall St set for weakest year since 2022 as AI jitters, rate hikes weigh - Reuters",
-   "hr": "Wall St set for weakest year since 2022 as AI jitters, rate hikes weigh - Reuters",
-   "s": 2,
-   "c": "US",
-   "i": {
-    "tech": -4,
-    "semi": -4,
-    "auto": -4,
-    "lux": -3
-   },
-   "tg": [
-    "Taux d'intérêt"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5",
-   "src": "Reuters",
-   "ts": 1798737283
   },
   {
    "h": "PODCAST: Luxury gaffes, copper tariffs, Epstein and Dune III - Reuters",
@@ -283,24 +302,6 @@
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYXZ1OV8tQXdCVlppMldZTXpOc2UwQWFWMnI3TlcwWEhTOE9pRXpTWWNMa1hhWlJSaUJNT2Jtd0VFY1VLbXE1QUpvaTlQWG1pc0RLQXNYeGRUX1pQa193RlI5VEZaUThDeDV0QlhxUElKUzRMYVo4a2xRQnZ0d3lVOUdFSUtBZkZ4ak5EUUFKMnk5V3NFdUZhOWwtRGpURURSMUJv?oc=5",
    "src": "Reuters",
    "ts": 1798704791
-  },
-  {
-   "h": "Cambodia detains North Korean on $1.2 billion cryptocurrency fraud charges - Reuters",
-   "hr": "Cambodia detains North Korean on $1.2 billion cryptocurrency fraud charges - Reuters",
-   "s": 1,
-   "c": "US",
-   "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
-   },
-   "tg": [
-    "Devises"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeUcxMm1BNy13RDBOaWJrMlhQQ0F2RXc2MlJHTjBrRU9ud25OTkc1SzJJdFNKTFZmdHh3bTBfdkpSVURReGNZZmlsWjlUbkpka2FzNEk2NXhPX3JoVzhVTFRGV3VmTXd3WGk3cnBuei12RndCZF92THNzVUQ4R3pqbVJURjRsVUZ5N3RNU3VITklpaUVnWWRDbFhPWDZiZHFpZ2oxSHIzV2ZtTHc5YWdySmdIcFU0c3EzMTBXV2twdm96dw?oc=5",
-   "src": "Reuters",
-   "ts": 1798692681
   }
  ],
  "log": [
