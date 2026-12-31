@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T03:52:08.221Z",
+ "updated": "2026-12-31T04:56:02.093Z",
  "quotes": {
   "AAPL": {
    "px": 339.98,
@@ -50,6 +50,24 @@
   }
  },
  "feed": [
+  {
+   "h": "Gold heads for worst year since 2013 as rate hikes dim its shine - Reuters",
+   "hr": "Gold heads for worst year since 2013 as rate hikes dim its shine - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": -4,
+    "semi": -4,
+    "auto": -4,
+    "lux": -3
+   },
+   "tg": [
+    "Taux d'intérêt"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaEI0Tk9iTHJVeGZyYlF6UUVmMkMyTWV0cWxDM1BGOHNiajQ2ZDVCbkdCenBya3dJME54Wkx1T2VkQzQzSk43UEJGbEY5XzFaLXlNWEwxNHloOC0tNDFrTDRrY1pZMkF0T1FEb19tSk13S201TTh1T1VlcmdUYzloYnNqUGxwMGZvOWtzVmdzLVFmUy1SWlBuT3FWOWJxLUFhaEJDcFpFSHJFTzNsVnc?oc=5",
+   "src": "Reuters",
+   "ts": 1798688635
+  },
   {
    "h": "investingLive Asia-Pacific market: US to put 15% tariff on refined copper from January 1",
    "hr": "investingLive Asia-Pacific market: US to put 15% tariff on refined copper from January 1",
@@ -285,24 +303,6 @@
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSUNzMklHNWJyVVlWSDlTbFdhYXpCSUdsOEd2M0dzRzdWQ2Y5WkFLWGNYc3o2VENDQzdKVUI3R3BjYWtYeldFVk14c01OdU9UTWdHV05MRnVvSDV3WW1vLXM2ZTJ1bUk3d0xuUWExZGtLRFRWZE5OSjlLTi1FUkVicUx1ZXBVWkJUaWVLbHZac0w2bkxBR05ZdmkwUVZpNkUxcW5XTkpOVXJTdzRkd1o5M18zVzIxQQ?oc=5",
    "src": "Reuters",
    "ts": 1798643630
-  },
-  {
-   "h": "Airlines suspend flights to Cuba following US military strikes - Reuters",
-   "hr": "Airlines suspend flights to Cuba following US military strikes - Reuters",
-   "s": 2,
-   "c": "US",
-   "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
-   },
-   "tg": [
-    "Géopolitique"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaXBnV0p0UkFRUEJSeURsZm0yYlFQeXRJbHdkWmVPWnYxbWw3dU0zOXZyUEhwZXg4aTA1Q2NrWjdwcW5iRERKRGlubjVzNkhVTkdXajRRQ1ZQYnlSQTFFQ21Kazk3T0ZZYkZmUC1nd2dndDdGVWc0bVVBNjJpOFJqQnVsQm1XYUljMXhuYkkxNzFPajdzSjdvd3NLRGRHUEZ4U0ZfcEE1STNRWTV0M2tv?oc=5",
-   "src": "Reuters",
-   "ts": 1798642677
   }
  ],
  "log": [
