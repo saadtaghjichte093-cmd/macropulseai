@@ -1,24 +1,24 @@
 {
- "updated": "2027-01-01T13:56:07.698Z",
+ "updated": "2027-01-01T14:50:47.092Z",
  "quotes": {
   "AAPL": {
-   "px": 337.33,
-   "ch": -0.78,
+   "px": 337.37,
+   "ch": -0.77,
    "pc": 339.98
   },
   "TSLA": {
-   "px": 389.99,
-   "ch": 0.63,
+   "px": 390.03,
+   "ch": 0.64,
    "pc": 387.54
   },
   "NVDA": {
-   "px": 134.85,
-   "ch": -1.33,
+   "px": 134.88,
+   "ch": -1.31,
    "pc": 136.67
   },
   "TSM": {
-   "px": 339.09,
-   "ch": -0.67,
+   "px": 339.13,
+   "ch": -0.66,
    "pc": 341.38
   }
  },
@@ -50,6 +50,24 @@
   }
  },
  "feed": [
+  {
+   "h": "Pope Leo urges Mozambique to protect Christians after deadly attacks - Reuters",
+   "hr": "Pope Leo urges Mozambique to protect Christians after deadly attacks - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
+   },
+   "tg": [
+    "Géopolitique"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV0FyUjVvbjdjV1NsMUNYNkFfQ2Y0V0VBM1BqNjJNeGhGYVVsb29BQzFsamV2NlI2NllBU0xHY2psMjNhMlpTTDBOSGFSdE03S1NPSWwxX3dqZlp5ZDNkVzRwWUhyTTI1M2M0aHNPREc5OUkwX1BtYTZCYjE5Umw4MEVlaUEzazRpRExqTDJYYWlTMFJucnV0WWUxQllrTEVzV0ZjSmJQUjVBRnpFUU5WWjJmMzc?oc=5",
+   "src": "Reuters",
+   "ts": 1798804904
+  },
   {
    "h": "Indian shares end the week little changed; oil, Fed dent risk appetite - Reuters",
    "hr": "Indian shares end the week little changed; oil, Fed dent risk appetite - Reuters",
@@ -85,24 +103,6 @@
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVFlLbzBYa2V1a25GSjNMR21EeXdaVHRkMkFnQnRfYTdWd1Z4YmZlWGlFWUtLemF4QXNrTFg2dmh5U08wNHljejd4eUw4aGhHRjBlQTRTZW94SlFqRGR4WUFqT0FKRmI1Z3FRRm0tcENQVUg2VF9HQ3c1a1JGX1ZCMlNGa1ltQlI2aDh3QTFiZ3kwV3BuZUdrSUg3dlJiLTFnZHFjNVlzdVZ2VUdzaE13akQ3ek8?oc=5",
    "src": "Reuters",
    "ts": 1798797923
-  },
-  {
-   "h": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say - Reuters",
-   "hr": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say - Reuters",
-   "s": 2,
-   "c": "US",
-   "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
-   },
-   "tg": [
-    "Géopolitique"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOUktZmdQSmhkaWVwa2NCY3hCYzFGaGhlNnYwSW1TN0hISGduRjBIRzNkLTVyNGU0NWNkWlAydGRsVEFYTG9SbjdoMjJsOUg5QTRqdHVZS0lRYXFjUnl5VG1PYWJ3WW5Ga0dMaFlLanFPdXRzOUduWXl6cjhIS0JIck8wOWVSdEpRZEhvcUdadEFVdHVXOGt6Zms0c2VGcWtQS3dEWXdJY3FMTzRRR29GNTk1T0RGQVkybWtaRERFcmtnR1RiVDdkNUlFajh5RU82eEtxWXJzTQ?oc=5",
-   "src": "Reuters",
-   "ts": 1798792951
   },
   {
    "h": "It&#39;s a Wrap: 2026 — The year inflation returned, yields surged and the AI trade lost its momentum",
@@ -176,6 +176,24 @@
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbzVuc1JieGJKbnh1bDRyU0M4blUtSG1GcFNuN0JXak1fRDZUTTJLUjhqUHJ4bGZmTVB6NGVDbUdIOFlfLTZuSTRUakIyYU9zNEthWTRKTUs4THlkcmlmTk9BT1N2OEt3WnA3VVRITFpHTklqVThISTdPRmtBZ1d2N0NIRENKMUNuVTBLU09wTHpSMFNIb0lPYWZBQ3F4THVWZUZTM0ZESnFoUEl0Z1pCU0lrdU9ORTEweGF0RnpjRTc?oc=5",
    "src": "Reuters",
    "ts": 1798738936
+  },
+  {
+   "h": "Wars, hacks and the AI race top investors&#39; 2027 geopolitical risk watchlist - Reuters",
+   "hr": "Wars, hacks and the AI race top investors' 2027 geopolitical risk watchlist - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
+   },
+   "tg": [
+    "Géopolitique"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMUtqc3J1d0VHZlZDOFFQdnI1WVVqODNwa2tNR3l3ZkU2Uk01LV9GXzdLX3MyV19xRGliN1N0emZSMHpkUUNRN2g5NmZaX2xGdGNfcXdoTEFHbG9WTDV2U0IyUTl1NXN4bmdScU8tbUJqYTA3QzcyVVVyamotSHhETUhVdTFlU09GOU5Na3lnZG5qWnBCVGNveEttYnB3TnB3dTJlcmpDdzZQc1JTZWJhd1JBMA?oc=5",
+   "src": "Reuters",
+   "ts": 1798738849
   },
   {
    "h": "Oil and copper jump as Trump imposes tariffs, US stocks pull back - Reuters",
@@ -284,24 +302,6 @@
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWHpjTVk2d0kwX2Y1TzM3Tk81T3NvdjN6bTlJZUlCTndOaTFfandubkdKeV9KOEN2MHE0b0pxZ3ZLWUJJVFZkR1lIYUpVZDJfeXNVcjRMcHZMdjUyODI3dC1Ddi1oakYzLTZzbk15ZGU2LW5ieFRLZThaUzU4NGhUbldOYk1FeEd2UXNIUUNlN2o0cUJ6MVVwaW9UdGZIWGUwSThzUl8xVk44RU82VmNJdUh3?oc=5",
    "src": "Reuters",
    "ts": 1798711142
-  },
-  {
-   "h": "Reaction to US imposing import tariffs on refined copper - Reuters",
-   "hr": "Reaction to US imposing import tariffs on refined copper - Reuters",
-   "s": 2,
-   "c": "US",
-   "i": {
-    "tech": -2,
-    "semi": -3,
-    "auto": -2,
-    "lux": -1
-   },
-   "tg": [
-    "Guerre commerciale"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYXZ1OV8tQXdCVlppMldZTXpOc2UwQWFWMnI3TlcwWEhTOE9pRXpTWWNMa1hhWlJSaUJNT2Jtd0VFY1VLbXE1QUpvaTlQWG1pc0RLQXNYeGRUX1pQa193RlI5VEZaUThDeDV0QlhxUElKUzRMYVo4a2xRQnZ0d3lVOUdFSUtBZkZ4ak5EUUFKMnk5V3NFdUZhOWwtRGpURURSMUJv?oc=5",
-   "src": "Reuters",
-   "ts": 1798704791
   }
  ],
  "log": [
