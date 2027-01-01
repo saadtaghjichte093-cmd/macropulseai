@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T02:06:09.717Z",
+ "updated": "2027-01-01T02:54:48.257Z",
  "quotes": {
   "AAPL": {
    "px": 337.33,
@@ -103,24 +103,6 @@
    "url": "https://investinglive.com/news/it-s-a-wrap-2026-the-year-inflation-returned-yields-surged-and-the-ai-trade-lost-its-momentum/",
    "src": "Forexlive",
    "ts": 1798754537
-  },
-  {
-   "h": "New York increases Times Square New Year&#39;s Eve security amid overseas conflicts - Reuters",
-   "hr": "New York increases Times Square New Year's Eve security amid overseas conflicts - Reuters",
-   "s": 2,
-   "c": "US",
-   "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
-   },
-   "tg": [
-    "Géopolitique"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQM1U0VXU3U2pqTXdpRWVsQjZ1NjlEWkx1OVRrcDhOeExIaEJOa3RvdW91eEY0dl9CNlZReE9rMjdOZzdoWUs4X1RiTUR3dnlVQ21wbW4tckZOVG9QUGZzX2FaYmZNTWktcEdfV3BOQThXdUU3SkItejViMy0wYzJFMnJoNG1oRHF3UHVpOUhxUTdyN0hKWGQ3RDV1czJNLVFJc3hFak9OZWZmaW9tUTJrckExSTAybjlwY3RTXzZBc0ljSm1mWXkxOA?oc=5",
-   "src": "Reuters",
-   "ts": 1798748115
   },
   {
    "h": "Dollar posts best year in a decade - Reuters",
@@ -302,6 +284,24 @@
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYXZ1OV8tQXdCVlppMldZTXpOc2UwQWFWMnI3TlcwWEhTOE9pRXpTWWNMa1hhWlJSaUJNT2Jtd0VFY1VLbXE1QUpvaTlQWG1pc0RLQXNYeGRUX1pQa193RlI5VEZaUThDeDV0QlhxUElKUzRMYVo4a2xRQnZ0d3lVOUdFSUtBZkZ4ak5EUUFKMnk5V3NFdUZhOWwtRGpURURSMUJv?oc=5",
    "src": "Reuters",
    "ts": 1798704791
+  },
+  {
+   "h": "Cambodia detains North Korean on $1.2 billion cryptocurrency fraud charges - Reuters",
+   "hr": "Cambodia detains North Korean on $1.2 billion cryptocurrency fraud charges - Reuters",
+   "s": 1,
+   "c": "US",
+   "i": {
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
+   },
+   "tg": [
+    "Devises"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeUcxMm1BNy13RDBOaWJrMlhQQ0F2RXc2MlJHTjBrRU9ud25OTkc1SzJJdFNKTFZmdHh3bTBfdkpSVURReGNZZmlsWjlUbkpka2FzNEk2NXhPX3JoVzhVTFRGV3VmTXd3WGk3cnBuei12RndCZF92THNzVUQ4R3pqbVJURjRsVUZ5N3RNU3VITklpaUVnWWRDbFhPWDZiZHFpZ2oxSHIzV2ZtTHc5YWdySmdIcFU0c3EzMTBXV2twdm96dw?oc=5",
+   "src": "Reuters",
+   "ts": 1798692681
   }
  ],
  "log": [
