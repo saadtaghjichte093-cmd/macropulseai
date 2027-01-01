@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T08:51:41.774Z",
+ "updated": "2027-01-01T09:49:54.450Z",
  "quotes": {
   "AAPL": {
    "px": 337.33,
@@ -50,6 +50,24 @@
   }
  },
  "feed": [
+  {
+   "h": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say - Reuters",
+   "hr": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
+   },
+   "tg": [
+    "Géopolitique"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOUktZmdQSmhkaWVwa2NCY3hCYzFGaGhlNnYwSW1TN0hISGduRjBIRzNkLTVyNGU0NWNkWlAydGRsVEFYTG9SbjdoMjJsOUg5QTRqdHVZS0lRYXFjUnl5VG1PYWJ3WW5Ga0dMaFlLanFPdXRzOUduWXl6cjhIS0JIck8wOWVSdEpRZEhvcUdadEFVdHVXOGt6Zms0c2VGcWtQS3dEWXdJY3FMTzRRR29GNTk1T0RGQVkybWtaRERFcmtnR1RiVDdkNUlFajh5RU82eEtxWXJzTQ?oc=5",
+   "src": "Reuters",
+   "ts": 1798792951
+  },
   {
    "h": "It&#39;s a Wrap: 2026 — The year inflation returned, yields surged and the AI trade lost its momentum",
    "hr": "It's a Wrap: 2026 — The year inflation returned, yields surged and the AI trade lost its momentum",
@@ -248,24 +266,6 @@
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYXZ1OV8tQXdCVlppMldZTXpOc2UwQWFWMnI3TlcwWEhTOE9pRXpTWWNMa1hhWlJSaUJNT2Jtd0VFY1VLbXE1QUpvaTlQWG1pc0RLQXNYeGRUX1pQa193RlI5VEZaUThDeDV0QlhxUElKUzRMYVo4a2xRQnZ0d3lVOUdFSUtBZkZ4ak5EUUFKMnk5V3NFdUZhOWwtRGpURURSMUJv?oc=5",
    "src": "Reuters",
    "ts": 1798704791
-  },
-  {
-   "h": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say - Reuters",
-   "hr": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say - Reuters",
-   "s": 2,
-   "c": "US",
-   "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
-   },
-   "tg": [
-    "Géopolitique"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOUktZmdQSmhkaWVwa2NCY3hCYzFGaGhlNnYwSW1TN0hISGduRjBIRzNkLTVyNGU0NWNkWlAydGRsVEFYTG9SbjdoMjJsOUg5QTRqdHVZS0lRYXFjUnl5VG1PYWJ3WW5Ga0dMaFlLanFPdXRzOUduWXl6cjhIS0JIck8wOWVSdEpRZEhvcUdadEFVdHVXOGt6Zms0c2VGcWtQS3dEWXdJY3FMTzRRR29GNTk1T0RGQVkybWtaRERFcmtnR1RiVDdkNUlFajh5RU82eEtxWXJzTQ?oc=5",
-   "src": "Reuters",
-   "ts": 1798695120
   },
   {
    "h": "Cambodia detains North Korean on $1.2 billion cryptocurrency fraud charges - Reuters",
