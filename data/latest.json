@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T16:45:25.799Z",
+ "updated": "2027-01-01T17:37:19.952Z",
  "quotes": {
   "AAPL": {
    "px": 337.37,
@@ -160,6 +160,24 @@
    "ts": 1798754537
   },
   {
+   "h": "Cuba releases dissident detained shortly after US attack, activist group says - Reuters",
+   "hr": "Cuba releases dissident detained shortly after US attack, activist group says - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": -2,
+    "semi": -2,
+    "auto": -2,
+    "lux": -2
+   },
+   "tg": [
+    "Géopolitique"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZWdwVmNnLWRPMlF6Z1g4bGJUY3B1V2hISHpfWk5Xdk5lWlhEdHZWX2hmQW41QmswVHA0U2NYcUQwckllMko5aWpPNkF2VVRhTUlfQjh5b3hGZVQ0TzdsTlhKS2tXbUdHd0Flc3o0LVRpZVk0N0ZtbUpBMEQ4bmxTWUcySHRydmRrWDlScGtjc1N6eTAwM2RlcWhEMnVRcDBPUDNiNDFldFBsS1BrWE1qREdPeHJROTBOWk1vbTF4UDBMVXJsSkE?oc=5",
+   "src": "Reuters",
+   "ts": 1798753618
+  },
+  {
    "h": "Dollar posts best year in a decade - Reuters",
    "hr": "Dollar posts best year in a decade - Reuters",
    "s": 1,
@@ -285,24 +303,6 @@
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYVlLLTgtYlpCMDhHdUUwUmJuTElDcnM2NXhaTlpfbnlmQU01NnZFMWd5b3J6YV9FSm14UzlwMnJWNTJKMUFaRVJwcW1VZ0tFcjd1M3dQRFlqSGh1cXZvdHVHbThkV083UUNrTVQyekNqQ2tzR0lYdUxqd0xrMTZXaEtSMTNXc01DZ3ZIbFV5aVJ5RFpV?oc=5",
    "src": "Reuters",
    "ts": 1798720664
-  },
-  {
-   "h": "Outflows, Iran war end Indian shares&#39; 11-year winning streak; earnings brighten 2027 outlook - Reuters",
-   "hr": "Outflows, Iran war end Indian shares' 11-year winning streak; earnings brighten 2027 outlook - Reuters",
-   "s": 3,
-   "c": "IN",
-   "i": {
-    "tech": -2,
-    "semi": -3,
-    "auto": -2,
-    "lux": -2
-   },
-   "tg": [
-    "Géopolitique"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNjkwVjR1WlJ1UHBoMVhwRldHbjRaY1hSbDNRMFZ3TlZUSk1xa29QVUd0ZUZ6UVhZNURsbFJIVmMzUDhCc2dxQlp2SnFyMFd1Tnh3VkYySWtRZjNSM2JaV3pabFRfSTVxTUR2bFR2US05WWZxcVVlektGcTJSdGFWLWhGYkRfdHA3SW1PSTQ3UFJZQVdCaVBzUG1TZ0gtWkZrN3czM0RFQlREUEVPMEZfUS1xWk84VlFOSEFQZDZnT3Vwdw?oc=5",
-   "src": "Reuters",
-   "ts": 1798714604
   }
  ],
  "log": [
