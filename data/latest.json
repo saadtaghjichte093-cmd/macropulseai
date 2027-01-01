@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T22:37:30.314Z",
+ "updated": "2027-01-01T23:34:58.996Z",
  "quotes": {
   "AAPL": {
    "px": 337.33,
@@ -175,25 +175,7 @@
    ],
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMEhaWXRYdHVSUVJCSUZmb3RkSXZTR0xlakdaaVZ6dWN6ODd6SVBiV2VKTUxLdUhGUWNpZkFJTldBSnVLUFQzXzUtN18tSV95bEVqWjZtYnJNTlI1cldWclJqLXJlVWZ1Q2hXeVRWUWs0LWRkTkliNnVUYURvekRWWEpYNXhQb3AtQ196eDY1bVhDbmExeDNuWi1kb3A3RHNOSWlYYWN3YktUc1JCREREY2k1RTdKbDhLczFj?oc=5",
    "src": "Reuters",
-   "ts": 1798769760
-  },
-  {
-   "h": "It&#39;s a Wrap: 2026 — The year inflation returned, yields surged and the AI trade lost its momentum",
-   "hr": "It's a Wrap: 2026 — The year inflation returned, yields surged and the AI trade lost its momentum",
-   "s": 1,
-   "c": "US",
-   "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
-   },
-   "tg": [
-    "Inflation"
-   ],
-   "url": "https://investinglive.com/news/it-s-a-wrap-2026-the-year-inflation-returned-yields-surged-and-the-ai-trade-lost-its-momentum/",
-   "src": "Forexlive",
-   "ts": 1798754537
+   "ts": 1798755720
   },
   {
    "h": "Cuba releases dissident detained shortly after US attack, activist group says - Reuters",
@@ -249,6 +231,24 @@
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTFRvOTJDZmJIemJfN0M3OHNkaWNsZmExUklvWUxuRGN2RmNnNmpTVzVjQUVORE54UnNkN0tsZHRoejhkYjdGWnJjT2ZvRFlJZDJ3Z1Y1S1lNS3F1OElTX3Qzc0pmcmttMmF5NHhkand4MHFlR1UxOWwwcXdtbzRqV0ljMVctYlRES2Q2ZEttMnVpdmVWTXBqd2JwalFtN2RuY1JnbXd4cUhZWGpYVFE?oc=5",
    "src": "Reuters",
    "ts": 1798744848
+  },
+  {
+   "h": "Armed military vehicles and soldiers posted in Cuba&#39;s capital days after US attack - Reuters",
+   "hr": "Armed military vehicles and soldiers posted in Cuba's capital days after US attack - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": -2,
+    "semi": -2,
+    "auto": -2,
+    "lux": -2
+   },
+   "tg": [
+    "Géopolitique"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRmlmcmY5eEoxd19qWG85V0laMDBDS0Fjd1kyNEN5T3lsUl9vWlNleEFfeHpzRnVTTFgwWTUteHhvcy1Qa243M2xWcncwVmU0ZEVCVDhKRVVwWnhRbkVpMEVIVlRqYXh4NU1GVjN6dmVaMmRVdXRmVlRidnFZQS1NaEtmdzc5VHlfcS14R19fS1FzRl9fbkhtMWUxU19Yc2hIUnhBRjI0SXFnaTNfVV9KOWV4azQ0Zmx1U0czVg?oc=5",
+   "src": "Reuters",
+   "ts": 1798740899
   },
   {
    "h": "UN rights chief urges probe of strike in Sudan that killed Al Jazeera cameraman - Reuters",
