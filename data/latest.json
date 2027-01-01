@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T10:48:04.727Z",
+ "updated": "2027-01-01T11:43:16.341Z",
  "quotes": {
   "AAPL": {
    "px": 337.33,
@@ -160,24 +160,6 @@
    "ts": 1798720664
   },
   {
-   "h": "Yemen&#39;s Houthis threaten Riyadh commercial tower as Saudi Arabia intercepts missile - Reuters",
-   "hr": "Yemen's Houthis threaten Riyadh commercial tower as Saudi Arabia intercepts missile - Reuters",
-   "s": 2,
-   "c": "US",
-   "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
-   },
-   "tg": [
-    "Géopolitique"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQelY3ekpEWW5ONGNwVEZyalMzcEJRVVJveXhOSXJKZV96VC1aTm82a3cydGdSZ0NJV182SEt0LURKR0haRm9GVzJNeTNqUVV3TkZoYmNiNlNuZm84U01kWFpvdHptUnFSek9qNEd0VTdvaHhBMHRaLUVTeGZJLW5PeWdZRk5GLTZESFAxeDNPemxHTGFlSjhmMVRyTFZRWElPNFQtTVRCUi1LMjhZZHFhd1VMTUZTcnpwcXUxazBZTWFjWVE?oc=5",
-   "src": "Reuters",
-   "ts": 1798716247
-  },
-  {
    "h": "Outflows, Iran war end Indian shares&#39; 11-year winning streak; earnings brighten 2027 outlook - Reuters",
    "hr": "Outflows, Iran war end Indian shares' 11-year winning streak; earnings brighten 2027 outlook - Reuters",
    "s": 3,
@@ -302,6 +284,24 @@
    "url": "https://www.bloomberg.com/news/articles/2026-12-15/from-origin-to-sainsbury-s-tracking-cyberattacks-and-outages",
    "src": "Bloomberg",
    "ts": 1798688538
+  },
+  {
+   "h": "China&#39;s factory slump persists in December as demand sags - Reuters",
+   "hr": "China's factory slump persists in December as demand sags - Reuters",
+   "s": 1,
+   "c": "CN",
+   "i": {
+    "tech": -1,
+    "semi": -2,
+    "auto": -1,
+    "lux": -1
+   },
+   "tg": [
+    "Chaîne d'approvisionnement"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQXpiUkVPdXBINDdHM2VMMEE5YzEyMVpUd1FGN2J0Q183OXBxS2ZrZE1pSmZ3akN1cFFGVHFTOVAySmkwMVVCb2tRcU9leGZLYmd6UmxOZnFZVEgteU5FODk4Ql9JSUNVaVB3dGd0VkhJR0tESHV2YmpmOXNDd29kME5mMG4wS2RaUGV2UVBSbHNqVXJhT0I4YWtVVmpHRFAyWk41dQ?oc=5",
+   "src": "Reuters",
+   "ts": 1798687445
   }
  ],
  "log": [
