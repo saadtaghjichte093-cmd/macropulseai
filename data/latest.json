@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T01:00:46.334Z",
+ "updated": "2027-01-01T02:06:09.717Z",
  "quotes": {
   "AAPL": {
    "px": 337.33,
@@ -51,6 +51,24 @@
  },
  "feed": [
   {
+   "h": "Iran says it is ready for renewed war as Trump weighs resuming strikes - Reuters",
+   "hr": "Iran says it is ready for renewed war as Trump weighs resuming strikes - Reuters",
+   "s": 3,
+   "c": "US",
+   "i": {
+    "tech": -2,
+    "semi": -3,
+    "auto": -2,
+    "lux": -2
+   },
+   "tg": [
+    "Géopolitique"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
+   "src": "Reuters",
+   "ts": 1798759560
+  },
+  {
    "h": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say - Reuters",
    "hr": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say - Reuters",
    "s": 2,
@@ -69,22 +87,22 @@
    "ts": 1798754972
   },
   {
-   "h": "Iran says it is ready for renewed war as Trump weighs resuming strikes - Reuters",
-   "hr": "Iran says it is ready for renewed war as Trump weighs resuming strikes - Reuters",
-   "s": 3,
+   "h": "It&#39;s a Wrap: 2026 — The year inflation returned, yields surged and the AI trade lost its momentum",
+   "hr": "It's a Wrap: 2026 — The year inflation returned, yields surged and the AI trade lost its momentum",
+   "s": 1,
    "c": "US",
    "i": {
-    "tech": -2,
-    "semi": -3,
-    "auto": -2,
-    "lux": -2
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
    },
    "tg": [
-    "Géopolitique"
+    "Inflation"
    ],
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
-   "src": "Reuters",
-   "ts": 1798751636
+   "url": "https://investinglive.com/news/it-s-a-wrap-2026-the-year-inflation-returned-yields-surged-and-the-ai-trade-lost-its-momentum/",
+   "src": "Forexlive",
+   "ts": 1798754537
   },
   {
    "h": "New York increases Times Square New Year&#39;s Eve security amid overseas conflicts - Reuters",
@@ -284,24 +302,6 @@
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYXZ1OV8tQXdCVlppMldZTXpOc2UwQWFWMnI3TlcwWEhTOE9pRXpTWWNMa1hhWlJSaUJNT2Jtd0VFY1VLbXE1QUpvaTlQWG1pc0RLQXNYeGRUX1pQa193RlI5VEZaUThDeDV0QlhxUElKUzRMYVo4a2xRQnZ0d3lVOUdFSUtBZkZ4ak5EUUFKMnk5V3NFdUZhOWwtRGpURURSMUJv?oc=5",
    "src": "Reuters",
    "ts": 1798704791
-  },
-  {
-   "h": "Cambodia detains North Korean on $1.2 billion cryptocurrency fraud charges - Reuters",
-   "hr": "Cambodia detains North Korean on $1.2 billion cryptocurrency fraud charges - Reuters",
-   "s": 1,
-   "c": "US",
-   "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
-   },
-   "tg": [
-    "Devises"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeUcxMm1BNy13RDBOaWJrMlhQQ0F2RXc2MlJHTjBrRU9ud25OTkc1SzJJdFNKTFZmdHh3bTBfdkpSVURReGNZZmlsWjlUbkpka2FzNEk2NXhPX3JoVzhVTFRGV3VmTXd3WGk3cnBuei12RndCZF92THNzVUQ4R3pqbVJURjRsVUZ5N3RNU3VITklpaUVnWWRDbFhPWDZiZHFpZ2oxSHIzV2ZtTHc5YWdySmdIcFU0c3EzMTBXV2twdm96dw?oc=5",
-   "src": "Reuters",
-   "ts": 1798692681
   }
  ],
  "log": [
@@ -317,7 +317,7 @@
   "OK   EU inflation (IPCH)",
   "OK   EU PIB (sur un an)",
   "OK   actualités general",
-  "ERR  actualités forex : 504 https://finnhub.io/api/v1/news",
+  "OK   actualités forex",
   "OK   Federal Register : export controls",
   "OK   Federal Register : tariff",
   "OK   Federal Register : sanctions",
