@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T18:46:03.256Z",
+ "updated": "2027-01-01T19:45:09.467Z",
  "quotes": {
   "AAPL": {
    "px": 337.37,
@@ -50,6 +50,24 @@
   }
  },
  "feed": [
+  {
+   "h": "PODCAST: British tobacco ban, Canada tariffs and AI hacking - Reuters",
+   "hr": "PODCAST: British tobacco ban, Canada tariffs and AI hacking - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": -4,
+    "semi": -5,
+    "auto": -4,
+    "lux": -3
+   },
+   "tg": [
+    "Guerre commerciale"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeWp0T2JfUnlFRnpKQkRKeGtVcHNEaTZ5NjF2bzB4UExOYkVSM1ZkTVVtZnNoTUtFVlpjTURZZDBfdnZnRWV2cWpyUFRzMXVuaWEzbmFLd1hrbjIyenlGV19ya2VfcXVLRVNSaVRLMHZISVdqSTY4RURWRmpCV2RGU3dPMVY4LXI0cXN6NWJTLXp4YVlN?oc=5",
+   "src": "Reuters",
+   "ts": 1798817971
+  },
   {
    "h": "Pope Leo urges Mozambique to protect Christians after deadly attacks - Reuters",
    "hr": "Pope Leo urges Mozambique to protect Christians after deadly attacks - Reuters",
@@ -285,24 +303,6 @@
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWXpIMlZpQVJEd0Z3Rm10UmxQY3Awd2JFejFxdHR3cTlrazg3VzdGMjFFRzhVcDU5M2xWOWVjbHdFekhRb2dQSDFUNllibXBBWWNCX3cyaTJKakYyWlJIMWFaTzVRdURSLUhoNDg5amh2Q29XZHdiRGljY0hFQWhCM2hpWGlWSVE2alljVkhsZUF4UjZEVFJZdHFmRlhsbG1YUXhYRDVMMUtYNjVOR1ZUQVd6MA?oc=5",
    "src": "Reuters",
    "ts": 1798732356
-  },
-  {
-   "h": "PODCAST: Luxury gaffes, copper tariffs, Epstein and Dune III - Reuters",
-   "hr": "PODCAST: Luxury gaffes, copper tariffs, Epstein and Dune III - Reuters",
-   "s": 2,
-   "c": "US",
-   "i": {
-    "tech": -2,
-    "semi": -3,
-    "auto": -2,
-    "lux": -1
-   },
-   "tg": [
-    "Guerre commerciale"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYVlLLTgtYlpCMDhHdUUwUmJuTElDcnM2NXhaTlpfbnlmQU01NnZFMWd5b3J6YV9FSm14UzlwMnJWNTJKMUFaRVJwcW1VZ0tFcjd1M3dQRFlqSGh1cXZvdHVHbThkV083UUNrTVQyekNqQ2tzR0lYdUxqd0xrMTZXaEtSMTNXc01DZ3ZIbFV5aVJ5RFpV?oc=5",
-   "src": "Reuters",
-   "ts": 1798720664
   }
  ],
  "log": [
