@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T07:10:23.561Z",
+ "updated": "2027-01-01T08:51:41.774Z",
  "quotes": {
   "AAPL": {
    "px": 337.33,
@@ -50,24 +50,6 @@
   }
  },
  "feed": [
-  {
-   "h": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say - Reuters",
-   "hr": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say - Reuters",
-   "s": 2,
-   "c": "US",
-   "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
-   },
-   "tg": [
-    "Géopolitique"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOUktZmdQSmhkaWVwa2NCY3hCYzFGaGhlNnYwSW1TN0hISGduRjBIRzNkLTVyNGU0NWNkWlAydGRsVEFYTG9SbjdoMjJsOUg5QTRqdHVZS0lRYXFjUnl5VG1PYWJ3WW5Ga0dMaFlLanFPdXRzOUduWXl6cjhIS0JIck8wOWVSdEpRZEhvcUdadEFVdHVXOGt6Zms0c2VGcWtQS3dEWXdJY3FMTzRRR29GNTk1T0RGQVkybWtaRERFcmtnR1RiVDdkNUlFajh5RU82eEtxWXJzTQ?oc=5",
-   "src": "Reuters",
-   "ts": 1798754972
-  },
   {
    "h": "It&#39;s a Wrap: 2026 — The year inflation returned, yields surged and the AI trade lost its momentum",
    "hr": "It's a Wrap: 2026 — The year inflation returned, yields surged and the AI trade lost its momentum",
@@ -158,24 +140,6 @@
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMUtqc3J1d0VHZlZDOFFQdnI1WVVqODNwa2tNR3l3ZkU2Uk01LV9GXzdLX3MyV19xRGliN1N0emZSMHpkUUNRN2g5NmZaX2xGdGNfcXdoTEFHbG9WTDV2U0IyUTl1NXN4bmdScU8tbUJqYTA3QzcyVVVyamotSHhETUhVdTFlU09GOU5Na3lnZG5qWnBCVGNveEttYnB3TnB3dTJlcmpDdzZQc1JTZWJhd1JBMA?oc=5",
    "src": "Reuters",
    "ts": 1798738849
-  },
-  {
-   "h": "Oil and copper jump as Trump imposes tariffs, US stocks pull back - Reuters",
-   "hr": "Oil and copper jump as Trump imposes tariffs, US stocks pull back - Reuters",
-   "s": 2,
-   "c": "US",
-   "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
-   },
-   "tg": [
-    "Guerre commerciale"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWlWNlRCQmtCM2ZVcUh1UXFremZKQUFPVk5DUHBBOTVWVnp6QkR3TEpsdmFmc1JNR3N1UEZWV0hPcnRYQlhKVTYyTUI1ZXNFVEVETXdrZnhXcEpONWJtUVJrSnlnZ3FsaVB1eVR4YVJrUmNPSEhVU3BValJTOVB4ZlQ4bw?oc=5",
-   "src": "Reuters",
-   "ts": 1798738699
   },
   {
    "h": "PODCAST: Luxury gaffes, copper tariffs, Epstein and Dune III - Reuters",
@@ -286,6 +250,24 @@
    "ts": 1798704791
   },
   {
+   "h": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say - Reuters",
+   "hr": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
+   },
+   "tg": [
+    "Géopolitique"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOUktZmdQSmhkaWVwa2NCY3hCYzFGaGhlNnYwSW1TN0hISGduRjBIRzNkLTVyNGU0NWNkWlAydGRsVEFYTG9SbjdoMjJsOUg5QTRqdHVZS0lRYXFjUnl5VG1PYWJ3WW5Ga0dMaFlLanFPdXRzOUduWXl6cjhIS0JIck8wOWVSdEpRZEhvcUdadEFVdHVXOGt6Zms0c2VGcWtQS3dEWXdJY3FMTzRRR29GNTk1T0RGQVkybWtaRERFcmtnR1RiVDdkNUlFajh5RU82eEtxWXJzTQ?oc=5",
+   "src": "Reuters",
+   "ts": 1798695120
+  },
+  {
    "h": "Cambodia detains North Korean on $1.2 billion cryptocurrency fraud charges - Reuters",
    "hr": "Cambodia detains North Korean on $1.2 billion cryptocurrency fraud charges - Reuters",
    "s": 1,
@@ -302,6 +284,24 @@
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeUcxMm1BNy13RDBOaWJrMlhQQ0F2RXc2MlJHTjBrRU9ud25OTkc1SzJJdFNKTFZmdHh3bTBfdkpSVURReGNZZmlsWjlUbkpka2FzNEk2NXhPX3JoVzhVTFRGV3VmTXd3WGk3cnBuei12RndCZF92THNzVUQ4R3pqbVJURjRsVUZ5N3RNU3VITklpaUVnWWRDbFhPWDZiZHFpZ2oxSHIzV2ZtTHc5YWdySmdIcFU0c3EzMTBXV2twdm96dw?oc=5",
    "src": "Reuters",
    "ts": 1798692681
+  },
+  {
+   "h": "From Google to Samsung: Tracking cyberattacks, web outages",
+   "hr": "From Google to Samsung: Tracking cyberattacks, web outages",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
+   },
+   "tg": [
+    "Géopolitique"
+   ],
+   "url": "https://www.bloomberg.com/news/articles/2026-12-15/from-origin-to-sainsbury-s-tracking-cyberattacks-and-outages",
+   "src": "Bloomberg",
+   "ts": 1798688538
   }
  ],
  "log": [
