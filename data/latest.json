@@ -1,24 +1,24 @@
 {
- "updated": "2027-01-01T20:39:07.058Z",
+ "updated": "2027-01-01T21:36:51.571Z",
  "quotes": {
   "AAPL": {
-   "px": 337.37,
-   "ch": -0.77,
+   "px": 337.33,
+   "ch": -0.78,
    "pc": 339.98
   },
   "TSLA": {
-   "px": 390.03,
-   "ch": 0.64,
+   "px": 389.99,
+   "ch": 0.63,
    "pc": 387.54
   },
   "NVDA": {
-   "px": 134.88,
-   "ch": -1.31,
+   "px": 134.85,
+   "ch": -1.33,
    "pc": 136.67
   },
   "TSM": {
-   "px": 339.13,
-   "ch": -0.66,
+   "px": 339.09,
+   "ch": -0.67,
    "pc": 341.38
   }
  },
@@ -50,6 +50,24 @@
   }
  },
  "feed": [
+  {
+   "h": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
+   "hr": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
+   },
+   "tg": [
+    "Géopolitique"
+   ],
+   "url": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
+   "src": "CNBC",
+   "ts": 1798837113
+  },
   {
    "h": "PODCAST: British tobacco ban, Canada tariffs and AI hacking - Reuters",
    "hr": "PODCAST: British tobacco ban, Canada tariffs and AI hacking - Reuters",
@@ -121,6 +139,24 @@
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVFlLbzBYa2V1a25GSjNMR21EeXdaVHRkMkFnQnRfYTdWd1Z4YmZlWGlFWUtLemF4QXNrTFg2dmh5U08wNHljejd4eUw4aGhHRjBlQTRTZW94SlFqRGR4WUFqT0FKRmI1Z3FRRm0tcENQVUg2VF9HQ3c1a1JGX1ZCMlNGa1ltQlI2aDh3QTFiZ3kwV3BuZUdrSUg3dlJiLTFnZHFjNVlzdVZ2VUdzaE13akQ3ek8?oc=5",
    "src": "Reuters",
    "ts": 1798797923
+  },
+  {
+   "h": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say - Reuters",
+   "hr": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
+   },
+   "tg": [
+    "Géopolitique"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOUktZmdQSmhkaWVwa2NCY3hCYzFGaGhlNnYwSW1TN0hISGduRjBIRzNkLTVyNGU0NWNkWlAydGRsVEFYTG9SbjdoMjJsOUg5QTRqdHVZS0lRYXFjUnl5VG1PYWJ3WW5Ga0dMaFlLanFPdXRzOUduWXl6cjhIS0JIck8wOWVSdEpRZEhvcUdadEFVdHVXOGt6Zms0c2VGcWtQS3dEWXdJY3FMTzRRR29GNTk1T0RGQVkybWtaRERFcmtnR1RiVDdkNUlFajh5RU82eEtxWXJzTQ?oc=5",
+   "src": "Reuters",
+   "ts": 1798792951
   },
   {
    "h": "China vows countermeasures over US law banning Chinese cars - Reuters",
@@ -267,42 +303,6 @@
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMUtqc3J1d0VHZlZDOFFQdnI1WVVqODNwa2tNR3l3ZkU2Uk01LV9GXzdLX3MyV19xRGliN1N0emZSMHpkUUNRN2g5NmZaX2xGdGNfcXdoTEFHbG9WTDV2U0IyUTl1NXN4bmdScU8tbUJqYTA3QzcyVVVyamotSHhETUhVdTFlU09GOU5Na3lnZG5qWnBCVGNveEttYnB3TnB3dTJlcmpDdzZQc1JTZWJhd1JBMA?oc=5",
    "src": "Reuters",
    "ts": 1798738849
-  },
-  {
-   "h": "Oil and copper jump as Trump imposes tariffs, US stocks pull back - Reuters",
-   "hr": "Oil and copper jump as Trump imposes tariffs, US stocks pull back - Reuters",
-   "s": 2,
-   "c": "US",
-   "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
-   },
-   "tg": [
-    "Guerre commerciale"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWlWNlRCQmtCM2ZVcUh1UXFremZKQUFPVk5DUHBBOTVWVnp6QkR3TEpsdmFmc1JNR3N1UEZWV0hPcnRYQlhKVTYyTUI1ZXNFVEVETXdrZnhXcEpONWJtUVJrSnlnZ3FsaVB1eVR4YVJrUmNPSEhVU3BValJTOVB4ZlQ4bw?oc=5",
-   "src": "Reuters",
-   "ts": 1798738699
-  },
-  {
-   "h": "Copper miners rise as Trump announces tariffs on refined copper imports - Reuters",
-   "hr": "Copper miners rise as Trump announces tariffs on refined copper imports - Reuters",
-   "s": 2,
-   "c": "US",
-   "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
-   },
-   "tg": [
-    "Guerre commerciale"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWXpIMlZpQVJEd0Z3Rm10UmxQY3Awd2JFejFxdHR3cTlrazg3VzdGMjFFRzhVcDU5M2xWOWVjbHdFekhRb2dQSDFUNllibXBBWWNCX3cyaTJKakYyWlJIMWFaTzVRdURSLUhoNDg5amh2Q29XZHdiRGljY0hFQWhCM2hpWGlWSVE2alljVkhsZUF4UjZEVFJZdHFmRlhsbG1YUXhYRDVMMUtYNjVOR1ZUQVd6MA?oc=5",
-   "src": "Reuters",
-   "ts": 1798732356
   }
  ],
  "log": [
