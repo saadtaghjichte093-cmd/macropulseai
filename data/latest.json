@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T23:36:20.675Z",
+ "updated": "2027-01-01T01:00:46.334Z",
  "quotes": {
   "AAPL": {
    "px": 337.33,
@@ -67,24 +67,6 @@
    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOUktZmdQSmhkaWVwa2NCY3hCYzFGaGhlNnYwSW1TN0hISGduRjBIRzNkLTVyNGU0NWNkWlAydGRsVEFYTG9SbjdoMjJsOUg5QTRqdHVZS0lRYXFjUnl5VG1PYWJ3WW5Ga0dMaFlLanFPdXRzOUduWXl6cjhIS0JIck8wOWVSdEpRZEhvcUdadEFVdHVXOGt6Zms0c2VGcWtQS3dEWXdJY3FMTzRRR29GNTk1T0RGQVkybWtaRERFcmtnR1RiVDdkNUlFajh5RU82eEtxWXJzTQ?oc=5",
    "src": "Reuters",
    "ts": 1798754972
-  },
-  {
-   "h": "It&#39;s a Wrap: 2026 — The year inflation returned, yields surged and the AI trade lost its momentum",
-   "hr": "It's a Wrap: 2026 — The year inflation returned, yields surged and the AI trade lost its momentum",
-   "s": 1,
-   "c": "US",
-   "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
-   },
-   "tg": [
-    "Inflation"
-   ],
-   "url": "https://investinglive.com/news/it-s-a-wrap-2026-the-year-inflation-returned-yields-surged-and-the-ai-trade-lost-its-momentum/",
-   "src": "Forexlive",
-   "ts": 1798754537
   },
   {
    "h": "Iran says it is ready for renewed war as Trump weighs resuming strikes - Reuters",
@@ -302,6 +284,24 @@
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYXZ1OV8tQXdCVlppMldZTXpOc2UwQWFWMnI3TlcwWEhTOE9pRXpTWWNMa1hhWlJSaUJNT2Jtd0VFY1VLbXE1QUpvaTlQWG1pc0RLQXNYeGRUX1pQa193RlI5VEZaUThDeDV0QlhxUElKUzRMYVo4a2xRQnZ0d3lVOUdFSUtBZkZ4ak5EUUFKMnk5V3NFdUZhOWwtRGpURURSMUJv?oc=5",
    "src": "Reuters",
    "ts": 1798704791
+  },
+  {
+   "h": "Cambodia detains North Korean on $1.2 billion cryptocurrency fraud charges - Reuters",
+   "hr": "Cambodia detains North Korean on $1.2 billion cryptocurrency fraud charges - Reuters",
+   "s": 1,
+   "c": "US",
+   "i": {
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
+   },
+   "tg": [
+    "Devises"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeUcxMm1BNy13RDBOaWJrMlhQQ0F2RXc2MlJHTjBrRU9ud25OTkc1SzJJdFNKTFZmdHh3bTBfdkpSVURReGNZZmlsWjlUbkpka2FzNEk2NXhPX3JoVzhVTFRGV3VmTXd3WGk3cnBuei12RndCZF92THNzVUQ4R3pqbVJURjRsVUZ5N3RNU3VITklpaUVnWWRDbFhPWDZiZHFpZ2oxSHIzV2ZtTHc5YWdySmdIcFU0c3EzMTBXV2twdm96dw?oc=5",
+   "src": "Reuters",
+   "ts": 1798692681
   }
  ],
  "log": [
@@ -317,7 +317,7 @@
   "OK   EU inflation (IPCH)",
   "OK   EU PIB (sur un an)",
   "OK   actualités general",
-  "OK   actualités forex",
+  "ERR  actualités forex : 504 https://finnhub.io/api/v1/news",
   "OK   Federal Register : export controls",
   "OK   Federal Register : tariff",
   "OK   Federal Register : sanctions",
