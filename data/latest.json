@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T07:53:06.580Z",
+ "updated": "2027-01-02T08:43:44.122Z",
  "quotes": {
   "AAPL": {
    "px": 337.33,
@@ -51,24 +51,6 @@
  },
  "feed": [
   {
-   "h": "Renewed attacks on Iran put fresh upward pressure on oil prices - Reuters",
-   "hr": "Renewed attacks on Iran put fresh upward pressure on oil prices - Reuters",
-   "s": 2,
-   "c": "US",
-   "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
-   },
-   "tg": [
-    "Géopolitique"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaGpXZmlheEV0VWFmZjBKR25fSTAxYTlmRmVpZFZnX3VxN1pQUTRMWjMzcV90ckRnZnY2djNjM1AzVG5uTVNOdVpoUVpUekpWT0dZdXd5UC05VHN6SFVWN2s4OG9TRjcxaU11UzFXNzduaVVQT1ZaTlNCdUlybVZCZHctbmcwWjc2LUJXX0dsR2ZLaWxnbHNDcnBwUHYzeGc2YmFtRERtcmRJUERUMlE?oc=5",
-   "src": "Reuters",
-   "ts": 1798873320
-  },
-  {
    "h": "US, Israel strike Iran in major escalation of 10-month-old war - Reuters",
    "hr": "US, Israel strike Iran in major escalation of 10-month-old war - Reuters",
    "s": 3,
@@ -84,7 +66,25 @@
    ],
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
    "src": "Reuters",
-   "ts": 1798872737
+   "ts": 1798876721
+  },
+  {
+   "h": "Renewed attacks on Iran put fresh upward pressure on oil prices - Reuters",
+   "hr": "Renewed attacks on Iran put fresh upward pressure on oil prices - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
+   },
+   "tg": [
+    "Géopolitique"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaGpXZmlheEV0VWFmZjBKR25fSTAxYTlmRmVpZFZnX3VxN1pQUTRMWjMzcV90ckRnZnY2djNjM1AzVG5uTVNOdVpoUVpUekpWT0dZdXd5UC05VHN6SFVWN2s4OG9TRjcxaU11UzFXNzduaVVQT1ZaTlNCdUlybVZCZHctbmcwWjc2LUJXX0dsR2ZLaWxnbHNDcnBwUHYzeGc2YmFtRERtcmRJUERUMlE?oc=5",
+   "src": "Reuters",
+   "ts": 1798876318
   },
   {
    "h": "Saudi Arabia says it intercepts seven missiles launched from Iran, reserves right to respond - Reuters",
