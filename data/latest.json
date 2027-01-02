@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T02:47:42.841Z",
+ "updated": "2027-01-02T03:46:12.375Z",
  "quotes": {
   "AAPL": {
    "px": 337.33,
@@ -51,6 +51,24 @@
  },
  "feed": [
   {
+   "h": "US, Israel launch airstrikes against Iran in major escalation of conflict - Reuters",
+   "hr": "US, Israel launch airstrikes against Iran in major escalation of conflict - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
+   },
+   "tg": [
+    "Géopolitique"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
+   "src": "Reuters",
+   "ts": 1798857819
+  },
+  {
    "h": "US-Israel attacks raise question over fate of Iran’s new supreme leader - Reuters",
    "hr": "US-Israel attacks raise question over fate of Iran’s new supreme leader - Reuters",
    "s": 2,
@@ -67,24 +85,6 @@
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMnpzX1Y2UTV2Ym9mWFB0RVlIVEstbUFXNVZCdnh4ZjJCdE9yVWEtYXNjUmlxODFLazB4QjhKckUwQTdGVXA1TDNxMzNuWDdsTUNkbm5iSU9BanRpTTVSdUdxS29BTXJkMDVZSjk1YVZHZUVnNGMtRjU0VFZCOUU1cWU5bjN4eS1WU21XMVVPVnVseUI3LVNMMWU5TWtYQWQ3SE8xRVA1NVI5Ym54amZUdzg3c2U3RDN1WENqbTlB?oc=5",
    "src": "Reuters",
    "ts": 1798854004
-  },
-  {
-   "h": "People have been killed in attacks on Iraq Popular Mobilisation Forces, it says - Reuters",
-   "hr": "People have been killed in attacks on Iraq Popular Mobilisation Forces, it says - Reuters",
-   "s": 2,
-   "c": "US",
-   "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
-   },
-   "tg": [
-    "Géopolitique"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdmE3anJIeE44UDdrUklfcDZfM2dtczhSeE1abVc5SVpxMklNazl4aElnV2Z0ZXcwZ0JGYktLSDJXVEpWV1RBZlEtMGN1TGZBVkt6WFBOb1JrdUpnNEE3TEU3Y1NNQWVTSXJUV2otWFFCeFZRelkyWHdjeXY1aXJleFdQTzNsNC1sVkk1NzA1UHFsT0l5bTloU2NvOWw3akpHSzB1aDZBNEl3MzVCZXh6NHJZdkZtdVpLVTVwMmRrR0ZTcG1Z?oc=5",
-   "src": "Reuters",
-   "ts": 1798853372
   },
   {
    "h": "Trump says US struck Iran in missile, aerial and drone attack - Reuters",
@@ -286,22 +286,22 @@
    "ts": 1798753618
   },
   {
-   "h": "Dollar posts best year in a decade - Reuters",
-   "hr": "Dollar posts best year in a decade - Reuters",
-   "s": 1,
+   "h": "PODCAST: Luxury gaffes, copper tariffs, Epstein and Dune III - Reuters",
+   "hr": "PODCAST: Luxury gaffes, copper tariffs, Epstein and Dune III - Reuters",
+   "s": 2,
    "c": "US",
    "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
+    "tech": -2,
+    "semi": -3,
+    "auto": -2,
+    "lux": -1
    },
    "tg": [
-    "Devises"
+    "Guerre commerciale"
    ],
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9xYkRGMk0zUFF1WFROX2QxZzVQeWRtSmtIMnoyRkRVU2FQWHBwVnU1MG5TMm0ybkdfM05aM3R4VlRienJzNWMwRnE1ZV9vbVJGVFMxZjdaWDM1LTJ0elI0VDJ3NVFQTU9zSDdNV2ctazNPeDBRbFBRRVJB?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYVlLLTgtYlpCMDhHdUUwUmJuTElDcnM2NXhaTlpfbnlmQU01NnZFMWd5b3J6YV9FSm14UzlwMnJWNTJKMUFaRVJwcW1VZ0tFcjd1M3dQRFlqSGh1cXZvdHVHbThkV083UUNrTVQyekNqQ2tzR0lYdUxqd0xrMTZXaEtSMTNXc01DZ3ZIbFV5aVJ5RFpV?oc=5",
    "src": "Reuters",
-   "ts": 1798746761
+   "ts": 1798748767
   }
  ],
  "log": [
