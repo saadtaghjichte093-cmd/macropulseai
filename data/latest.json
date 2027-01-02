@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T11:33:13.968Z",
+ "updated": "2027-01-02T12:46:34.448Z",
  "quotes": {
   "AAPL": {
    "px": 337.33,
@@ -51,6 +51,24 @@
  },
  "feed": [
   {
+   "h": "IAEA says Iran&#39;s Isfahan nuclear complex was hit in attacks - Reuters",
+   "hr": "IAEA says Iran's Isfahan nuclear complex was hit in attacks - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
+   },
+   "tg": [
+    "Géopolitique"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcU9tTmxUT0VkOTBCR3dQODJGV3RVUno2Q284WkhZdkdTMnlFLWV4X3hnc3FjRzdQSm8wT3hxd0kxODcwYWNBU2RVdWJKTVZURFFhNy01MXhWSUdtMmc5MW5rLTFMQ3Y5RHptNWxnR0pzNlZYSXBwT0NfcVh5aFBXMVBVcHNSWUFwZkMxUWlQdmw4WlY1T2RHVmJBY3VZNy1zLUpOeWtSRDlfd21NN3c?oc=5",
+   "src": "Reuters",
+   "ts": 1798889257
+  },
+  {
    "h": "US, Israel strike Iran in major escalation of 10-month-old war - Reuters",
    "hr": "US, Israel strike Iran in major escalation of 10-month-old war - Reuters",
    "s": 3,
@@ -66,7 +84,25 @@
    ],
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
    "src": "Reuters",
-   "ts": 1798887923
+   "ts": 1798889214
+  },
+  {
+   "h": "Trump&#39;s new Iran strikes test Democrats&#39; power to rein in his military ambitions - Reuters",
+   "hr": "Trump's new Iran strikes test Democrats' power to rein in his military ambitions - Reuters",
+   "s": 2,
+   "c": "US",
+   "i": {
+    "tech": 0,
+    "semi": 0,
+    "auto": 0,
+    "lux": 0
+   },
+   "tg": [
+    "Géopolitique"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObFhUTEhWVE04eXRKYjd6aUhfSkRyblNLUXZTYy05V0tfZ0k3U2lKMEhxYTBrZHplUm1iRmtILXViNFh1QUw2Zm5CaWs2UjhsQlczRHJlVnVibHY3aEdPMTlJaVptMWdtV3RDMzc1UExyUFJYMHFqcXBRLTdyY0M4cGhDZXZYa2hMS19YUE1mLTRvaWNDcmt4WVpUVW4ydmdGbkxzWTREaG5aOVprT0NHRDFPeDdLOVFDN3gwRkJaRGNrZ3c?oc=5",
+   "src": "Reuters",
+   "ts": 1798887899
   },
   {
    "h": "Renewed attacks on Iran put fresh upward pressure on oil prices - Reuters",
@@ -140,6 +176,24 @@
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNTMtMThERjdSTVAtVVVUR1EyWVFHNHAzVFBrUjMyNXFCa2RrZlNyWVozWEpDOWVYOWdSamxRdGV2SmphWkEyd2lhcWZ2WHdCYkFTdjhLVmVpVGowbmIzMTBzenhSTnVFazY4N3dtOGtUaFY5QlVEUGlVWjJKdEUxckRfYW4yOW9mVXJ6UjVMZkRoVHBWb2gySnNDc3VIWTNqQUpGbjMtZ2JpLV9u?oc=5",
    "src": "Reuters",
    "ts": 1798876725
+  },
+  {
+   "h": "South Korea expects limited immediate energy supply impact from Iran war - Reuters",
+   "hr": "South Korea expects limited immediate energy supply impact from Iran war - Reuters",
+   "s": 3,
+   "c": "US",
+   "i": {
+    "tech": -2,
+    "semi": -3,
+    "auto": -2,
+    "lux": -2
+   },
+   "tg": [
+    "Géopolitique"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbDhfMjllR1hkRFZBcjY0cS1lM0JfVDhaXzMxYklNeTdiQXp1VXFSb0R0RkpVSjNrMUFPcUpjdXF4a2dnU21obExxWjBaVkhZSkJ2RDdoVFlvYV9UOEVJdzVfZGRWSW1DWlM4OG1kLXQ3OUlFSDMxcTBsLWtvTkxRa1c5TElvc25lcExPcnJzY1VkV3NQcXU0Ujc4LThGZVN6U01xUFpzUXpaRklZWWN1N2Rmb3RWQnE1QllMczlXS1Q?oc=5",
+   "src": "Reuters",
+   "ts": 1798874429
   },
   {
    "h": "Saudi Arabia says it intercepts seven missiles launched from Iran, reserves right to respond - Reuters",
@@ -248,60 +302,6 @@
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV0FyUjVvbjdjV1NsMUNYNkFfQ2Y0V0VBM1BqNjJNeGhGYVVsb29BQzFsamV2NlI2NllBU0xHY2psMjNhMlpTTDBOSGFSdE03S1NPSWwxX3dqZlp5ZDNkVzRwWUhyTTI1M2M0aHNPREc5OUkwX1BtYTZCYjE5Umw4MEVlaUEzazRpRExqTDJYYWlTMFJucnV0WWUxQllrTEVzV0ZjSmJQUjVBRnpFUU5WWjJmMzc?oc=5",
    "src": "Reuters",
    "ts": 1798804904
-  },
-  {
-   "h": "EU opposes any unilateral change across Taiwan Strait, spokesperson says - Reuters",
-   "hr": "EU opposes any unilateral change across Taiwan Strait, spokesperson says - Reuters",
-   "s": 2,
-   "c": "US",
-   "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
-   },
-   "tg": [
-    "Géopolitique"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRXpqR182dVFEZVB5ZEVjYjJCMF9tZkp2dkM1ZXVublNBaXdhMWlmSXppWTQ2ZFhCTHlDcHc0M3MzT2ZPLXY4ejZKcE85UFF2S1lIUl9XcTM4SzRxNVJZbV9FTWJjdGtSUElpYzVZa2hMMEhuVXhiMFptZUhYWmt6ZjFFSmp0dVdweGFPLXVkSW9USk9UNzhuX3lJZXpfQ1d6cGJEWkN0TUtEb3JIU2NqblNqVkpJSGtuajk4?oc=5",
-   "src": "Reuters",
-   "ts": 1798801063
-  },
-  {
-   "h": "Indian shares end the week little changed; oil, Fed dent risk appetite - Reuters",
-   "hr": "Indian shares end the week little changed; oil, Fed dent risk appetite - Reuters",
-   "s": 2,
-   "c": "IN",
-   "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
-   },
-   "tg": [
-    "Taux d'intérêt"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRERGX1U2UE5qZkpJWW0yQVRLTU93STBCcm9tcy0xQy1uMGhEa0JwT01yUVpfTWk4UlBISHNFWm1SakNiTTVjWTAybkNwcTVISHlVVGNRU1NCQVJORzhUU2dNXzB0SnRUNzFOa1hrcDhoOGY5V0RlMjdoMUx1ZjMxX3pEUndaZFIzczVidFh2Q3JlTmdsYy1CVEZZeFh0WWtwTmtWcnkxeWVUUQ?oc=5",
-   "src": "Reuters",
-   "ts": 1798799314
-  },
-  {
-   "h": "Rupee starts 2027 on the defensive, slips on oil and dollar worries - Reuters",
-   "hr": "Rupee starts 2027 on the defensive, slips on oil and dollar worries - Reuters",
-   "s": 1,
-   "c": "IN",
-   "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
-   },
-   "tg": [
-    "Devises"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVFlLbzBYa2V1a25GSjNMR21EeXdaVHRkMkFnQnRfYTdWd1Z4YmZlWGlFWUtLemF4QXNrTFg2dmh5U08wNHljejd4eUw4aGhHRjBlQTRTZW94SlFqRGR4WUFqT0FKRmI1Z3FRRm0tcENQVUg2VF9HQ3c1a1JGX1ZCMlNGa1ltQlI2aDh3QTFiZ3kwV3BuZUdrSUg3dlJiLTFnZHFjNVlzdVZ2VUdzaE13akQ3ek8?oc=5",
-   "src": "Reuters",
-   "ts": 1798797923
   }
  ],
  "log": [
