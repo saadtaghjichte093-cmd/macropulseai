@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T05:42:32.149Z",
+ "updated": "2027-01-02T06:53:24.988Z",
  "quotes": {
   "AAPL": {
    "px": 337.33,
@@ -51,6 +51,24 @@
  },
  "feed": [
   {
+   "h": "US, Israel strike Iran in major escalation of 10-month-old war - Reuters",
+   "hr": "US, Israel strike Iran in major escalation of 10-month-old war - Reuters",
+   "s": 3,
+   "c": "US",
+   "i": {
+    "tech": -2,
+    "semi": -3,
+    "auto": -2,
+    "lux": -2
+   },
+   "tg": [
+    "Géopolitique"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
+   "src": "Reuters",
+   "ts": 1798869278
+  },
+  {
    "h": "Iran&#39;s effort to weaponize fentanyl started after February US-Israeli attacks, sources say - Reuters",
    "hr": "Iran's effort to weaponize fentanyl started after February US-Israeli attacks, sources say - Reuters",
    "s": 2,
@@ -84,25 +102,7 @@
    ],
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaGpXZmlheEV0VWFmZjBKR25fSTAxYTlmRmVpZFZnX3VxN1pQUTRMWjMzcV90ckRnZnY2djNjM1AzVG5uTVNOdVpoUVpUekpWT0dZdXd5UC05VHN6SFVWN2s4OG9TRjcxaU11UzFXNzduaVVQT1ZaTlNCdUlybVZCZHctbmcwWjc2LUJXX0dsR2ZLaWxnbHNDcnBwUHYzeGc2YmFtRERtcmRJUERUMlE?oc=5",
    "src": "Reuters",
-   "ts": 1798864018
-  },
-  {
-   "h": "US, Israel launch airstrikes against Iran in major escalation of conflict - Reuters",
-   "hr": "US, Israel launch airstrikes against Iran in major escalation of conflict - Reuters",
-   "s": 2,
-   "c": "US",
-   "i": {
-    "tech": 0,
-    "semi": 0,
-    "auto": 0,
-    "lux": 0
-   },
-   "tg": [
-    "Géopolitique"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
-   "src": "Reuters",
-   "ts": 1798863823
+   "ts": 1798864796
   },
   {
    "h": "US-Israel attacks raise question over fate of Iran’s new supreme leader - Reuters",
@@ -285,10 +285,10 @@
    "ts": 1798792818
   },
   {
-   "h": "New York sued over children&#39;s online safety law - Reuters",
-   "hr": "New York sued over children's online safety law - Reuters",
+   "h": "RBI ramps up cybersecurity measures to shield Indian banks",
+   "hr": "RBI ramps up cybersecurity measures to shield Indian banks",
    "s": 2,
-   "c": "US",
+   "c": "IN",
    "i": {
     "tech": 0,
     "semi": 0,
@@ -296,11 +296,11 @@
     "lux": 0
    },
    "tg": [
-    "Réglementation"
+    "Taux d'intérêt"
    ],
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcGgwX3dqTjNYVzFuMnZ2N1ZYUl9GRzlpdUFYZnIyOHByN3RuWFFsRTdhcllDU2ZuWDlsVGdkSEJZaU14OGlEMjFjcXJmakVaN2hmZHhhOHVSTDk0T2E5ZEgyUEF4WWVHajlPa3BVdWhZWVhSU1JjUEZQUFdOdGVXZW1SRWlTMS1KY2ZNWmF1ZXQ0UQ?oc=5",
-   "src": "Reuters",
-   "ts": 1798756423
+   "url": "https://www.bloomberg.com/news/articles/2027-01-01/rbi-ramps-up-cybersecurity-measures-to-shield-indian-banks",
+   "src": "Bloomberg",
+   "ts": 1798784971
   }
  ],
  "log": [
